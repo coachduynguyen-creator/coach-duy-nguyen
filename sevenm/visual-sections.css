@@ -65,3 +65,15 @@
 .vx-detail .vx-context-photo[hidden],.vx-question-art[hidden]{display:none!important}
 .vx-question-art{position:absolute;top:35px;left:10%;right:10%;height:145px;display:grid;grid-template-columns:repeat(7,1fr);gap:10px;padding:17px;z-index:1;border:1px solid #d4e8f04d;border-radius:13px;background:radial-gradient(ellipse at 50% 0,#e5564033,transparent 80%),#14293ce8;box-shadow:inset 0 1px #e5f7ff26,0 0 50px #ff59331c}.vx-question-art span{display:block;border:1px solid #a8c5d47a;border-radius:4px;background:linear-gradient(125deg,#516a7d66,#263d5366)}
 .vx-experience p{font-size:18px!important}
+
+/* Phần chuyển tiếp ngắn: tiêu đề và lời dẫn cùng một hàng, không kéo thành một màn chữ lớn. */
+.subpage .next-stage{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(32px,5vw,72px);align-items:start;padding-block:52px}
+.subpage .next-stage .section-intro{margin:0}
+.subpage .next-stage .section-intro h2{font-size:var(--type-detail);line-height:1.3;max-width:23ch;margin-top:15px;text-wrap:balance}
+.subpage .next-stage-copy{padding-top:32px;max-width:52ch}
+.subpage .next-stage-copy .section-copy{margin:0 0 23px}
+.subpage .next-stage+.page-cta{margin-top:18px}
+@media(max-width:760px){.subpage .next-stage{grid-template-columns:1fr;gap:22px;padding-block:38px}.subpage .next-stage-copy{padding-top:0;max-width:none}.subpage .next-stage .section-intro h2{font-size:28px;max-width:25ch}.subpage .next-stage+.page-cta{margin-top:14px}}
+
+/* Khi 2 làn xếp dọc, không để đường nối trung tâm chạy xuyên nội dung phân công. */
+@media(max-width:760px){.vx-role-bridge>.vx-wires{display:none}}

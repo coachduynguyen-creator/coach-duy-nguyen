@@ -97,3 +97,10 @@ Theo yêu cầu của Coach Duy, rà 28 trang con gồm 13 trang chính và 15 b
 - Giữ các phần đã có hình phù hợp: 7M/51 chuẩn, Sales OS, mô phỏng tự chấm, ảnh bài viết, podcast và bìa PDF thật.
 
 Đã kiểm trực tiếp 28 trang ở 1280px và 375px tới chân trang; 17 lựa chọn ở 1280/820/375/320px, không tràn ngang hoặc chồng nút với vùng trung tâm. Đã chỉnh khoảng cách, vị trí ảnh và bố cục đọc trên điện thoại qua ảnh trình duyệt thật. Kiểm bàn phím, liên kết tiêu chuẩn và mục lục đạt. Chưa thử thiết bị thật hoặc toàn bộ trình đọc màn hình.
+
+
+## Sửa mép ánh sáng và phần chuyển tiếp, 29/11/2026
+
+Coach chỉ ra các vùng nền chữ nhật lộ mép trên trang Thiết kế. Nguyên nhân là các ellipse có kích thước cố định vượt vùng section ngắn; animation và kiểm không tràn ngang không phát hiện được chất lượng mép nền. Thêm mặt nạ tan về trong suốt ở cả 4 mép của ánh sáng dùng chung, giữ xanh than và ánh đỏ, không che chữ hoặc đổi hero. Khi kiểm ảnh cần nhìn cả vùng giao giữa 2 section, gồm phần ngắn và màn hình rộng.
+
+Phần Sau thiết kế dùng 2 cột mở: tiêu đề nhỏ hơn bên trái, giải thích/nút bên phải; điện thoại xếp dọc. Đây là điều chỉnh triển khai theo ảnh lỗi, không phải thay đổi nội dung chương trình. Đường nối phân công 2 bên ở trang Triển khai chỉ hiện khi còn đủ không gian; trên điện thoại bỏ đường nối để không xuyên qua chữ.
