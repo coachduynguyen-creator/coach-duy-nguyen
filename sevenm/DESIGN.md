@@ -145,3 +145,7 @@ Cùng font Space Grotesk 500/700 và IBM Plex Mono cho mã/nhãn ngắn. Nội d
 Trang dịch vụ dùng các hàng rộng có ảnh, cùng nhịp với 3 chặng trang chủ. Trang chuyên môn giữ sơ đồ tương tác với màu kính trung tính. Thư viện và bài đọc dùng bố cục riêng, không ép vào cùng 3 thẻ. Ảnh chân dung và chú thích không phủ lên mặt; không dùng ảnh cũ mc-banlamviec. Không thêm ảnh AI để mô tả hoạt động thật của Coach.
 
 Chuyển động: ánh đỏ nền có chuyển động chậm, phản chiếu theo con trỏ trên máy tính, nội dung hiện nhẹ khi vào màn hình. Không blur chữ hoặc nghiêng khối nội dung trang con. Tôn trọng prefers-reduced-motion; menu mobile dùng dialog, cuộn được, đóng bằng Escape và trả focus về nút mở. Trang chủ giữ hiệu ứng không gian, có bản CSS khi WebGL không dùng được.
+
+### Lề nội dung trang chủ khi ghép thành phần
+
+Khối dùng `.content` trên trang chủ phải có cùng giới hạn 1152px và lề tối thiểu 40px desktop, 32px tablet, 20px mobile, 16px tại khổ 320px. Kiểm tọa độ mép trái/phải của khung nội dung; scrollWidth bằng viewport chưa chứng minh nội dung có đủ khoảng thở. Dải logo và nền trang vẫn có thể chạy toàn chiều ngang.

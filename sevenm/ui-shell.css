@@ -32,3 +32,15 @@ html{scroll-padding-top:126px}body{font-family:var(--sevenm-sans);font-weight:50
 
 .mobile-menu .mobile-note{font:500 12px/1.65 var(--sevenm-mono);letter-spacing:.02em;text-wrap:balance;max-width:100%}
 .mobile-menu-top{position:sticky;top:0;z-index:1;background:#0a1322f5;padding-block:3px}
+
+/* Khung nội dung kế thừa trên trang chủ cũng phải có lề như trang con. */
+.u-home main .content{width:calc(100% - 80px);max-width:1152px;margin-inline:auto;min-width:0}
+@media(max-width:1000px){.u-home main .content{width:calc(100% - 64px)}}
+@media(max-width:767px){.u-home main .content{width:calc(100% - 40px)}}
+@media(max-width:360px){.u-home main .content{width:calc(100% - 32px)}}
+
+@media(max-width:767px){
+ .u-home .pain-heading h2{font-size:32px;line-height:1.2}
+ .u-home .pain-section{padding-top:56px;padding-bottom:48px}
+}
+@media(max-width:360px){.u-home .pain-heading h2{font-size:29px}}

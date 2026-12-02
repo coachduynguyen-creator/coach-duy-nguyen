@@ -5,7 +5,7 @@ from urllib.parse import urljoin
 import re
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '021226-unified-2'
+VERSION = '021226-unified-3'
 header = (ROOT / 'components/header.html').read_text().strip()
 footer = (ROOT / 'components/footer.html').read_text().strip()
 
