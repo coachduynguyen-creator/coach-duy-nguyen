@@ -120,8 +120,15 @@ Coach chỉ lỗi câu dưới logo còn nhỏ ngày 02/12/2026: sửa thành 14
 
 ## Dải logo và số liệu theo vấn đề, 02/12/2026
 
-Dải doanh nghiệp dùng ảnh màu gốc trong `assets/partners/`, không dùng bản ép màu xám làm bản hiển thị chính. `partner-strip.css` dùng chung cho trang chủ và bản Benadep: mỗi logo giữ tỷ lệ trong nền sáng riêng, giới hạn 176 × 58px trên máy tính và 136 × 48px trên điện thoại. Chữ thay thế lấy đúng tên doanh nghiệp. Không kéo giãn hoặc vẽ lại nhãn hiệu.
+Coach bác các ô trắng ngày 02/12/2026. Dải doanh nghiệp dùng đúng ảnh đơn sắc nền trong suốt của trang chủ coachduynguyen.vn, tại `assets/partners/mono/`. `partner-strip.css` dùng chung trang chủ SevenM và bản Benadep: không nền/viền/bo góc riêng từng logo, giữ tỷ lệ tự nhiên; chiều cao 36px máy tính, 28px điện thoại, opacity 1 để rõ trên xanh than. Không ép chiều rộng bằng nhau, không vẽ lại nhãn hiệu.
 
 Khối vấn đề chỉ mở 1 tình huống. Hướng dẫn chọn nằm trên cả 2 cột; khung số liệu và mục đầu bắt đầu cùng hàng. Trên điện thoại, số liệu nằm ngay dưới tình huống đang chọn. Bàn phím dùng thao tác của summary; thay đổi số liệu được thông báo bằng vùng trạng thái. Giảm chuyển động theo cài đặt hệ điều hành.
 
 4 số liệu tham khảo từ Salesforce State of Sales 2026, lần lượt trang 8, 11, 25 và 15. 40% là thời gian bán hàng; 47% là ý kiến về tiếp cận khách mới; 75% là ý kiến về huấn luyện; 46% chỉ thuộc nhóm người làm bán hàng có AI Agent. Đây là thông tin liên quan để đối chiếu, không chứng minh nguyên nhân của từng vấn đề và không phải kết quả SevenM. Chỉ mục đầu ghi phần còn lại 60%; không tự gán ý nghĩa cho phần còn lại của 3 khảo sát kia.
+
+
+## Thống nhất liên hệ và ảnh đại diện, 02/12/2026
+
+Coach chốt bên tiếp nhận là đội ngũ SevenM, hỗ trợ Coach Duy Nguyễn. Nhãn Zalo và chân trang dùng tên SevenM; không gọi bên tiếp nhận là đội ngũ Next Gen Founder. Chức danh Sáng lập Cộng đồng Next Gen Founder của Coach Duy vẫn giữ đúng. Số Zalo và email đang có không đổi.
+
+Không dùng ảnh cũ `/img/mc/mc-banlamviec.webp` trong SevenM. Trang Cố vấn dùng chân dung `/img/cd-chan-dung.webp`, giữ trọn khuôn mặt và tỷ lệ người. Những vùng công việc trước đây dùng ảnh cũ chuyển sang ảnh ghi chép `/img/bl-viet-tay.webp`. Câu định vị ở chân trang dùng cân dòng để tránh từ chuẩn đứng riêng. Các bản dựng thư viện lấy footer từ trang chủ hiện hành.

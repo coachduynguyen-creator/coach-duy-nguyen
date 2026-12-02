@@ -33,3 +33,7 @@ body,button,input,select,textarea{font-family:var(--sevenm-sans);font-synthesis:
 
 .fw-layout .fw-group .fw-group-title{font-size:var(--type-card);line-height:1.3}.fw-group .fw-group-summary{font-size:var(--type-copy);line-height:1.75}.fw-group .fw-members{font-size:16px;line-height:1.6}
 @media(max-width:760px){.is-group-overview .detail-title-row{flex-direction:column;align-items:flex-start;gap:11px}}
+
+/* Câu định vị được cân dòng, không để từ cuối đứng riêng ở chân trang. */
+.site-footer .footer-slogan{max-width:28ch;text-wrap:balance;line-height:1.5}
+.site-footer .footer-direct{font-weight:700}

@@ -1,21 +1,19 @@
-/* Dùng bản màu gốc, giữ tỷ lệ; nền riêng giúp logo tối không chìm vào xanh than. */
+/* Theo dải logo trang chủ: ảnh đơn sắc trong suốt, không nền hoặc viền riêng. */
 .client-strip .client-mark,.partner-track span {
- display:flex;align-items:center;justify-content:center;flex:0 0 210px;
- width:210px;height:92px;min-height:92px;margin:0 10px;padding:16px;
- border-radius:12px;background:#f5f7fa;border:1px solid #cbd8e6;
- box-sizing:border-box;line-height:0;overflow:hidden;
+ display:block;position:relative;align-self:center;flex:0 0 auto;
+ width:auto;height:36px;min-height:0;margin:0 26px;padding:0;
+ border:0;border-radius:0;background:transparent;box-shadow:none;line-height:0;overflow:visible;
 }
-.client-strip .client-mark .client-mark-color,
-.client-strip .client-mark:hover .client-mark-color,
+.client-strip .client-mark>img:first-child,
+.client-strip .client-mark:hover>img:first-child,
 .partner-track span img {
- display:block;position:static;opacity:1;width:auto;height:auto;
- max-width:176px;max-height:58px;object-fit:contain;filter:none;transition:none;
+ display:block;position:static;opacity:1;width:auto;height:36px;
+ max-width:none;max-height:none;object-fit:contain;filter:none;transition:none;
 }
-.client-strip h2,.partner-band>.container>p { font-size:16px;line-height:1.65;color:#d2dfeb; }
-.client-strip .client-strip-note,.partner-band>small { font-size:14px;line-height:1.65;color:#bdcddd; }
-.partner-track>div { gap:0;padding-right:0; }
+.client-strip h2,.partner-band>.container>p {font-size:16px;line-height:1.65;color:#d2dfeb;}
+.client-strip .client-strip-note,.partner-band>small {font-size:14px;line-height:1.65;color:#bdcddd;}
+.partner-track>div {gap:0;padding-right:0;}
 @media(max-width:760px) {
- .client-strip .client-mark,.partner-track span {flex-basis:164px;width:164px;height:78px;min-height:78px;margin-inline:8px;padding:13px;}
- .client-strip .client-mark .client-mark-color,.partner-track span img {max-width:136px;max-height:48px;}
- .client-strip h2,.partner-band>.container>p {font-size:16px;}
+ .client-strip .client-mark,.partner-track span {height:28px;margin-inline:16px;}
+ .client-strip .client-mark>img:first-child,.client-strip .client-mark:hover>img:first-child,.partner-track span img {height:28px;}
 }

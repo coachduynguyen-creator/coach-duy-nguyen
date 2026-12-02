@@ -5,7 +5,7 @@
   const NS = 'http://www.w3.org/2000/svg';
   const photos = {
     plan: '/img/bl-viet-tay.webp',
-    meeting: '/img/mc/mc-banlamviec.webp',
+    meeting: '/img/bl-viet-tay.webp',
     team: '/img/mentor/nhom-nho.webp',
     training: '/sevenm/assets/huan-luyen.webp',
     speaking: '/img/cd-san-khau.webp'
@@ -213,7 +213,7 @@
   if (route === 'co-van-1-1') {
     const hero = document.querySelector('.page-hero');
     hero.classList.add('vx-consult-hero');
-    hero.append(picture(photos.meeting, 'vx-consult-photo'));
+    hero.append(picture('/img/cd-chan-dung.webp', 'vx-consult-photo', 'Chân dung Coach Duy Nguyễn'));
     explorer(document.querySelector('.grid-3'), 'intake');
     statementFlow(document.querySelector('.deliverable-panel'));
   }

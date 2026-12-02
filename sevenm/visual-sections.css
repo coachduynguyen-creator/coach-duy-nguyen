@@ -60,7 +60,7 @@
 .vx-role-bridge article>.code img{width:36px;height:36px;filter:invert(1)}
 .vx-role-bridge .clean-list>li{padding-block:18px!important;border-bottom:1px solid #aec8d83b}
 .vx-experience>.feature:first-child .vx-experience-photo{object-position:center 16%}
-.vx-experience>.feature:nth-child(3) .vx-experience-photo{object-position:75% center}
+.vx-experience>.feature:nth-child(3) .vx-experience-photo{object-position:35% center}
 
 .vx-detail .vx-context-photo[hidden],.vx-question-art[hidden]{display:none!important}
 .vx-question-art{position:absolute;top:35px;left:10%;right:10%;height:145px;display:grid;grid-template-columns:repeat(7,1fr);gap:10px;padding:17px;z-index:1;border:1px solid #d4e8f04d;border-radius:13px;background:radial-gradient(ellipse at 50% 0,#e5564033,transparent 80%),#14293ce8;box-shadow:inset 0 1px #e5f7ff26,0 0 50px #ff59331c}.vx-question-art span{display:block;border:1px solid #a8c5d47a;border-radius:4px;background:linear-gradient(125deg,#516a7d66,#263d5366)}
@@ -77,3 +77,8 @@
 
 /* Khi 2 làn xếp dọc, không để đường nối trung tâm chạy xuyên nội dung phân công. */
 @media(max-width:760px){.vx-role-bridge>.vx-wires{display:none}}
+
+/* Ảnh chân dung đã chọn: giữ trọn khuôn mặt, bỏ khung ảnh cũ. */
+.vx-consult-photo{object-fit:contain;object-position:center bottom;mask-image:none;border:0;border-radius:0;box-shadow:none;height:470px;background:radial-gradient(ellipse at 50% 80%,#233c5670,transparent 65%)}
+@media(max-width:1050px){.vx-consult-photo{height:420px}}
+@media(max-width:760px){.vx-consult-photo{height:360px;max-width:360px;display:block;margin:30px auto 0}}
