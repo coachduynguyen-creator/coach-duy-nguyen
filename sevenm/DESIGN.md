@@ -149,3 +149,7 @@ Chuyển động: ánh đỏ nền có chuyển động chậm, phản chiếu t
 ### Lề nội dung trang chủ khi ghép thành phần
 
 Khối dùng `.content` trên trang chủ phải có cùng giới hạn 1152px và lề tối thiểu 40px desktop, 32px tablet, 20px mobile, 16px tại khổ 320px. Kiểm tọa độ mép trái/phải của khung nội dung; scrollWidth bằng viewport chưa chứng minh nội dung có đủ khoảng thở. Dải logo và nền trang vẫn có thể chạy toàn chiều ngang.
+
+### Cách đồng hành của SevenM
+
+Phần Cách làm trình bày 3 chặng từ cấu trúc dịch vụ D106, D108 và D116: chẩn đoán/chọn ưu tiên; cùng thiết kế 7 trụ cột và áp dụng thật 2 tới 3 việc; triển khai và tiếp tục đồng hành theo nhu cầu. Đây là cách giới thiệu dịch vụ, không phải một framework mới hay quy định mọi doanh nghiệp phải mua hết các gói. Chiến lược/kế hoạch nằm trong thiết kế; hướng dẫn, huấn luyện và đo lường gắn với việc áp dụng. Công nghệ và AI được chọn theo cách vận hành, không thay cả chặng thiết kế hệ thống bằng sơ đồ công cụ. Không tự gắn thời hạn/giá mới khi bản chương trình đang chờ thống nhất. Giữ demo Sales OS ở phần công cụ đã có.
