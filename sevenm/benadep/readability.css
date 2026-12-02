@@ -164,3 +164,34 @@ p { overflow-wrap:break-word; }
 .learn-card:not(.learn-big)>img { opacity:.1; }
 @media(max-width:760px) { .back-top { display:none; } }
 @media(min-width:761px) { .back-top { right:8px; width:44px; height:44px; font-size:24px; } }
+
+/* Câu dưới logo là chữ cần đọc, không miễn trừ khỏi thang chữ. */
+.site-header .brand { width:230px; flex:0 0 230px; display:flex; flex-direction:column; align-items:flex-start; gap:7px; }
+.site-header .brand>img { width:230px; height:auto; }
+.site-header .brand>span { display:block; width:100%; font-size:.875rem; font-weight:700; line-height:1.35; letter-spacing:0; white-space:normal; color:#f7f9fc; }
+@media(max-width:1100px) {
+ .site-header .brand { width:210px; flex-basis:210px; }
+ .site-header .brand>img { width:210px; }
+}
+@media(max-width:767px) {
+ .site-header { height:100px; }
+ .site-header .brand { width:188px; flex-basis:188px; gap:6px; }
+ .site-header .brand>img { width:188px; }
+ .site-header .brand>span { font-size:.875rem; line-height:1.35; }
+ html { scroll-padding-top:116px; }
+ .hero.hybrid-hero { padding-top:140px; }
+ .model-section { scroll-margin-top:116px; }
+}
+
+/* Ảnh có người: chú thích nằm bên dưới, không phủ lên khuôn mặt. */
+.moment-visual:not(.system-visual) { display:flex; flex-direction:column; height:auto; min-height:0; background:#102238; overflow:hidden; }
+.moment-visual:not(.system-visual)>img { position:static; display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; object-position:center 35%; flex:none; }
+.moment-visual:not(.system-visual):after { display:none; }
+.moment-visual .visual-overlay { position:static; width:auto; max-width:none; margin:0; padding:20px 22px; border:0; border-top:1px solid #a5bfd233; border-radius:0; box-shadow:none; background:#102238; backdrop-filter:none; }
+.moment-visual .visual-overlay strong { font-size:1.125rem; line-height:1.45; }
+@media(max-width:767px) {
+ .moment-visual:not(.system-visual)>img { aspect-ratio:4/3; }
+ .moment-visual .visual-overlay { padding:17px 16px; }
+}
+
+.moment:hover .moment-visual:not(.system-visual)>img { scale:1; }
