@@ -132,3 +132,16 @@ Khối vấn đề chỉ mở 1 tình huống. Hướng dẫn chọn nằm trên
 Coach chốt bên tiếp nhận là đội ngũ SevenM, hỗ trợ Coach Duy Nguyễn. Nhãn Zalo và chân trang dùng tên SevenM; không gọi bên tiếp nhận là đội ngũ Next Gen Founder. Chức danh Sáng lập Cộng đồng Next Gen Founder của Coach Duy vẫn giữ đúng. Số Zalo và email đang có không đổi.
 
 Không dùng ảnh cũ `/img/mc/mc-banlamviec.webp` trong SevenM. Trang Cố vấn dùng chân dung `/img/cd-chan-dung.webp`, giữ trọn khuôn mặt và tỷ lệ người. Những vùng công việc trước đây dùng ảnh cũ chuyển sang ảnh ghi chép `/img/bl-viet-tay.webp`. Câu định vị ở chân trang dùng cân dòng để tránh từ chuẩn đứng riêng. Các bản dựng thư viện lấy footer từ trang chủ hiện hành.
+
+
+## Đồng bộ website theo trang chủ mới, 02/12/2026
+
+Coach yêu cầu đồng bộ toàn bộ trang con theo bản trang chủ SevenM/Benadep đã duyệt, gồm bố cục, phông, ảnh, chuyển động và mobile. Trang chủ chính `/sevenm/` dùng bản mới, giữ phần số liệu theo vấn đề và đủ 30 logo doanh nghiệp. Bản Benadep vẫn làm nguồn dựng trang chủ; trang con giữ nội dung, 51 chuẩn, bài viết, tài liệu và liên kết tiếp nhận đang có.
+
+Nguồn menu và chân trang duy nhất: `components/header.html` và `components/footer.html`. Chạy `python3 sevenm/sync-ui.py` sau khi sửa nguồn để đồng bộ 30 trang. Không sửa từng bản menu/footer rồi để nơi khác giữ chữ cũ. `ui-shell.css/js` giữ menu, điều hướng hiện tại, modal mobile và chân trang; `ui-pages.css` giữ bố cục và bề mặt trang con. Các CSS cũ chỉ giữ cấu trúc/hoạt động của sơ đồ và thư viện, giá trị trình bày theo lớp mới nạp cuối.
+
+Cùng font Space Grotesk 500/700 và IBM Plex Mono cho mã/nhãn ngắn. Nội dung 18px, lời dẫn 20px máy tính/18px mobile, tiêu đề trang tối đa 64px/34 tới 42px mobile, ghi chú 14px, nhãn ngắn 12px, nút 16px. Trang bài đọc dùng 20px/18px cho đoạn dài. Khi ẩn br trên mobile phải giữ khoảng trắng giữa 2 từ.
+
+Trang dịch vụ dùng các hàng rộng có ảnh, cùng nhịp với 3 chặng trang chủ. Trang chuyên môn giữ sơ đồ tương tác với màu kính trung tính. Thư viện và bài đọc dùng bố cục riêng, không ép vào cùng 3 thẻ. Ảnh chân dung và chú thích không phủ lên mặt; không dùng ảnh cũ mc-banlamviec. Không thêm ảnh AI để mô tả hoạt động thật của Coach.
+
+Chuyển động: ánh đỏ nền có chuyển động chậm, phản chiếu theo con trỏ trên máy tính, nội dung hiện nhẹ khi vào màn hình. Không blur chữ hoặc nghiêng khối nội dung trang con. Tôn trọng prefers-reduced-motion; menu mobile dùng dialog, cuộn được, đóng bằng Escape và trả focus về nút mở. Trang chủ giữ hiệu ứng không gian, có bản CSS khi WebGL không dùng được.

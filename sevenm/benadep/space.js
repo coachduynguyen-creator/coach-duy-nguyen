@@ -15,7 +15,7 @@ window.addEventListener('pointerout',event=>{if(!event.relatedTarget){pointer.x=
 try{
  renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setClearColor(0,0);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.NoToneMapping;
  renderer.domElement.setAttribute('aria-hidden','true');host.append(renderer.domElement);host.dataset.renderer='loading';scene=new THREE.Scene();camera=new THREE.PerspectiveCamera(30,1,.1,30);camera.position.z=5;
- const texture=await new THREE.TextureLoader().loadAsync('../assets/horizon.png');texture.colorSpace=THREE.SRGBColorSpace;
+ const texture=await new THREE.TextureLoader().loadAsync(new URL('../assets/horizon.png',import.meta.url).href);texture.colorSpace=THREE.SRGBColorSpace;
  const uniforms={photo:{value:texture},aspect:{value:1},pointer:{value:new THREE.Vector2()},time:{value:0}};
  const material=new THREE.ShaderMaterial({uniforms,vertexShader:`varying vec2 vUv;void main(){vUv=uv;vec3 p=position;float dome=1.0-smoothstep(0.0,.8,length(vec2((uv.x-.5)*1.4,(uv.y-.15))));p.z+=dome*.12;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,fragmentShader:`uniform sampler2D photo;uniform float aspect;uniform vec2 pointer;uniform float time;varying vec2 vUv;void main(){vec2 uv=vUv;float imageAspect=1.5;if(aspect>imageAspect){uv.y=(uv.y-.5)*imageAspect/aspect+.5;}else{uv.x=(uv.x-.5)*aspect/imageAspect+.5;}vec3 base=texture2D(photo,uv).rgb;float depth=smoothstep(.06,.5,base.r-max(base.g,base.b));uv+=pointer*vec2(.006,.003)*(depth*.8+.2);uv.x+=sin(time*.11)*.0015*depth;vec3 color=texture2D(photo,uv).rgb;float light=1.0+.025*sin(time*.15+uv.x*3.0)*depth;gl_FragColor=vec4(color*light,1.0);#include <tonemapping_fragment>
 #include <colorspace_fragment>
@@ -28,11 +28,11 @@ try{
  host.dataset.renderer='webgl2';art.classList.add('webgl-ready');
  renderer.domElement.addEventListener('webglcontextlost',event=>{event.preventDefault();host.dataset.renderer='fallback';art.classList.remove('webgl-ready');});
  renderer.domElement.addEventListener('webglcontextrestored',()=>{host.dataset.renderer='webgl2';art.classList.add('webgl-ready');});
-}catch(error){host.dataset.renderer='fallback';art.classList.remove('webgl-ready');}
+}catch(error){host.dataset.renderer='fallback';host.dataset.reason=String(error.message||error);art.classList.remove('webgl-ready');renderer?.dispose();renderer=undefined;}
 function updateMotion(delta){
  if(!paused()){
   elapsed+=delta;x=THREE.MathUtils.damp(x,pointer.x,3,delta);y=THREE.MathUtils.damp(y,pointer.y,3,delta);
-  if(camera){camera.position.x=x*.065+Math.sin(elapsed*.19)*.018;camera.position.y=y*.035+Math.sin(elapsed*.13)*.008;camera.lookAt(0,0,0);mesh.material.uniforms.pointer.value.set(x,y);mesh.material.uniforms.time.value=elapsed;dust.rotation.z=Math.sin(elapsed*.035)*.025;}
+  if(camera&&mesh&&dust){camera.position.x=x*.065+Math.sin(elapsed*.19)*.018;camera.position.y=y*.035+Math.sin(elapsed*.13)*.008;camera.lookAt(0,0,0);mesh.material.uniforms.pointer.value.set(x,y);mesh.material.uniforms.time.value=elapsed;dust.rotation.z=Math.sin(elapsed*.035)*.025;}
   if(dashboard&&innerWidth>760){const r=dashboard.getBoundingClientRect();const progress=THREE.MathUtils.clamp(1-r.top/(innerHeight*.9),0,1);const rx=7*(1-progress)-y*.65,ry=x*.8;dashboard.style.transform=`rotateX(${rx.toFixed(3)}deg) rotateY(${ry.toFixed(3)}deg) translateZ(0)`;dashboard.style.setProperty('--light-x',`${50+x*28}%`);}
  }
 }

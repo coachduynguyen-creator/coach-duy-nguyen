@@ -17,3 +17,11 @@
  .client-strip .client-mark,.partner-track span {height:28px;margin-inline:16px;}
  .client-strip .client-mark>img:first-child,.client-strip .client-mark:hover>img:first-child,.partner-track span img {height:28px;}
 }
+
+/* Dải logo dùng độc lập ở trang chủ mới và các bản xem. */
+.client-strip{background:#0c1625;overflow:hidden;padding:28px 0;margin-top:0;border-block:1px solid #d1e2ed13}
+.client-strip h2{font-weight:500;text-align:center;max-width:60ch;margin:0 auto 24px;padding-inline:24px;text-wrap:balance}
+.client-strip-window{overflow:hidden;width:100%}.client-strip-track{display:flex;width:max-content;animation:u-clients 62s linear infinite}.client-strip-set{display:flex;align-items:center;flex-shrink:0}.client-strip .client-strip-note{text-align:center;margin:22px 24px 0}
+@keyframes u-clients{to{transform:translateX(-50%)}}
+@media(max-width:760px){.client-strip{padding-block:24px}.client-strip h2{margin-bottom:20px}}
+@media(prefers-reduced-motion:reduce){.client-strip-track{animation:none;transform:none}.client-strip-window{overflow-x:auto}.client-strip-set[aria-hidden=true]{display:none}}
