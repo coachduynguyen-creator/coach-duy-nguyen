@@ -104,3 +104,11 @@ Theo yêu cầu của Coach Duy, rà 28 trang con gồm 13 trang chính và 15 b
 Coach chỉ ra các vùng nền chữ nhật lộ mép trên trang Thiết kế. Nguyên nhân là các ellipse có kích thước cố định vượt vùng section ngắn; animation và kiểm không tràn ngang không phát hiện được chất lượng mép nền. Thêm mặt nạ tan về trong suốt ở cả 4 mép của ánh sáng dùng chung, giữ xanh than và ánh đỏ, không che chữ hoặc đổi hero. Khi kiểm ảnh cần nhìn cả vùng giao giữa 2 section, gồm phần ngắn và màn hình rộng.
 
 Phần Sau thiết kế dùng 2 cột mở: tiêu đề nhỏ hơn bên trái, giải thích/nút bên phải; điện thoại xếp dọc. Đây là điều chỉnh triển khai theo ảnh lỗi, không phải thay đổi nội dung chương trình. Đường nối phân công 2 bên ở trang Triển khai chỉ hiện khi còn đủ không gian; trên điện thoại bỏ đường nối để không xuyên qua chữ.
+
+## Khả năng đọc của bản thử Benadep, 02/12/2026
+
+Coach phản hồi nhiều chữ nhỏ và cần xem lại trên mobile. Chỉ áp dụng tại `sevenm/benadep/`; không thay thang chữ hoặc giao diện live của các trang khác. `readability.css` nạp cuối, dùng các vai trò từ quy chuẩn phía trên: nội dung 18px, mô tả trong thẻ 16px, ghi chú/liên kết 14px, nút 16px đậm 700. Mã ngắn và nhãn phụ ngắn dùng 12px; tên trụ trên vòng tròn từ 14px. Logo SVG và câu dưới logo giữ tỷ lệ nhận diện, không dùng làm cỡ chữ cho nội dung. Đây là mức triển khai Codex điều chỉnh theo yêu cầu, chưa phải Coach duyệt riêng từng số.
+
+Space Grotesk tiếp tục cho nội dung 500 và tiêu đề/nút 700. IBM Plex Mono dành cho mã/nhãn ngắn. Không giảm chữ của mobile xuống 7 tới 10px để nhồi bố cục; chuyển thẻ thư viện thành 1 cột và cho khung ảnh/sơ đồ tự tăng chiều cao. Bỏ blur trên nội dung khi cuộn; giữ ánh sáng/chuyển động nền. Các số 7/51/3 hiện đúng ngay từ đầu.
+
+Chữ phụ #C5D3E1 trên mặt sáng #243A50 có tương phản 7,67:1; chữ trắng #FFFFFF trên nút #DC2026 có tương phản 4,91:1. Chữ trên ảnh dùng lớp nền tối gần đặc riêng, không dựa vào màu ảnh. Đo theo công thức sRGB của WCAG; đây chỉ là các cặp đã kiểm, không phải chứng nhận toàn bộ WCAG. Mức 18/16/14/12px là quy ước thiết kế của dự án, không phải cỡ chữ tối thiểu do WCAG quy định.

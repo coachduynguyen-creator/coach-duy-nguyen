@@ -35,7 +35,6 @@
  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>menu.close()));
  addEventListener('resize',()=>{if(innerWidth>900&&menu.open)menu.close();},{passive:true});
  const observer=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target);}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));
- const factObserver=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;factObserver.unobserve(e.target);const target=+e.target.dataset.count;if(reduced.matches)return;let start;function step(t){if(!start)start=t;let p=Math.min(1,(t-start)/1100);e.target.textContent=String(Math.round(target*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);}),{threshold:.5});document.querySelectorAll('[data-count]').forEach(e=>factObserver.observe(e));
  const form=document.querySelector('.inquiry-form'),review=document.querySelector('.review-dialog'),output=document.querySelector('#review-content'),status=document.querySelector('.copy-status');
  form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);output.textContent=`Nội dung: ${d.get('topic')}\nHọ và tên: ${d.get('name')}\nDoanh nghiệp: ${d.get('company')||'Chưa ghi'}\nEmail: ${d.get('email')}\n\nVấn đề muốn trao đổi:\n${d.get('message')}`;status.textContent='';review.showModal();});
  review.querySelector('.review-close').addEventListener('click',()=>review.close());
