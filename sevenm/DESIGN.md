@@ -116,3 +116,12 @@ Chữ phụ #C5D3E1 trên mặt sáng #243A50 có tương phản 7,67:1; chữ t
 Coach chỉ lỗi câu dưới logo còn nhỏ ngày 02/12/2026: sửa thành 14px/700 ở cả desktop/mobile, cho xuống dòng tự nhiên, tăng chiều cao header mobile để không ép chữ nhỏ. Khi rà cỡ chữ, tính cả câu dưới logo và chữ trong nhận diện nếu đó là thông điệp cần đọc; chỉ hình chữ logo gốc giữ nguyên.
 
 Ảnh có người trong bản thử: chú thích phải đặt dưới ảnh, không phủ lên khuôn mặt. Khối chẩn đoán bỏ thanh tỷ lệ minh họa không có nguồn; giữ ảnh và câu chú thích. Khi tăng cỡ chữ phải rà lại vị trí chú thích trên ảnh, không chỉ đo tràn ngang.
+
+
+## Dải logo và số liệu theo vấn đề, 02/12/2026
+
+Dải doanh nghiệp dùng ảnh màu gốc trong `assets/partners/`, không dùng bản ép màu xám làm bản hiển thị chính. `partner-strip.css` dùng chung cho trang chủ và bản Benadep: mỗi logo giữ tỷ lệ trong nền sáng riêng, giới hạn 176 × 58px trên máy tính và 136 × 48px trên điện thoại. Chữ thay thế lấy đúng tên doanh nghiệp. Không kéo giãn hoặc vẽ lại nhãn hiệu.
+
+Khối vấn đề chỉ mở 1 tình huống. Hướng dẫn chọn nằm trên cả 2 cột; khung số liệu và mục đầu bắt đầu cùng hàng. Trên điện thoại, số liệu nằm ngay dưới tình huống đang chọn. Bàn phím dùng thao tác của summary; thay đổi số liệu được thông báo bằng vùng trạng thái. Giảm chuyển động theo cài đặt hệ điều hành.
+
+4 số liệu tham khảo từ Salesforce State of Sales 2026, lần lượt trang 8, 11, 25 và 15. 40% là thời gian bán hàng; 47% là ý kiến về tiếp cận khách mới; 75% là ý kiến về huấn luyện; 46% chỉ thuộc nhóm người làm bán hàng có AI Agent. Đây là thông tin liên quan để đối chiếu, không chứng minh nguyên nhân của từng vấn đề và không phải kết quả SevenM. Chỉ mục đầu ghi phần còn lại 60%; không tự gán ý nghĩa cho phần còn lại của 3 khảo sát kia.
