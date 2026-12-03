@@ -179,16 +179,16 @@ const TRU = [
   danhGia:"Hỏi 3 nhân viên bán hàng: khách của công ty là ai, vì sao khách chọn công ty, giảm giá tới đâu. Ba người có trả lời giống nhau không?",
   viSao:"Chưa rõ bán cho ai thì nhân viên dễ mất cả tuần chạy theo khách không mua, doanh số không lên. Giá thì mỗi người giảm một kiểu.",
   cau:[
-  "Nhân viên kinh doanh nắm chân dung khách hàng mục tiêu của công ty tới đâu?",
-  "Khi khách hỏi “bên em khác gì chỗ khác?”, nhân viên kinh doanh trả lời thế nào?",
-  "Mức giảm giá, tặng thêm cho khách do ai quyết định?",
-  "Khách mới được chia cho nhân viên kinh doanh thế nào?"],
+  "Công ty xác định nhóm khách hàng nên tập trung bán ở mức nào?",
+  "Nhân viên kinh doanh giải thích lý do khách nên chọn công ty như thế nào?",
+  "Sản phẩm, giá bán và mức giảm giá đã được thống nhất tới đâu?",
+  "Công ty biết nguồn nào đang mang lại khách phù hợp bằng cách nào?"],
   dap:[
-  ["Chưa thống nhất, mỗi người hiểu một kiểu", "Một số người nắm rõ, số còn lại hiểu chưa đúng", "Ai cũng mô tả giống nhau và biết khách nào nên ưu tiên"],
-  ["Phần lớn lúng túng, hoặc mỗi người nói một kiểu", "Một số người nói rõ được, số còn lại nói chưa đúng ý", "Ai cũng nói rõ cùng một điểm khác biệt"],
-  ["Nhân viên tự quyết, mỗi người làm một kiểu", "Có chính sách chung, nhưng nhân viên vẫn hay xin ngoại lệ", "Theo chính sách chung, vượt mức quy định phải được người chủ duyệt"],
-  ["Ai nhận được trước thì giữ, hoặc chia theo cảm tính", "Có quy tắc chia khách, nhưng chưa rõ hoặc chưa phải ai cũng biết", "Có quy tắc chia khách rõ ràng, nhân viên nào cũng biết"]],
-  goi:["", "", "", "Tính cả trường hợp khách quen muốn chọn nhân viên tư vấn."],
+  ["Chưa rõ, khách nào hỏi cũng tư vấn", "Đã xác định, nhưng nhân viên còn hiểu khác nhau", "Có tiêu chí rõ để nhân viên nhận ra và ưu tiên khách phù hợp"],
+  ["Chủ yếu nói chung chung như uy tín, chất lượng, giá tốt", "Có lý do cụ thể, nhưng mỗi người giải thích một cách", "Có những lý do rõ ràng, hợp với nhu cầu khách và có dẫn chứng"],
+  ["Chưa rõ, nhân viên thường phải hỏi lại hoặc tự giảm giá theo từng khách", "Đã có quy định, nhưng còn thiếu hoặc nhân viên vẫn hay xin giảm thêm", "Có bảng giá, gói bán và mức giảm tối đa chung, vượt mức thì phải được duyệt"],
+  ["Chưa phân biệt được khách đến từ nguồn nào", "Biết khách đến từ nguồn nào, nhưng chưa rõ nguồn nào mang lại khách phù hợp", "Theo dõi từng nguồn và biết nguồn nào mang lại khách phù hợp, có mua hàng"]],
+  goi:["", "", "Tính cả gói bán, quà tặng và điều kiện bán đi kèm giá.", ""],
   lam:"để cả nhóm cùng nói được khách của công ty là ai, giảm giá tới đâu và vì sao khách chọn công ty",
   kq:["Có vẻ mỗi nhân viên đang tự chọn khách theo cảm giác, nên mất thời gian với những khách khó mua. Mỗi người giảm giá một kiểu thì công ty mất lãi, và khách cũ biết mình mua giá cao hơn sẽ thấy bất công.",
       "Cả nhóm đã nghĩ về khách và giá khá giống nhau, nhưng chưa ai viết ra giấy, nên mỗi người hiểu lệch một chút.",
@@ -199,15 +199,15 @@ const TRU = [
   danhGia:"Các bước bán từ lúc khách hỏi tới lúc khách mua đã được viết ra chưa, và cả nhóm có làm theo không.",
   viSao:"Mỗi người bán một kiểu thì doanh số trông chờ vào vài người giỏi. Người mới học rất lâu. Khách nói “để suy nghĩ thêm” mà không ai gọi lại thì mất khách.",
   cau:[
-  "Quy trình bán hàng của công ty đang ở mức nào?",
-  "Nhân viên kinh doanh làm theo quy trình bán hàng tới đâu?",
-  "Khi khách nói “để chị suy nghĩ thêm”, nhân viên kinh doanh làm gì?",
-  "Sau khi khách mua, công ty chăm sóc khách thế nào?"],
+  "Quy trình bán hàng chung của công ty đang ở mức nào?",
+  "Khi kiểm tra các khách đang được tư vấn, việc làm theo quy trình ở mức nào?",
+  "Với khách đã tư vấn hoặc báo giá nhưng chưa mua, công ty theo dõi thế nào?",
+  "Sau khi khách mua, công ty chăm sóc khách theo cách nào?"],
   dap:[
-  ["Chưa có, mỗi nhân viên kinh doanh theo cách riêng", "Có, nhưng chủ yếu nói miệng hoặc viết chưa đủ bước", "Có văn bản đủ các bước, từ lúc khách hỏi tới khi khách mua"],
-  ["Chưa có quy trình, hoặc có nhưng ít ai làm theo", "Một số người làm theo, hoặc hay bỏ bước", "Tất cả làm đủ các bước với mọi khách"],
-  ["Chờ khách tự liên hệ lại", "Có gọi lại, nhưng không hẹn ngày cụ thể", "Hẹn ngày cụ thể, ghi lại và liên hệ đúng hẹn"],
-  ["Chưa có lịch chăm sóc, khách cần gì thì tự liên hệ", "Có chăm sóc, nhưng tùy từng nhân viên", "Có lịch chăm sóc định sẵn, nhân viên làm đúng lịch"]],
+  ["Chưa có, mỗi nhân viên làm theo cách riêng", "Có các bước chung, nhưng chưa rõ việc cần làm ở từng bước", "Ghi rõ từng bước cần làm gì và khi nào chuyển sang bước tiếp theo"],
+  ["Chủ yếu tùy từng người, khó kiểm tra đã làm những gì", "Có làm theo, nhưng thường bỏ sót bước hoặc thông tin cần ghi", "Kiểm tra hồ sơ khách thì phần lớn đã làm đủ các bước cần thiết"],
+  ["Tùy nhân viên nhớ và chủ động liên hệ", "Có ghi lại, nhưng việc cần làm tiếp và lịch liên hệ chưa rõ", "Ghi rõ người phụ trách, việc cần làm tiếp và ngày liên hệ"],
+  ["Chủ yếu chờ khách có nhu cầu hoặc phản ánh rồi mới xử lý", "Có chăm sóc, nhưng nội dung và thời điểm tùy từng nhân viên", "Có người phụ trách, nội dung và lịch chăm sóc, kiểm tra được việc thực hiện"]],
   goi:["", "Xem lại 5 khách bất kỳ trong tuần vừa rồi để chấm.", "", ""],
   lam:"viết ra từng bước bán hàng, rồi kèm từng người cho tới khi cả nhóm bán theo đúng các bước đó",
   kq:["Có vẻ mỗi nhân viên bán một kiểu, nên doanh thu trông vào vài người giỏi. Khách nói “để suy nghĩ thêm” thường không ai gọi lại, và khách đã mua cũng ít được hỏi thăm.",
@@ -216,42 +216,42 @@ const TRU = [
   dau:["Hỏi người bán giỏi nhất làm từng việc gì, từ lúc khách hỏi tới lúc khách mua. Viết thành các bước rồi cho cả nhóm làm thử.",
        "Chọn 1 bước hay bị bỏ nhất, hướng dẫn cả nhóm làm đúng bước đó trong 2 tuần."]},
  {ten:"Nhân sự", anh:"Manpower", hoi:"Ai bán?",
-  danhGia:"Công ty chọn nhân viên kinh doanh dựa vào gì, ai kèm người mới, và người giỏi có biết mình làm tới đâu thì được lên chức không.",
-  viSao:"Tuyển sai hoặc không kèm thì người mới nghỉ sớm, công ty tốn công tuyển lại từ đầu. Người giỏi không thấy mình lên được vị trí nào thì cũng nghỉ.",
+  danhGia:"Công ty chọn nhân viên kinh doanh dựa vào gì, ai kèm người mới, và công ty có biết từng người đang yếu ở đâu không.",
+  viSao:"Tuyển sai hoặc không kèm thì người mới nghỉ sớm, công ty tốn công tuyển lại từ đầu. Không biết từng người yếu ở đâu thì đào tạo chung chung, người yếu ở chỗ nào vẫn yếu ở chỗ đó.",
   cau:[
-  "Công ty tuyển nhân viên kinh doanh dựa vào đâu?",
-  "Nhân viên kinh doanh mới được kèm thế nào?",
-  "Công ty đào tạo kỹ năng cho nhân viên kinh doanh thế nào?",
-  "Nhân viên kinh doanh biết mình có thể lên vị trí nào, và cần làm được gì để lên?"],
+  "Công ty dựa vào đâu để tuyển nhân viên kinh doanh?",
+  "Nhân viên kinh doanh mới được hướng dẫn thế nào?",
+  "Việc đào tạo kỹ năng bán hàng được tổ chức thế nào?",
+  "Công ty xác định điểm cần cải thiện của từng nhân viên bằng cách nào?"],
   dap:[
-  ["Chủ yếu theo cảm nhận lúc phỏng vấn", "Có kiểu người cần tuyển trong đầu người phỏng vấn, chưa viết ra", "Có bản mô tả người cần tuyển viết ra giấy và dùng khi phỏng vấn"],
-  ["Tự mày mò, ai rảnh thì chỉ", "Có người chỉ dẫn, nhưng không cố định hoặc chỉ vài tuần", "Có người kèm cố định trong 2 tới 3 tháng đầu"],
-  ["Chưa đào tạo, nhân viên tự rút kinh nghiệm", "Có đào tạo, nhưng chưa theo danh sách kỹ năng cụ thể", "Có nội dung đào tạo rõ cho từng kỹ năng, nhân viên mới được đào tạo lần lượt"],
-  ["Chưa có lộ trình, tăng lương tùy người chủ quyết", "Có lộ trình, nhưng chưa rõ cần đạt kết quả gì", "Biết rõ đạt kết quả nào thì được tăng lương, lên chức"]],
+  ["Chủ yếu theo cảm nhận khi phỏng vấn", "Có yêu cầu, nhưng chưa có tiêu chí đánh giá thống nhất", "Có tiêu chí cụ thể và dùng để đánh giá ứng viên khi tuyển"],
+  ["Chủ yếu tự học, hoặc ai rảnh thì chỉ", "Có người hướng dẫn, nhưng chưa có kế hoạch và mốc kiểm tra rõ", "Có người phụ trách, kế hoạch hướng dẫn và mốc kiểm tra trước khi người mới tự nhận khách"],
+  ["Chưa có nội dung đào tạo chung", "Có đào tạo, nhưng chưa rõ từng vị trí cần học những gì", "Có nội dung theo từng vị trí, và sau khi học có kiểm tra nhân viên làm được chưa"],
+  ["Chủ yếu nhìn doanh số hoặc nhận xét theo cảm nhận", "Có xem cách nhân viên tư vấn khách, nhưng chưa đánh giá theo tiêu chí chung", "Có tiêu chí, xem tình huống tư vấn thật và chọn ra điểm cần rèn cho từng người"]],
   goi:["", "", "", ""],
   lam:"viết ra kiểu người cần tuyển, ai kèm người mới trong bao lâu, và danh sách kỹ năng mỗi nhân viên cần có",
   kq:["Có vẻ công ty đang tuyển theo cảm nhận và để người mới tự mày mò, nên người mới dễ nghỉ sớm và công ty phải tuyển lại liên tục.",
       "Đã có bản mô tả người cần tuyển hoặc người kèm, nhưng làm chưa đủ. Người mới vẫn học mỗi người một kiểu.",
-      "Công ty biết tuyển người thế nào, ai kèm người mới, và nhân viên biết làm được gì thì được lên chức."],
+      "Công ty biết tuyển người thế nào, ai kèm người mới, và biết từng nhân viên cần rèn thêm điều gì."],
   dau:["Viết tiêu chí tuyển nhân viên kinh doanh, và giao cho mỗi người mới một người kèm cụ thể trong 90 ngày đầu.",
        "Liệt kê các kỹ năng một nhân viên bán hàng cần có, rồi đánh dấu từng người mới còn thiếu kỹ năng nào để kèm đúng chỗ đó."]},
  {ten:"Ngân sách", anh:"Money", hoi:"Trả lương thưởng và chi phí ra sao?",
   danhGia:"Nhân viên có tự tính được tháng này mình nhận bao nhiêu không? Thưởng có trả đúng như đã báo không? Người chủ có biết mất bao nhiêu tiền để có 1 khách mua không?",
   viSao:"Nhân viên làm việc gì nhiều là do tiền thưởng trả cho việc đó. Cách trả không rõ thì nhân viên chạy theo đơn dễ, bỏ khách khó, còn người chủ không biết khách nào lãi, khách nào lỗ.",
   cau:[
-  "Nhân viên kinh doanh có tự tính được thu nhập tháng của mình không?",
-  "Chính sách thưởng của công ty có ổn định không?",
-  "Khi nhân viên kinh doanh nghỉ việc, khách của người đó được bàn giao thế nào?",
-  "Người chủ có biết chi phí để có một khách mua không?"],
+  "Nhân viên kinh doanh có tự tính được thu nhập từ kết quả làm việc của mình không?",
+  "Chính sách lương, hoa hồng và thưởng được thông báo thế nào?",
+  "Điều kiện được nhận hoa hồng, thưởng và ngày chi trả đã rõ chưa?",
+  "Công ty theo dõi chi phí của phòng kinh doanh ở mức nào?"],
   dap:[
-  ["Không, phải chờ công ty báo", "Tính được lương và hoa hồng, phần thưởng thì chưa chắc", "Tự tính được, ra gần đúng số công ty trả"],
-  ["Chưa có chính sách rõ, thưởng tùy từng tháng", "Có chính sách, nhưng hay thay đổi giữa kỳ", "Công bố từ đầu kỳ và giữ nguyên tới cuối kỳ"],
-  ["Chưa có quy định, xử lý tùy lúc", "Có cách làm quen thuộc, nhưng chưa thành quy định", "Có quy định bàn giao khách rõ ràng, kể cả hoa hồng nếu có"],
-  ["Chưa tính bao giờ", "Ước chừng được, nhưng chưa có con số rõ", "Biết con số cụ thể và theo dõi hằng tháng"]],
-  goi:["Có thưởng, hoa hồng thì tính cả phần đó.", "", "", "Ví dụ: tháng trước chi 30 triệu cho quảng cáo, có 15 khách mua, vậy mỗi khách tốn khoảng 2 triệu."],
+  ["Không, phải chờ công ty thông báo", "Tính được một phần, nhưng còn khoản chưa rõ", "Tự tính được thu nhập từ doanh số của mình và chính sách của công ty"],
+  ["Chưa có chính sách rõ", "Có chính sách, nhưng đôi khi thay đổi giữa kỳ, ảnh hưởng tới kết quả đã làm", "Thông báo trước khi áp dụng, thay đổi thì có ngày bắt đầu áp dụng rõ ràng"],
+  ["Chưa rõ, thường phải hỏi hoặc xử lý từng trường hợp", "Có quy định, nhưng còn trường hợp chưa rõ cách tính hoặc ngày trả", "Quy định rõ đơn nào được tính, điều kiện nhận và ngày chi trả"],
+  ["Chưa tổng hợp riêng chi phí của phòng kinh doanh", "Có tổng hợp một số khoản, nhưng chưa đủ hoặc chưa đều", "Theo dõi các khoản chính hằng tháng, và biết mất bao nhiêu tiền để có 1 khách mua"]],
+  goi:["Có thưởng, hoa hồng thì tính cả phần đó.", "", "", "Chi phí gồm lương, hoa hồng, thưởng, công cụ, quảng cáo. Ví dụ: tháng trước chi 30 triệu, có 15 khách mua, vậy mỗi khách tốn khoảng 2 triệu."],
   lam:"sửa cách tính lương thưởng để nhân viên dành thời gian cho đúng khách và đúng việc",
   kq:["Có vẻ nhân viên chưa tự tính được mình nhận bao nhiêu, hoặc thưởng bị đổi giữa chừng, nên không còn tin lời công ty hứa. Người chủ chưa biết mất bao nhiêu tiền để có 1 khách mua.",
-      "Cách trả lương thưởng đã có nhưng còn chỗ chưa rõ, ví dụ khách giao cho ai khi một nhân viên kinh doanh nghỉ việc.",
+      "Cách trả lương thưởng đã có nhưng còn chỗ chưa rõ, ví dụ đơn nào được tính hoa hồng và bao giờ được trả.",
       "Nhân viên tự tính được thu nhập của mình, và người chủ biết mất bao nhiêu tiền để có 1 khách mua."],
   dau:["Viết lại cách tính thu nhập trên 1 trang, báo từ đầu kỳ và giữ nguyên tới cuối kỳ.",
        "Tính chi phí để có một khách mua từ số liệu 3 tháng gần nhất."]},
@@ -260,14 +260,14 @@ const TRU = [
   viSao:"Thông tin khách nằm trong Zalo cá nhân thì một nhân viên kinh doanh nghỉ là công ty mất luôn nhóm khách người đó đang chăm sóc. Mua phần mềm khi mỗi người vẫn bán một kiểu thì phần mềm chỉ lưu lại đúng cảnh lộn xộn đó.",
   cau:[
   "Thông tin khách hàng đang được lưu ở đâu?",
-  "Khi nhân viên nghỉ việc, công ty có nắm được lịch sử trao đổi với khách không?",
-  "Báo giá gửi khách đang làm thế nào?",
-  "Quản lý biết số khách mới mỗi ngày bằng cách nào?"],
+  "Khi đổi người chăm sóc, người nhận có xem được lịch sử tư vấn không?",
+  "Nhân viên lấy tài liệu gửi khách như báo giá, giới thiệu sản phẩm ở đâu?",
+  "Khi cần xem tình hình khách hàng, quản lý lấy thông tin bằng cách nào?"],
   dap:[
-  ["Trong Zalo, điện thoại hoặc sổ riêng của từng nhân viên", "Có bảng tính hoặc phần mềm chung, nhưng nhiều khách vẫn chỉ nằm ở chỗ riêng", "Tất cả khách nằm ở một bảng tính hoặc phần mềm chung của công ty"],
-  ["Không, phải hỏi lại khách từ đầu", "Nắm được một phần, phần lớn vẫn mất", "Người nhận bàn giao xem được khách đã hỏi gì, được báo giá bao nhiêu"],
-  ["Mỗi người tự nhắn giá theo cách của mình", "Có mẫu báo giá, nhưng không phải ai cũng dùng", "Ai cũng dùng mẫu chung, giá lấy từ bảng giá chung"],
-  ["Không biết, hoặc phải hỏi từng người", "Có tổng hợp, nhưng cuối tuần hoặc cuối tháng mới có", "Mở phần mềm hoặc bảng tính là thấy ngay trong ngày"]],
+  ["Chủ yếu trong điện thoại, Zalo hoặc sổ riêng của từng nhân viên", "Có nơi lưu chung, nhưng thông tin còn thiếu hoặc mỗi chỗ một ít", "Thông tin cần thiết được cập nhật vào nơi lưu chung của công ty"],
+  ["Phải hỏi lại nhân viên cũ hoặc hỏi khách từ đầu", "Xem được một phần, nhưng còn thiếu thông tin quan trọng", "Xem được nhu cầu, nội dung đã trao đổi, báo giá và việc cần làm tiếp"],
+  ["Tự soạn, hoặc tìm trong tin nhắn và tệp riêng", "Có tài liệu chung, nhưng khó tìm hoặc không rõ bản nào mới nhất", "Có nơi lưu chung, dễ tìm và biết bản nào đang dùng"],
+  ["Phải hỏi từng nhân viên", "Có bảng tổng hợp, nhưng thông tin thường cập nhật chậm", "Mở bảng tính hoặc phần mềm chung là thấy thông tin đã cập nhật đúng hạn"]],
   goi:["Nơi chung có thể là phần mềm quản lý khách hàng hoặc một bảng tính chung.", "", "", ""],
   lam:"đưa thông tin khách và báo giá về một bảng tính chung, chọn công cụ theo cách bán của công ty",
   kq:["Có vẻ thông tin khách đang nằm trong Zalo và điện thoại của từng người, nên nhân viên kinh doanh nghỉ là công ty dễ mất khách. Quản lý muốn biết số khách mới thì phải đi hỏi.",
@@ -279,40 +279,40 @@ const TRU = [
   danhGia:"Quản lý xem những con số nào, xem lúc nào, và có biết sớm tháng này đạt hay hụt chỉ tiêu không.",
   viSao:"Tới cuối tháng mới xem doanh số thì hụt rồi, không kịp làm gì. Mỗi tuần xem vài con số thì còn kịp sửa.",
   cau:[
-  "Chỉ tiêu doanh số từng tháng được đặt thế nào?",
-  "Quản lý biết tháng này có đạt chỉ tiêu không từ lúc nào?",
-  "Quản lý có theo dõi số khách ở từng bước bán hàng không?",
-  "Quản lý có theo dõi thời gian trả lời khách mới không?"],
+  "Chỉ tiêu doanh số được đặt dựa trên cơ sở nào?",
+  "Trong tháng, công ty dự báo khả năng đạt chỉ tiêu thế nào?",
+  "Công ty theo dõi khách qua từng bước bán hàng ở mức nào?",
+  "Ngoài doanh số, công ty theo dõi con số nào để phát hiện vấn đề sớm?"],
   dap:[
-  ["Chưa đặt chỉ tiêu theo tháng", "Chia đều chỉ tiêu năm cho 12 tháng", "Đặt theo mùa vụ của ngành, dựa trên số bán năm trước"],
-  ["Hết tháng mới biết", "Gần cuối tháng, khi đã khó xoay xở", "Ngay giữa tháng đã dự báo được và biết cần làm thêm gì"],
-  ["Chưa theo dõi", "Có xem, nhưng không đều", "Xem hằng tuần, biết khách rớt nhiều ở bước nào"],
-  ["Chưa theo dõi", "Thỉnh thoảng kiểm tra, thường khi có khách phàn nàn", "Xem hằng tuần, biết khách chờ trung bình bao lâu"]],
-  goi:["Theo mùa vụ: tháng đông khách đặt cao hơn, tháng vắng đặt thấp hơn.", "", "Ví dụ: tuần này 40 khách hỏi, 15 khách hẹn gặp, 8 khách nhận báo giá, 3 khách mua.", ""],
+  ["Chủ yếu theo mức người chủ mong muốn", "Có dựa trên kết quả trước đây, nhưng chưa xét đủ nguồn khách và nhân sự", "Dựa trên kết quả trước đây, nguồn khách và khả năng bán của từng người"],
+  ["Chủ yếu chờ tới cuối tháng mới biết", "Có ước tính, nhưng phần lớn theo cảm nhận", "Cập nhật đều, dựa trên số khách đang có khả năng mua và ngày khách dự kiến mua"],
+  ["Chủ yếu biết số khách và số đơn cuối cùng", "Có số liệu một số bước, nhưng chưa theo dõi đều", "Theo dõi đều và biết bước nào đang mất nhiều khách"],
+  ["Chưa có con số cụ thể", "Có theo dõi vài con số, nhưng chưa dùng đều để điều chỉnh công việc", "Có con số phù hợp cho từng vị trí và xem định kỳ để biết việc cần sửa"]],
+  goi:["Ngành có mùa vụ thì tính thêm tháng cao điểm, tháng thấp điểm.", "", "Ví dụ: tuần này 40 khách hỏi, 15 khách hẹn gặp, 8 khách nhận báo giá, 3 khách mua.", "Ví dụ: khách mới chờ bao lâu mới được trả lời, số cuộc hẹn gặp được khách, số khách được chăm sóc đúng hẹn."],
   lam:"chọn vài con số xem mỗi tuần để sửa kịp trước cuối tháng",
   kq:["Có vẻ quản lý chỉ thấy doanh số khi tháng đã hết, nên biết hụt chỉ tiêu thì đã muộn.",
-      "Đã xem số liệu nhưng chưa đều đặn hằng tuần, hoặc chỉ tiêu vẫn chia đều cho 12 tháng.",
+      "Đã xem số liệu nhưng chưa đều đặn hằng tuần, hoặc chỉ tiêu chưa dựa trên số khách và số nhân viên kinh doanh thật.",
       "Quản lý xem số liệu mỗi tuần và biết sớm tháng này đạt hay hụt."],
   dau:["Chọn 3 con số xem mỗi tuần, ví dụ số khách mới, số khách tới bước báo giá, và thời gian trả lời khách mới.",
-       "Chia lại chỉ tiêu theo tháng cao điểm, tháng thấp điểm, rồi xem số liệu vào một buổi cố định mỗi tuần."]},
+       "Đặt lại chỉ tiêu theo kết quả tháng trước, số khách đang có và số nhân viên kinh doanh, rồi xem số liệu vào một buổi cố định mỗi tuần."]},
  {ten:"Điều hành", anh:"Management", hoi:"Điều hành ra sao?",
-  danhGia:"Quản lý dành thời gian cho việc gì, họp tuần có ra việc cụ thể không, và việc nào quản lý được tự quyết.",
+  danhGia:"Quản lý có lịch xem kết quả với nhân viên không, họp tuần có ra việc cụ thể không, và việc nào quản lý được tự quyết.",
   viSao:"Điều hành là việc nhắc và kiểm tra để 6 trụ cột kia được làm tới nơi. Không có quản lý thì việc gì cũng dồn về người chủ, và cách làm mới bị bỏ sau vài tuần.",
   cau:[
-  "Thời gian của quản lý đang dành cho việc gì nhiều nhất?",
-  "Họp tuần của phòng kinh doanh kết thúc thế nào?",
-  "Việc nào quản lý được tự quyết, việc nào phải hỏi người chủ?",
-  "Khi công ty áp dụng cách làm mới, chuyện gì thường xảy ra?"],
+  "Việc xem kết quả và hỗ trợ nhân viên được quản lý làm thế nào?",
+  "Sau buổi họp kinh doanh, công việc được theo dõi thế nào?",
+  "Quyền quyết định của quản lý và nhân viên đã rõ tới đâu?",
+  "Khi áp dụng quy trình hoặc công cụ mới, công ty duy trì bằng cách nào?"],
   dap:[
-  ["Chủ yếu tự bán hàng", "Vừa bán vừa kèm, chưa có thời gian cố định để kèm", "Kèm cặp nhân viên nhiều hơn tự bán hàng"],
-  ["Không họp tuần, hoặc họp xong không ai nhận việc gì", "Có giao việc, nhưng không có hạn hoặc tuần sau không ai kiểm tra", "Mỗi người nhận việc cụ thể có hạn, tuần sau kiểm tra lại"],
-  ["Chưa phân, việc gì cũng hỏi người chủ", "Có phân quyền, nhưng chưa rõ, hay phải hỏi lại", "Phân quyền rõ ràng, ai cũng biết"],
-  ["Vài tuần sau mọi người lại làm như cũ", "Một số người làm theo, một số không", "Quản lý theo sát tới khi tất cả cùng làm theo"]],
-  goi:["", "", "Công ty chưa có quản lý riêng: chấm theo việc nào nhân viên được tự quyết.", "Ví dụ: chuyển sang ghi khách vào phần mềm, đổi mẫu báo giá."],
+  ["Chủ yếu khi có vấn đề hoặc thiếu doanh số", "Có làm, nhưng chưa có lịch cố định", "Có lịch cố định để xem kết quả, giúp nhân viên xử lý chỗ khó và kiểm tra tiến độ"],
+  ["Chưa chốt rõ ai cần làm gì", "Có giao việc, nhưng thiếu hạn hoặc ít kiểm tra lại", "Có người chịu trách nhiệm, có hạn và kiểm tra kết quả ở buổi họp sau"],
+  ["Phần lớn việc đều phải hỏi người chủ", "Có phân quyền, nhưng nhiều trường hợp vẫn phải hỏi lại vì chưa rõ", "Rõ việc nào được tự quyết và việc nào phải xin duyệt"],
+  ["Thông báo lúc đầu rồi để mọi người tự làm", "Có nhắc nhở, nhưng chưa kiểm tra đều", "Có người phụ trách, hướng dẫn và kiểm tra tới khi cả nhóm quen cách làm mới"]],
+  goi:["Công ty chưa có quản lý riêng: chấm theo việc người chủ đang làm.", "", "Công ty chưa có quản lý riêng: chấm theo việc nào nhân viên được tự quyết.", "Ví dụ: chuyển sang ghi khách vào phần mềm, đổi mẫu báo giá."],
   lam:"sắp lịch họp tuần, lịch kèm nhân viên kinh doanh và phân quyền để việc không dồn về người chủ",
-  kq:["Có vẻ quản lý vẫn phải tự đi bán là chính, họp tuần xong không ai nhận việc, nên việc lại dồn về người chủ. Thường đây không phải lỗi của ai, mà vì công ty chưa xếp lịch kèm nhân viên và chưa nói rõ việc nào quản lý được tự quyết.",
-      "Đã có họp và kèm nhân viên kinh doanh, nhưng lúc có lúc không, và quyền quyết định của quản lý chưa rõ.",
-      "Quản lý kèm nhân viên, họp tuần ra việc cụ thể, và biết rõ việc nào mình được tự quyết."],
+  kq:["Có vẻ quản lý chỉ ngồi xem kết quả khi đã có chuyện, họp tuần xong không ai nhận việc, nên việc lại dồn về người chủ. Thường đây không phải lỗi của ai, mà vì công ty chưa xếp lịch xem kết quả với nhân viên và chưa nói rõ việc nào quản lý được tự quyết.",
+      "Đã có họp và có xem kết quả với nhân viên kinh doanh, nhưng lúc có lúc không, và quyền quyết định của quản lý chưa rõ.",
+      "Quản lý xem kết quả với nhân viên theo lịch, họp tuần ra việc cụ thể, và biết rõ việc nào mình được tự quyết."],
   dau:["Đặt lịch họp tuần 30 phút, kết thúc bằng việc giao cho từng người, và tuần sau xem lại việc đó.",
        "Viết ra việc nào quản lý tự quyết, việc nào phải hỏi người chủ, rồi báo cho cả nhóm."]}
 ];
@@ -351,9 +351,9 @@ const CAU = {
  "1.3":{ngan:"Giảm giá theo chính sách chung",
   rr:"Giá đang phụ thuộc vào nhân viên kinh doanh và vào khả năng mặc cả của khách. Công ty có thể mất lợi nhuận ở từng đơn mà không thấy, còn khách cũ biết được thì dễ mất lòng tin.",
   hoi:"Tháng vừa rồi, mức giảm giá cao nhất là bao nhiêu, ai quyết định, và đơn đó còn lãi không?"},
- "1.4":{ngan:"Có quy tắc chia khách mới",
-  rr:"Khách tốt dồn về người nhanh tay chứ không về người hợp nhất. Nhân viên kinh doanh dễ giành khách với nhau, và có khách mới bị bỏ quên vì ai cũng tưởng người khác đã nhận.",
-  hoi:"Khách mới hỏi hôm qua đang do ai chăm sóc, và ai quyết định giao cho người đó?"},
+"1.4":{ngan:"Biết nguồn nào mang lại khách mua",
+  rr:"Không biết nguồn nào mang lại khách mua thì tiền quảng cáo và công sức tìm khách có thể đang dồn vào nguồn chỉ đem lại khách hỏi cho biết.",
+  hoi:"Tháng vừa rồi khách mua đến từ những nguồn nào, và nguồn nào tốn tiền nhất?"},
  "2.1":{ngan:"Các bước bán đã viết ra",
   rr:"Cách bán chỉ nằm trong đầu từng người. Người giỏi nghỉ là cách bán đó đi theo, còn người mới phải tự đoán.",
   hoi:"Người mới vào tuần sau sẽ học cách bán từ tài liệu nào, hay từ ai?"},
@@ -372,21 +372,21 @@ const CAU = {
  "3.2":{ngan:"Người mới có người kèm 90 ngày",
   rr:"Người mới tự mày mò thì học theo người ngồi gần nhất, kể cả thói quen chưa tốt. Người mới dễ nghỉ sớm, công ty mất cả công tuyển lẫn những khách đã giao cho người mới.",
   hoi:"Người mới vào gần nhất mất bao lâu mới có đơn đầu tiên, và ai đã kèm người đó?"},
- "3.3":{ngan:"Có danh sách kỹ năng để đào tạo",
-  rr:"Không có danh sách kỹ năng thì dạy theo hứng từng lúc, và không biết nhân viên kinh doanh yếu ở đâu để kèm đúng chỗ.",
-  hoi:"Nhân viên kinh doanh yếu nhất hiện nay đang thiếu kỹ năng nào? Quản lý và chính người đó có nói giống nhau không?"},
- "3.4":{ngan:"Người giỏi biết mình có thể lên vị trí nào",
-  rr:"Người giỏi chưa thấy đường đi lên ở công ty thì có thể sẽ tìm ở nơi khác. Nếu khách của người giỏi chưa nằm ở bảng tính hoặc phần mềm chung của công ty, công ty có thể mất cả người lẫn khách.",
-  hoi:"Nhân viên kinh doanh giỏi nhất biết phải đạt gì thì được tăng lương hoặc lên chức không? Lần cuối công ty nói chuyện này với người đó là khi nào?"},
+"3.3":{ngan:"Đào tạo theo từng vị trí",
+  rr:"Không có nội dung đào tạo theo vị trí thì dạy theo hứng từng lúc, và không biết sau khi học nhân viên đã làm được chưa.",
+  hoi:"Người mới vào gần nhất được đào tạo những nội dung gì, và sau đó ai kiểm tra người đó làm được chưa?"},
+"3.4":{ngan:"Biết từng nhân viên cần rèn thêm điều gì",
+  rr:"Chỉ nhìn doanh số thì biết ai bán ít nhưng không biết vì sao. Đào tạo chung cho cả nhóm thì người yếu ở chỗ nào vẫn yếu ở chỗ đó.",
+  hoi:"Nhân viên kinh doanh bán ít nhất hiện nay đang yếu ở bước nào? Quản lý và chính người đó có nói giống nhau không?"},
  "4.1":{ngan:"Nhân viên kinh doanh tự tính được thu nhập",
   rr:"Nhân viên kinh doanh không tự tính được thu nhập thì không biết làm thêm việc gì sẽ được thêm bao nhiêu, nên chính sách thưởng dễ mất sức kéo.",
   hoi:"Giữa tháng hỏi một nhân viên kinh doanh “tháng này em được bao nhiêu?”, người đó có trả lời được không?"},
  "4.2":{ngan:"Thưởng báo trước, không đổi giữa chừng",
   rr:"Đổi cách thưởng giữa kỳ dễ làm nhân viên kinh doanh mất niềm tin. Lần sau công ty công bố thưởng, nhân viên kinh doanh có thể không tin là thật.",
   hoi:"Trong năm qua, cách tính thưởng đã đổi giữa kỳ mấy lần, và nhân viên kinh doanh phản ứng thế nào?"},
- "4.3":{ngan:"Có quy định giao lại khách khi nhân viên kinh doanh nghỉ",
-  rr:"Khi nhân viên kinh doanh nghỉ, khách của người nghỉ không có ai nhận rõ ràng. Khách bị bỏ rơi, hoặc người ở lại tranh nhau hoa hồng.",
-  hoi:"Nhân viên kinh doanh nghỉ gần nhất đang chăm sóc bao nhiêu khách? Những khách đó bây giờ ai chăm sóc?"},
+"4.3":{ngan:"Rõ điều kiện nhận hoa hồng và ngày trả",
+  rr:"Điều kiện hoa hồng chưa rõ thì cuối tháng hay có tranh luận về đơn nào được tính, và nhân viên kinh doanh bớt tin vào chính sách.",
+  hoi:"Tháng vừa rồi có đơn nào nhân viên và công ty tính hoa hồng khác nhau không?"},
  "4.4":{ngan:"Biết chi phí để có một khách mua",
   rr:"Không biết tốn bao nhiêu để có một khách mua thì không biết tăng quảng cáo là lãi hay lỗ.",
   hoi:"Tháng trước công ty chi bao nhiêu cho quảng cáo và hoa hồng, và có bao nhiêu khách mua?"},
@@ -396,27 +396,27 @@ const CAU = {
  "5.2":{ngan:"Biết nhân viên kinh doanh đã trao đổi gì với khách",
   rr:"Người nhận lại khách phải hỏi lại từ đầu. Khách thấy công ty không nắm chuyện của mình và dễ bỏ đi.",
   hoi:"Lần gần nhất chuyển khách cho người khác, người nhận có biết khách đã được báo giá bao nhiêu không?"},
- "5.3":{ngan:"Báo giá dùng mẫu chung",
-  rr:"Mỗi người báo giá một kiểu thì dễ sai giá, sai điều khoản, và khách khó tin vào giá công ty đưa ra.",
+"5.3":{ngan:"Tài liệu gửi khách để ở nơi chung",
+  rr:"Mỗi người tự soạn báo giá và tài liệu thì dễ gửi sai giá hoặc gửi bản cũ, và khách khó tin vào thông tin công ty đưa ra.",
   hoi:"Đã có lúc nào 2 khách nhận 2 báo giá khác nhau cho cùng một sản phẩm chưa?"},
  "5.4":{ngan:"Quản lý tự xem được số khách mới",
   rr:"Quản lý phải hỏi từng người mới biết tình hình, nên số liệu chậm và dễ thiếu. Khách mới có thể bị bỏ quên mà không ai phát hiện.",
   hoi:"Hôm qua công ty có bao nhiêu khách mới, và quản lý mất bao lâu mới có con số đó?"},
- "6.1":{ngan:"Chỉ tiêu tháng theo mùa bán thật",
-  rr:"Chỉ tiêu chia đều thì tháng thấp điểm dễ hụt, tháng cao điểm lại đạt dễ. Nhân viên kinh doanh dần quen với chuyện hụt chỉ tiêu, và chỉ tiêu không còn được coi là mục tiêu thật.",
-  hoi:"Tháng nào trong năm doanh số cao nhất và thấp nhất? Chỉ tiêu các tháng đó có khác nhau không?"},
+"6.1":{ngan:"Chỉ tiêu dựa trên số liệu thật",
+  rr:"Chỉ tiêu đặt theo mong muốn thì có tháng quá xa, có tháng quá dễ. Nhân viên kinh doanh dần quen với chuyện hụt chỉ tiêu, và chỉ tiêu không còn được coi là mục tiêu thật.",
+  hoi:"Chỉ tiêu tháng này được tính từ những con số nào, và tháng trước công ty đạt bao nhiêu phần?"},
  "6.2":{ngan:"Giữa tháng biết đạt hay hụt",
   rr:"Biết hụt chỉ tiêu khi tháng đã hết thì không còn thời gian để sửa.",
   hoi:"Tháng gần nhất hụt chỉ tiêu, công ty biết điều đó từ ngày nào?"},
  "6.3":{ngan:"Xem số khách ở từng bước mỗi tuần",
   rr:"Không biết khách đang dừng ở bước nào thì không biết phải sửa ở đâu: thiếu khách mới, tư vấn chưa tốt, hay báo giá xong không ai hỏi lại.",
   hoi:"Trong 10 khách hỏi giá, bao nhiêu khách tới được bước báo giá, và bao nhiêu khách mua?"},
- "6.4":{ngan:"Xem thời gian trả lời khách mới",
-  rr:"Khách hỏi giá có thể đang hỏi cả nơi khác cùng lúc. Không đo thời gian trả lời thì không biết bao nhiêu khách đã đi mất chỉ vì phải chờ.",
-  hoi:"Tuần vừa rồi, khách mới chờ lâu nhất bao lâu mới được trả lời?"},
- "7.1":{ngan:"Quản lý kèm nhân viên kinh doanh nhiều hơn tự bán",
-  rr:"Quản lý mải tự bán thì không ai kèm nhân viên kinh doanh, và doanh số cả nhóm phụ thuộc vào doanh số của chính quản lý.",
-  hoi:"Tuần vừa rồi, quản lý dành bao nhiêu giờ ngồi nghe và góp ý cho nhân viên kinh doanh, bao nhiêu giờ tự bán?"},
+"6.4":{ngan:"Có con số để thấy vấn đề sớm",
+  rr:"Chỉ nhìn doanh số thì khi thấy tụt đã muộn. Những con số như khách mới chờ bao lâu mới được trả lời, hay số khách hẹn gặp được, thường tụt trước doanh số vài tuần. Quản lý xem đều thì còn kịp sửa.",
+  hoi:"Ngoài doanh số, tuần vừa rồi quản lý đã xem con số nào, ví dụ khách mới chờ bao lâu mới được trả lời?"},
+"7.1":{ngan:"Có lịch cố định để xem kết quả với nhân viên",
+  rr:"Quản lý chỉ ngồi với nhân viên khi đã thiếu doanh số thì vấn đề thường đã kéo dài vài tuần, và nhân viên xem buổi gặp đó là bị nhắc nhở.",
+  hoi:"Tuần vừa rồi, quản lý đã ngồi xem kết quả với bao nhiêu nhân viên kinh doanh, và vì sao lại ngồi?"},
  "7.2":{ngan:"Họp tuần ra việc cụ thể",
   rr:"Họp không ra việc cụ thể thì tuần sau lại bàn đúng vấn đề cũ, và nhân viên kinh doanh xem buổi họp là thủ tục.",
   hoi:"Những việc giao trong buổi họp tuần trước, bao nhiêu việc đã xong?"},
@@ -433,7 +433,7 @@ const RR1 = {
  "1.1":"Công ty đã có ý về khách hàng mục tiêu, nhưng mỗi người hiểu mỗi kiểu. Người nào hiểu lệch thì vẫn mất nhiều thời gian chạy theo khách khó mua.",
  "1.2":"Có nhân viên nói được vì sao khách chọn công ty mình, có người chưa nói được. Khách của những người này dễ quay lại hỏi vì sao giá khác nhau.",
  "1.3":"Đã có chính sách giảm giá nhưng vẫn còn trường hợp nhân viên kinh doanh tự quyết. Mỗi lần nhân viên tự giảm như vậy, công ty có thể mất một phần tiền lãi mà không ai hay.",
- "1.4":"Đã có cách chia khách nhưng chưa phải ai cũng biết hoặc làm theo, nên vẫn có lúc khách mới không rõ ai nhận.",
+"1.4":"Đã biết khách đến từ đâu nhưng chưa biết nguồn nào mang lại khách mua, nên vẫn khó quyết dồn tiền vào nguồn nào.",
  "2.1":"Mới có một phần cách bán được viết ra giấy, phần còn lại nằm trong đầu từng người. Người mới học được phần đã viết, còn phần kia phải tự mò.",
  "2.2":"Một số người làm theo các bước, số còn lại chưa. Khi 2 nhân viên bán được số đơn khác nhau, khó biết là do cách bán khác hay do 1 người bỏ sót bước.",
  "2.3":"Việc hẹn ngày hỏi lại làm chưa đủ. Những khách chưa được hẹn ngày thì dễ bị bỏ quên.",
@@ -441,20 +441,20 @@ const RR1 = {
  "3.1":"Đã có tiêu chí tuyển nhưng viết chưa đủ, và không phải lần phỏng vấn nào cũng dùng. Vì vậy có lần người chủ vẫn chọn người theo cảm giác.",
  "3.2":"Người mới mới được kèm một phần. Phần phải tự mò một mình là chỗ dễ khiến họ bỏ việc sớm.",
  "3.3":"Đã có danh sách kỹ năng cần có, nhưng không phải người mới nào cũng được dạy theo danh sách đó. Vì vậy có người mới vẫn thiếu vài kỹ năng.",
- "3.4":"Đường lên lương, lên chức đã có nhưng chưa rõ. Người giỏi chưa biết mình phải đạt con số nào thì được lên, nên dễ đi tìm chỗ khác rõ hơn.",
+"3.4":"Có xem cách nhân viên tư vấn nhưng chưa theo tiêu chí chung, nên mỗi lần góp ý một kiểu và nhân viên khó biết mình cần sửa gì trước.",
  "4.1":"Một số nhân viên kinh doanh tự tính được thu nhập, số còn lại phải chờ công ty báo. Với số nhân viên còn lại, họ chưa biết bán thêm 1 đơn thì được thêm bao nhiêu tiền.",
  "4.2":"Cách thưởng đã báo trước nhưng có lúc vẫn đổi giữa kỳ. Chỉ cần vài lần như vậy, nhân viên kinh doanh sẽ bớt tin vào thưởng.",
- "4.3":"Đã có cách xử lý khi nhân viên kinh doanh nghỉ nhưng chưa thành quy định rõ, nên dễ phát sinh tranh cãi về khách và hoa hồng.",
+"4.3":"Đã có quy định nhưng còn trường hợp chưa rõ, như khách trả chậm hay đổi đơn, nên vẫn dễ có tranh luận về hoa hồng.",
  "4.4":"Người chủ mới biết được một phần số tiền bỏ ra cho mỗi khách mua hàng. Số chưa đủ nên khi quyết định chi thêm hay bớt tiền tìm khách, người chủ vẫn phải đoán.",
  "5.1":"Một phần thông tin khách đã nằm trong bảng tính hoặc phần mềm chung của công ty. Phần còn lại vẫn nằm trong Zalo và điện thoại riêng của từng người, và đây là phần công ty có thể mất.",
  "5.2":"Có lúc biết nhân viên kinh doanh đã trao đổi gì với khách, có lúc không. Người nhận lại khách vẫn có thể phải hỏi lại từ đầu.",
- "5.3":"Đã có mẫu báo giá chung nhưng chưa phải ai cũng dùng, nên vẫn có báo giá lệch giá hoặc lệch điều khoản.",
+"5.3":"Đã có tài liệu chung nhưng khó tìm hoặc không rõ bản nào mới, nên vẫn có lúc khách nhận bản cũ hoặc sai giá.",
  "5.4":"Quản lý xem được một phần, phần còn lại vẫn phải hỏi, nên con số về khách mới dễ thiếu.",
- "6.1":"Chỉ tiêu đã tính tới mùa cao điểm, mùa thấp điểm nhưng chưa sát với số bán thật. Nên có tháng đặt quá dễ, có tháng đặt quá khó.",
+"6.1":"Chỉ tiêu đã dựa vào kết quả cũ nhưng chưa tính đủ nguồn khách và số nhân viên kinh doanh. Nên có tháng đặt quá dễ, có tháng đặt quá khó.",
  "6.2":"Giữa tháng có ước được kết quả nhưng chưa chắc, nên có lúc vẫn biết hụt khi đã muộn.",
  "6.3":"Có xem khách đang ở bước nào, nhưng không tuần nào cũng xem. Tuần bỏ xem thì không ai biết khách đang kẹt ở đâu.",
- "6.4":"Có lúc quản lý xem khách mới được trả lời sau bao lâu, có lúc không. Nên khách nhắn ngoài giờ không biết bao giờ mới có người trả lời.",
- "7.1":"Quản lý có kèm nhân viên kinh doanh nhưng vẫn dành nhiều thời gian tự bán. Khi bận, việc kèm là việc bị bỏ trước.",
+"6.4":"Có xem vài con số ngoài doanh số nhưng chưa đều, nên chuyện như khách mới phải chờ lâu vẫn có thể kéo dài mà không ai thấy.",
+"7.1":"Có xem kết quả với nhân viên nhưng chưa theo lịch, nên khi bận thì việc này bị bỏ trước.",
  "7.2":"Họp tuần mới chốt được một phần việc cụ thể. Việc nào chưa rõ ai làm, bao giờ xong thì tuần sau lại phải bàn lại.",
  "7.3":"Một số việc đã rõ quản lý tự quyết, số còn lại vẫn phải hỏi người chủ.",
  "7.4":"Khi đổi cách làm, mới có người theo sát một phần. Cách mới vẫn có thể bị bỏ dở trước khi cả nhóm làm quen."
@@ -467,7 +467,7 @@ const RUI_RO = [
   ht:"Khách đã nhận báo giá mà chưa mua thường chưa từ chối. Họ chỉ đang cân nhắc. Nếu không ai hẹn ngày nhắn hỏi lại, và quản lý không biết khách đang kẹt ở bước nào, thì số khách này cứ thế biến mất. Công ty lại tưởng mình thiếu khách, bỏ thêm tiền đi tìm khách mới, rồi khách mới cũng rơi mất đúng chỗ đó.",
   dh:["Chi phí tìm khách mới tăng mà doanh số không tăng theo","Nhân viên hay nói “khách hỏi xong rồi không nói gì nữa”","Hỏi tháng này có bao nhiêu khách đang cân nhắc thì không ai trả lời chắc được"],
   hoi:"Mở danh sách khách đã nhận báo giá trong 30 ngày qua mà chưa mua. Bao nhiêu người trong đó có ngày hẹn hỏi lại?"},
- {ten:"Mất khách khi nhân viên kinh doanh nghỉ việc", can:["5.1","5.2","4.3","3.4"],
+ {ten:"Mất khách khi nhân viên kinh doanh nghỉ việc", can:["5.1","5.2"],
   ht:"Khi một nhân viên nghỉ, khách của người đó thường đi theo. Người nhận lại không biết người kia đã hứa gì, báo giá bao nhiêu, nên khách phải kể lại từ đầu và dễ bỏ đi. Nếu người nghỉ lại là người bán giỏi, công ty mất cả người lẫn khách.",
   dh:["Có người nghỉ là doanh số từ nhóm khách của người đó tụt thấy rõ","Khách gọi tới hỏi người cũ, người nhận thì không biết chuyện trước đó","Người bán giỏi nhất giữ phần lớn thông tin khách trong điện thoại riêng"],
   hoi:"Lần gần nhất có người nghỉ, công ty giữ lại được bao nhiêu khách của người đó? Người nhận lại có đọc được lịch sử trao đổi không?"},
@@ -487,7 +487,7 @@ const RUI_RO = [
   ht:"Khách còn phân vân thì giảm giá là cách dễ nhất. Nhưng làm vậy doanh số có thể tăng mà tiền lãi không tăng. Khách cũ biết mình mua giá cao hơn thì sẽ thấy bất công.",
   dh:["Doanh số tăng mà tiền lãi không tăng theo","Khách quen nói “lần trước bạn kia được giảm nhiều hơn em”","Nhân viên hay xin thêm quyền giảm giá để khách chịu mua"],
   hoi:"Trong 10 đơn gần nhất, bao nhiêu đơn có giảm giá? Ai quyết định, và dựa vào đâu?"},
- {ten:"Khách mới phải chờ lâu mới được trả lời", can:["6.4","1.4","5.4"],
+ {ten:"Khách mới phải chờ lâu mới được trả lời", can:["6.4","5.4"],
   ht:"Khách hỏi giá thường hỏi nhiều nơi cùng lúc, nơi nào trả lời sau là dễ mất khách. Và có thể có khách vừa hỏi đã phải chờ, vì ai cũng nghĩ người kia đã nhận.",
   dh:["Tin nhắn của khách nằm qua đêm mới có người trả lời","Nhân viên nói “em tưởng anh ấy nhận rồi”","Số khách hỏi tăng mà số khách hẹn gặp không tăng theo"],
   hoi:"Lấy 10 khách hỏi giá gần nhất. Từ lúc khách nhắn đến lúc có người trả lời là bao lâu, và ai là người nhận?"},
@@ -495,7 +495,7 @@ const RUI_RO = [
   ht:"Cách làm mới thường chỉ được vài tuần rồi mọi người quay lại cách cũ. Công ty đã bỏ tiền mua phần mềm, mua công cụ, mà mỗi người vẫn bán một kiểu.",
   dh:["Công ty từng dùng phần mềm hoặc bảng tính chung, nhưng giờ ít người cập nhật","Nhân viên ghi khách vào bảng tính chung cho có, thông tin thật vẫn nằm ở Zalo","Mỗi lần đổi cách làm chỉ giữ được vài tuần"],
   hoi:"Lần gần nhất công ty đổi một cách làm, sau 2 tháng còn bao nhiêu người làm theo? Ai là người theo dõi?"},
- {ten:"Thưởng chưa tạo được động lực", can:["4.1","4.2","6.1"],
+ {ten:"Thưởng chưa tạo được động lực", can:["4.1","4.2","4.3"],
   ht:"Khi không thấy rõ bán thêm 1 đơn thì được thêm bao nhiêu tiền, nhiều người sẽ chỉ bán vừa đủ để giữ mức thu nhập đang có.",
   dh:["Nhân viên ít hỏi về chỉ tiêu và thưởng","Cuối tháng hay có thắc mắc về cách tính lương","Người bán giỏi và người bán trung bình nhận thu nhập gần bằng nhau"],
   hoi:"Tháng vừa rồi, người bán giỏi nhất và người bán trung bình chênh nhau bao nhiêu tiền thu nhập?"}
@@ -538,7 +538,7 @@ const LAM = {
  "1.1":"Ngồi với đội ngũ viết ra chân dung khách hàng mục tiêu và kiểu khách không nên nhận, gọn trong 1 trang.",
  "1.2":"Hỏi 5 khách mua gần nhất vì sao chọn công ty, rồi cả nhóm chốt 1 câu để ai cũng nói giống nhau với khách.",
  "1.3":"Viết chính sách giảm giá chung: ai được giảm, giảm tới đâu, mức nào phải hỏi người chủ.",
- "1.4":"Viết quy tắc chia khách mới và báo cho cả nhóm, kể cả khách hỏi ngoài giờ thì giao cho ai.",
+"1.4":"Ghi nguồn của từng khách vào bảng tính chung, cuối tháng đếm xem mỗi nguồn có bao nhiêu khách mua.",
  "2.1":"Hỏi người bán giỏi nhất làm từng việc gì, từ lúc khách hỏi tới lúc khách mua. Viết thành các bước rồi cho cả nhóm làm thử.",
  "2.2":"Chọn 1 bước hay bị bỏ nhất, hướng dẫn cả nhóm làm đúng bước đó trong 2 tuần.",
  "2.3":"Lập danh sách khách đang cân nhắc, mỗi khách có một ngày hẹn gọi lại.",
@@ -546,20 +546,20 @@ const LAM = {
  "3.1":"Viết ra trên 1 trang kiểu người cần tuyển làm nhân viên kinh doanh, dùng cho lần tuyển tới.",
  "3.2":"Chọn sẵn tên 1 nhân viên có kinh nghiệm để kèm mỗi người mới trong 90 ngày đầu.",
  "3.3":"Liệt kê các kỹ năng một nhân viên bán hàng cần có, rồi đánh dấu từng người mới còn thiếu kỹ năng nào để kèm đúng chỗ đó.",
- "3.4":"Viết ra nhân viên kinh doanh phải đạt gì thì được tăng lương hoặc lên chức, rồi nói chuyện riêng với từng người giỏi.",
+"3.4":"Mỗi tháng nghe lại 2 cuộc tư vấn của từng nhân viên kinh doanh, chấm theo cùng một bảng tiêu chí và chọn 1 điểm cần rèn.",
  "4.1":"Viết lại cách tính thu nhập trên 1 trang để mỗi nhân viên kinh doanh tự tính được.",
  "4.2":"Báo cách tính thưởng từ đầu kỳ và giữ nguyên tới cuối kỳ.",
- "4.3":"Viết quy định giao lại khách khi nhân viên kinh doanh nghỉ, kể cả hoa hồng của những khách đó.",
+"4.3":"Viết rõ đơn nào được tính hoa hồng, điều kiện nhận và ngày trả, kể cả khách trả chậm hoặc đổi đơn.",
  "4.4":"Tính chi phí để có một khách mua từ số liệu 3 tháng gần nhất.",
  "5.1":"Đưa thông tin khách về một bảng tính hoặc phần mềm chung của công ty. Chưa có phần mềm thì dùng bảng tính chung trước.",
  "5.2":"Cả nhóm chốt 3 mục phải ghi lại sau mỗi lần nói chuyện với khách: khách hỏi gì, đã báo giá bao nhiêu, hẹn gì.",
- "5.3":"Làm một mẫu báo giá chung cho cả nhóm.",
+"5.3":"Để báo giá và tài liệu giới thiệu vào một thư mục chung, ghi rõ bản nào đang dùng.",
  "5.4":"Ghi mọi khách mới vào bảng tính chung ngay trong ngày, để quản lý tự mở ra xem mà không phải hỏi.",
- "6.1":"Chia lại chỉ tiêu theo tháng cao điểm và tháng thấp điểm của ngành.",
+"6.1":"Tính lại chỉ tiêu tháng từ kết quả 3 tháng gần nhất, số khách đang có và số nhân viên kinh doanh, kể cả mùa cao điểm của ngành.",
  "6.2":"Chọn một ngày giữa tháng để quản lý ước tháng đó đạt bao nhiêu phần chỉ tiêu.",
  "6.3":"Xem số khách ở từng bước bán vào một buổi cố định mỗi tuần.",
- "6.4":"Ghi lại thời gian trả lời khách mới và xem con số này mỗi tuần.",
- "7.1":"Dành lịch cố định mỗi tuần để quản lý ngồi nghe và góp ý cho từng nhân viên kinh doanh.",
+"6.4":"Chọn 2 tới 3 con số giúp thấy vấn đề sớm, ví dụ khách mới chờ bao lâu mới được trả lời, và xem mỗi tuần.",
+"7.1":"Đặt lịch cố định mỗi tuần để quản lý xem kết quả với từng nhân viên kinh doanh và giúp từng người xử lý chỗ khó.",
  "7.2":"Đặt lịch họp tuần 30 phút, kết thúc bằng việc giao cho từng người, và tuần sau xem lại việc đó.",
  "7.3":"Viết ra việc nào quản lý tự quyết, việc nào phải hỏi người chủ, rồi báo cho cả nhóm.",
  "7.4":"Khi đổi sang cách làm mới, giao một người theo dõi mỗi tuần trong 2 tháng đầu."
@@ -593,7 +593,7 @@ const GOI = {
   huong:"viết rõ việc nào quản lý được tự quyết, và mỗi buổi họp tuần giao việc cho từng người"},
  "Biết hụt chỉ tiêu khi đã muộn":{mo:"Giữa tháng, anh biết tháng đó có đạt chỉ tiêu không bằng cách nào ạ?",
   nghe:"Chỉ nói được doanh số khi hết tháng.",
-  huong:"chọn vài con số xem mỗi tuần, và đặt chỉ tiêu từng tháng theo mùa bán của ngành"},
+  huong:"chọn vài con số xem mỗi tuần, và đặt chỉ tiêu từ số khách và số nhân viên kinh doanh thật"},
  "Lợi nhuận hao hụt qua giảm giá":{mo:"Mấy đơn gần đây, chuyện giảm giá bên anh diễn ra thế nào ạ?",
   nghe:"Nhân viên kinh doanh hay xin thêm quyền giảm giá, không rõ mỗi đơn còn lãi bao nhiêu.",
   huong:"có một chính sách giảm giá chung, và tính rõ chi phí để có một khách mua"},
@@ -624,7 +624,7 @@ const GOI_TRU = [
  {
   "mo": "Người mới vào thì sau bao lâu tự bán được ạ, và ai kèm họ?",
   "nghe": "Người mới nghỉ sớm, người giỏi nhất đang tính nghỉ, tuyển thêm mà doanh số không tăng.",
-  "huong": "giao 1 người kèm người mới trong 90 ngày, lập danh sách kỹ năng, và nói rõ người giỏi phải đạt gì thì được lên"
+  "huong": "giao 1 người kèm người mới trong 90 ngày, lập danh sách kỹ năng, và chấm cách tư vấn của từng người theo cùng một bảng tiêu chí"
  },
  {
   "mo": "Nhân viên giỏi và người trung bình bên anh nhận thu nhập khác nhau thế nào ạ?",
@@ -639,7 +639,7 @@ const GOI_TRU = [
  {
   "mo": "Giữa tháng, anh biết tháng đó có đạt chỉ tiêu không bằng cách nào ạ?",
   "nghe": "Chỉ nói được doanh số khi hết tháng, cuối tháng hay giảm giá gấp cho kịp chỉ tiêu.",
-  "huong": "chọn vài con số xem mỗi tuần, chia lại chỉ tiêu theo mùa bán của ngành, và ước kết quả vào giữa tháng"
+  "huong": "chọn vài con số xem mỗi tuần, đặt chỉ tiêu từ số khách và số nhân viên kinh doanh thật, và ước kết quả vào giữa tháng"
  },
  {
   "mo": "Trong một tuần, phòng kinh doanh phải chờ anh quyết những việc gì ạ?",
@@ -652,7 +652,7 @@ function deXuat(soNguoiBan, kieu) {
   const itNguoi = /^(0|1 )/.test(soNguoiBan);
   if (kieu === "vung" || itNguoi) return {ct30:false, ten:"Chương trình Lập kế hoạch kinh doanh và bán hàng 2027", phi:"990.000 đồng",
     viSao: itNguoi ? "Khách tự bán hoặc mới có 1 nhân viên kinh doanh, nên mời chương trình này để có kế hoạch bán hàng cả năm trước." : "Cả 7 trụ cột đã tốt, nên mời chương trình kế hoạch năm 2027."};
-  return {ct30:true, ten:"Chương trình huấn luyện 30 ngày thiết kế phòng kinh doanh theo mô hình 7M", phi:"12 triệu đồng",
+  return {ct30:true, ten:"Chương trình huấn luyện 30 ngày thiết kế phòng kinh doanh theo 7 trụ cột", phi:"12 triệu đồng",
     viSao:"Khách có từ 2 nhân viên kinh doanh và có trụ cột cần sửa, nên mời chương trình này."};
 }
 
@@ -710,6 +710,7 @@ const KHACH = (() => {
     return k;
   } catch (e) { return null; }
 })();
+if (KHACH && KHACH.v !== 2) { location.replace("v1/" + location.hash); throw new Error("phiếu bản 1"); }
 if (!KHACH) {
   document.body.innerHTML = '<p style="font-family:sans-serif;max-width:520px;margin:15vh auto;padding:0 16px;line-height:1.6">Đường dẫn báo cáo chưa đầy đủ. Anh chị mở lại đường dẫn trong thư kết quả, hoặc trả lời thư đó để đội ngũ gửi lại.</p>';
   throw new Error("thiếu dữ liệu khách");
@@ -718,6 +719,8 @@ const st = {a: {}};
 [...KHACH.a].forEach((k, n) => st.a[Math.floor(n / 4) + "_" + (n % 4)] = +k);
 
 const tenM = i => `M${i+1} ${TRU[i].ten}`;
+// Team sales đề xuất 03/12/2026: mỗi nhóm câu giúp phát hiện điều gì.
+const PHAT = ["khách mục tiêu chưa rõ, lý do khách chọn công ty còn chung chung, giá và mức giảm giá chưa thống nhất, hoặc nguồn khách chưa phù hợp.", "chưa có quy trình chung, có mà không dùng, bỏ sót khách chưa mua, hoặc thiếu chăm sóc sau khi bán.", "tuyển theo cảm tính, người mới thiếu hướng dẫn, đào tạo thiếu nội dung chung, hoặc chưa biết từng người yếu ở đâu.", "thu nhập chưa rõ cách tính, chính sách hay thay đổi, điều kiện chi trả chưa rõ, hoặc chưa theo dõi chi phí.", "thông tin khách nằm rải rác, mất lịch sử tư vấn, tài liệu không thống nhất, hoặc công cụ chưa giúp được quản lý.", "chỉ tiêu thiếu căn cứ, dự báo theo cảm nhận, chưa rõ khách rơi ở bước nào, hoặc chỉ nhìn doanh số cuối kỳ.", "quản lý chỉ xử lý khi có chuyện, họp không ra việc, việc gì cũng chờ người chủ, hoặc cách làm mới không giữ được."];
 
 function ve() {
   const ds = diem(), tong = ds.reduce((s, x) => s + x.d, 0), uu = truocTien(ds);
@@ -731,9 +734,13 @@ function ve() {
   document.getElementById("hs").innerHTML = `
 <div class="noibo"><span>Chỉ dùng nội bộ · Không gửi khách</span><span>${KHACH.ma}</span></div>
 <div class="dau"><h1>${KHACH.congTy}</h1></div>
-<p class="tt"><a href="../ket-qua/${location.hash}" target="_blank" rel="noopener"><b>Mở báo cáo khách đã nhận</b></a> · <a href="#" onclick="document.getElementById('phieu').scrollIntoView({behavior:'smooth'});return false"><b>Xem 28 câu khách đã trả lời</b></a></p>
+<p class="tt"><a href="../ket-qua/${location.hash}" target="_blank" rel="noopener"><b>Mở báo cáo khách đã nhận</b></a> · <a href="#goi"><b>Tới phần gợi ý cuộc gọi</b></a></p>
 <p class="tt">${KHACH.hoTen} · ${KHACH.nguoiCham} · ${KHACH.nganh} · Nhân viên kinh doanh: ${KHACH.soNguoiBan}${KHACH.kenh ? ` · Kênh: ${KHACH.kenh}` : ""}${KHACH.doanhThu ? ` · Doanh thu ${KHACH.doanhThu}/tháng` : ""} · ${tong}/56 điểm${yeu.length ? ` · Nên sửa trước: <b>${yeu.join(", ")}</b>` : ""}</p>
 
+<div class="noibo" id="phieu"><span>Phiếu khách đã điền · 28 câu</span><span>${KHACH.ngay || ""}</span></div>
+<p class="muted">Đúng lựa chọn khách bấm trên phiếu. Điểm: 2 là làm tốt (C), 1 là làm được một phần (B), 0 là chưa làm (A).</p>
+${TRU.map((p, i) => `<h3>${tenM(i)} · ${ds.find(x => x.i === i).d}/8</h3><p class="muted">Nhóm câu này giúp phát hiện: ${PHAT[i]}</p><table class="bang"><tbody>${p.cau.map((q, j) => { const v = tl((i+1)+"."+(j+1)); return `<tr><td style="width:14mm"><b>${i+1}.${j+1}</b></td><td>${q}<br><i>Khách chọn ${"ABC"[v]}: ${p.dap[j][v]}</i></td><td style="width:14mm;text-align:right"><b>${v}/2</b></td></tr>`; }).join("")}</tbody></table>`).join("")}
+<div class="noibo" id="goi"><span>Gợi ý cuộc gọi</span><span></span></div>
 <h3>Chương trình mời lần này: ${dx.ten}</h3>
 <p class="muted">${dx.phi}. ${dx.viSao} Gọi khoảng 15 phút, đi 2 bước. Bước 1, Hỏi kỹ: hỏi điều khách muốn trước, rồi để khách tự nói ra chỗ vướng và chuyện gì xảy ra nếu để yên. Bước 2, Nói cách làm: cho khách thấy cách làm, khách thấy hợp mới nói tới chương trình. Các dòng trong một khung là câu hỏi nối tiếp nhau: hỏi từng câu một, chờ khách trả lời rồi mới hỏi câu sau. Chỗ trong ngoặc vuông thay bằng chính lời khách vừa nói. Khách là nữ thì đổi “anh” thành “chị”. Khách hỏi về chương trình hoặc phản ứng khác: xem phần Tra cứu ở cuối hồ sơ.</p>
 
@@ -766,7 +773,7 @@ ${uu.filter(x => mucDo(x.d) < 2).map(x => `<tr><td><b>${tenM(x.i)}.</b> ${GOI_TR
 <div class="loi">Từ những gì anh chia sẻ, anh đang muốn [mục tiêu], nhưng đang vướng ở [chỗ vướng]. Nhiều công ty cũng vướng như vậy thường sửa bằng cách [cách làm ở bảng trên]. Anh thấy hướng này có đúng chỗ công ty anh đang vướng không ạ? <span style="font-style:normal;color:var(--phu)">(Chưa đúng thì hỏi chỗ nào chưa đúng, rồi quay về hỏi chỗ vướng nhất.)</span><br>Anh thấy bước tiếp theo nên thế nào ạ?</div>
 <p class="muted">Chỉ khi khách nói cách làm đó hợp thì nói tiếp:</p>
 <div class="loi">${dx.ct30
- ? `Bên em có chương trình huấn luyện 30 ngày thiết kế phòng kinh doanh theo mô hình 7M: 8 buổi làm việc online, mỗi tuần 2 buổi, Coach Duy dẫn dắt trực tiếp. Anh cùng quản lý thiết kế lại 7 trụ cột của phòng kinh doanh và áp dụng thật 2 tới 3 việc ngay trong chương trình. Anh và quản lý của anh có dành được 2 buổi mỗi tuần cho việc này không ạ?`
+ ? `Bên em có chương trình huấn luyện 30 ngày thiết kế phòng kinh doanh theo 7 trụ cột: 8 buổi làm việc online, mỗi tuần 2 buổi, Coach Duy dẫn dắt trực tiếp. Anh cùng quản lý thiết kế lại 7 trụ cột của phòng kinh doanh và áp dụng thật 2 tới 3 việc ngay trong chương trình. Anh và quản lý của anh có dành được 2 buổi mỗi tuần cho việc này không ạ?`
  : `Bên em có chương trình 4 buổi Lập kế hoạch kinh doanh và bán hàng 2027, để anh có kế hoạch bán hàng cả năm trước khi mở rộng đội ngũ. Anh có dành được 4 buổi cho việc này không ạ?`}<br>Sau cuộc gọi em nhắn anh thông tin chương trình, rồi gọi lại để anh cho em biết anh quyết định thế nào. Anh tiện chiều thứ Hai hay sáng thứ Ba ạ?</div>
 <p class="muted">Cuối cuộc gọi, dù khách đã quyết hay chưa, mời khách vào nhóm Zalo workshop:</p>
 <div class="loi">Em cũng mời anh vào nhóm Zalo Workshop Chiến lược khác biệt hóa kinh doanh 2027, ở zalo.me/g/gadxc2qxwa1cuqx5op7t, để nhận lịch và tài liệu của workshop. Anh vào xem trước cũng được ạ.</div>
@@ -777,9 +784,6 @@ ${dx.ct30 ? `<h3>Khách hỏi</h3>${bang(HOI_DAP, "48mm")}` : ""}
 ${kh.length ? `<h3>Câu hỏi thêm cho khách này: hỏi 1 câu khi khách kể chuyện đúng với nội dung câu đó, ở bước Nói cách làm</h3><p>${kh.map(k => `<i>${HOI_KHOP[k.a + "|" + k.b]}</i>`).join(" ")}</p>` : ""}
 <h3>Khi khách phản ứng khác dự kiến: nhắc lại lời khách, nói em hiểu, rồi hỏi điều khách phân vân nhất. Tra theo từng tình huống</h3>${bang(NHANH, "40mm")}
 <h3>Không nên</h3><ul style="margin:0;padding-left:13pt">${KHONG_NEN.map(k => `<li>${k}</li>`).join("")}</ul>
-<div class="noibo" id="phieu"><span>Phiếu khách đã điền · 28 câu</span><span>${KHACH.ngay || ""}</span></div>
-<p class="muted">Đúng lựa chọn khách bấm trên phiếu. Điểm: 2 là làm tốt, 1 là làm được một phần, 0 là chưa làm.</p>
-${TRU.map((p, i) => `<h3>${tenM(i)} · ${ds.find(x => x.i === i).d}/8</h3><table class="bang"><tbody>${p.cau.map((q, j) => { const v = tl((i+1)+"."+(j+1)); return `<tr><td style="width:14mm"><b>${i+1}.${j+1}</b></td><td>${q}<br><i>Khách chọn: ${p.dap[j][v]}</i></td><td style="width:14mm;text-align:right"><b>${v}/2</b></td></tr>`; }).join("")}</tbody></table>`).join("")}
 </section>`;
 }
 ve();

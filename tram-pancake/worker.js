@@ -35,10 +35,13 @@ async function danhGia7M(req, env, origin) {
   const congTy = cat(d.congTy, 120), nganh = cat(d.nganh, 120), soNguoiBan = cat(d.soNguoiBan, 60), doanhThu = cat(d.doanhThu, 40), nguoiCham = cat(d.nguoiCham, 80), kenh = cat(d.kenh, 80);
   const g = gioVN(), p2 = n => String(n).padStart(2, "0");
   const ngay = p2(g.getUTCDate()) + "/" + p2(g.getUTCMonth() + 1) + "/" + g.getUTCFullYear();
-  const ma = "7M-" + p2(g.getUTCDate()) + p2(g.getUTCMonth() + 1) + String(g.getUTCFullYear()).slice(2) + "-" +
+  // Mã hồ sơ khách thấy ở chân báo cáo, nên không dùng chữ 7M (tên nội bộ, Coach Duy chốt 03/12/2026). Mã cũ 7M-... vẫn giữ.
+  const ma = "PKD-" + p2(g.getUTCDate()) + p2(g.getUTCMonth() + 1) + String(g.getUTCFullYear()).slice(2) + "-" +
     Array.from(crypto.getRandomValues(new Uint8Array(4)), x => "abcdefghjkmnpqrstuvwxyz23456789"[x % 31]).join("");
   const tong = [...a].reduce((s, x) => s + +x, 0);
-  const k = b64url(JSON.stringify({ hoTen: ten, congTy, nganh, soNguoiBan, doanhThu, nguoiCham, kenh, ngay, ma, a }));
+  // v = 2: bộ 28 câu team sales đề xuất (03/12/2026). Thiếu v là phiếu bản 1, báo cáo tự chuyển sang trang bản 1.
+  const v = d.v === 2 ? 2 : undefined;
+  const k = b64url(JSON.stringify({ hoTen: ten, congTy, nganh, soNguoiBan, doanhThu, nguoiCham, kenh, ngay, ma, a, v }));
   const linkBaoCao = TRANG + "/danh-gia-phong-kinh-doanh/ket-qua/#k=" + k;
   const linkHoSo = TRANG + "/danh-gia-phong-kinh-doanh/ho-so-goi/#k=" + k;
 
@@ -59,13 +62,13 @@ async function danhGia7M(req, env, origin) {
 <p>Chào anh/chị ${thoat(ten)},</p>
 <p>Kết quả đánh giá phòng kinh doanh của anh chị đã sẵn sàng. Tổng điểm là ${tong}/56. Anh chị mở báo cáo chi tiết ở đường dẫn dưới đây, trong báo cáo có nút tải bản PDF:</p>
 <p><a href="${linkBaoCao}" style="display:inline-block;background:#111;color:#fff;padding:12px 20px;text-decoration:none;border-radius:6px">Mở báo cáo của anh chị</a></p>
-<p>Thư này có đính kèm tài liệu giới thiệu mô hình 7M để anh chị đọc cùng lúc.</p>
+<p>Thư này có đính kèm tài liệu giới thiệu 7 trụ cột của phòng kinh doanh tiêu chuẩn để anh chị đọc cùng lúc.</p>
 <p>Đội ngũ sẽ gọi cho anh chị để cùng xem kết quả. Anh chị cần hỏi gì trước thì trả lời thư này.</p>
 <p>Coach Duy Nguyễn</p></div>`;
     const r = await fetch("https://api.resend.com/emails", {
       method: "POST", headers: { "Authorization": "Bearer " + env.RESEND_KEY, "Content-Type": "application/json" },
       body: JSON.stringify({ from: env.MAIL_FROM, to: [email], reply_to: env.MAIL_REPLY, subject: "Kết quả đánh giá phòng kinh doanh của anh chị", html,
-        attachments: pdf.ok ? [{ filename: "Giới thiệu mô hình 7M.pdf", content: b64(await pdf.arrayBuffer()) }] : [] }),
+        attachments: pdf.ok ? [{ filename: "Giới thiệu 7 trụ cột phòng kinh doanh tiêu chuẩn.pdf", content: b64(await pdf.arrayBuffer()) }] : [] }),
     });
     if (!r.ok) throw new Error("resend " + r.status);
   };
