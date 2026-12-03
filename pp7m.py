@@ -1,4 +1,4 @@
-"""Trang Phương pháp: chỉ nói về Mô hình 7M. Chữ lấy từ tài liệu giới thiệu 7M
+"""Trang Phương pháp: chỉ nói về Mô hình 7 trụ cột. Chữ lấy từ tài liệu giới thiệu 7M
 (xưởng NGF, outputs/ngf_gioi_thieu_7m_20261118/gioi-thieu.md, nguồn của bản PDF),
 51 chuẩn tên theo D119 lấy từ hình bánh xe 7M (assets/chuan-7m.json)."""
 import json
@@ -77,7 +77,7 @@ TRU = [
   [
    "Công cụ gồm nơi giữ dữ liệu khách (thường gọi là CRM), các kênh liên lạc, biểu mẫu, tài liệu gửi khách, trợ lý AI, bàn điều khiển cho quản lý và quyền truy cập.",
    "Công cụ nằm sau Thị trường và Quy trình. Lý do: công cụ chạy theo cách bán, không phải ngược lại. Chọn phần mềm trước rồi bắt cả phòng bán theo phần mềm là cách tốn tiền nhất mà vẫn không ra kết quả.",
-   "Đội ngũ Coach Duy Nguyễn có một công cụ riêng tên Sales OS, dùng để theo dõi khách và việc của phòng kinh doanh. Sales OS chỉ là một phần của trụ cột này, không phải cả mô hình. Doanh nghiệp dùng phần mềm khác vẫn đạt được chuẩn của 7M."
+   "Đội ngũ Coach Duy Nguyễn có một công cụ riêng tên Sales OS, dùng để theo dõi khách và việc của phòng kinh doanh. Sales OS chỉ là một phần của trụ cột này, không phải cả mô hình. Doanh nghiệp dùng phần mềm khác vẫn đạt được chuẩn của mô hình."
   ],
   [
    "Thông tin khách nằm rải rác trong Zalo cá nhân của từng nhân viên kinh doanh.",
@@ -121,6 +121,7 @@ TRU = [
   ]
  ]
 ]
+NHOM_TEN = {"1": "Bán đúng cách", "2": "Bán đúng cách", "3": "Nguồn lực đúng", "4": "Nguồn lực đúng", "5": "Nguồn lực đúng", "6": "Quản lý đúng", "7": "Quản lý đúng"}
 NHOM = {"1": "n0", "2": "n0", "3": "n1", "4": "n1", "5": "n1", "6": "n2", "7": "n2"}
 HOI7 = [
  [
@@ -152,13 +153,13 @@ HOI7 = [
   "họp tuần của phòng có kết thúc bằng việc giao cho từng người không?"
  ]
 ]
-PDF = '<a class="nut nut-vien" href="tai-lieu/gioi-thieu-mo-hinh-7m.pdf" download>Tải PDF đầy đủ về Mô hình 7M <span class="mt" aria-hidden="true">&darr;</span></a>'
+PDF = '<a class="nut nut-vien" href="tai-lieu/gioi-thieu-mo-hinh-7m.pdf" download="Giới thiệu 7 trụ cột phòng kinh doanh tiêu chuẩn.pdf">Tải PDF đầy đủ về Mô hình 7 trụ cột <span class="mt" aria-hidden="true">&darr;</span></a>'
 CHAM = '<a class="nut nut-v" href="danh-gia-phong-kinh-doanh/">Tự chấm điểm phòng kinh doanh của bạn <span class="mt" aria-hidden="true">&rarr;</span></a>'
 
 def trang(dau_trang, banh_xe, nhom_html):
     chuan = json.load(open("assets/chuan-7m.json"))
     tru = "".join(f'''<article class="tru7 hien" id="tru-{so}">
-      <div class="tru7-dau"><span class="trang-thai {NHOM[so]}"><i aria-hidden="true"></i>{so} · {en}</span><h3>Trụ cột {so}. {ten}</h3><p class="tru7-hoi">{hoi}</p></div>
+      <div class="tru7-dau"><span class="trang-thai {NHOM[so]}"><i aria-hidden="true"></i>{so} · {NHOM_TEN[so]}</span><h3>Trụ cột {so}. {ten}</h3><p class="tru7-hoi">{hoi}</p></div>
       <div class="tru7-than">{"".join(f"<p>{p}</p>" for p in mo)}</div>
       <div class="tru7-hai">
         <div><h4>{len(chuan[so])} chuẩn</h4><ol>{"".join(f"<li><b>{c[0]}</b>{c[1]}</li>" for c in chuan[so])}</ol></div>
@@ -166,7 +167,7 @@ def trang(dau_trang, banh_xe, nhom_html):
       </div>
     </article>''' for so, ten, en, hoi, mo, dh in TRU)
     hoi = "".join(f"<li><b>{t}:</b> {c}</li>" for t, c in HOI7)
-    return dau_trang("Phương pháp", "Mô hình Phòng kinh doanh tiêu chuẩn 7M",
+    return dau_trang("Phương pháp", "Mô hình Phòng kinh doanh tiêu chuẩn 7 trụ cột",
       "7 trụ cột, 51 chuẩn và cách bắt đầu. Trang này dành cho người chủ và quản lý kinh doanh. Bản PDF đầy đủ tải ở cuối trang.",
       anh="img/dau-trang/phuong-phap.webp", vi_tri="50% 40%") + f'''
 <section class="phan bd hoa-van" id="ket-o-dau">
@@ -176,8 +177,8 @@ def trang(dau_trang, banh_xe, nhom_html):
     <p>Khi doanh số chững lại, 2 cách dễ nghĩ tới nhất là tuyển thêm nhân viên kinh doanh hoặc mua một phần mềm mới. Cả 2 cách đều tốn tiền, và nhiều khi doanh số vẫn đứng yên.</p>
     <p>Lý do là phòng kinh doanh không chạy bằng một thứ. Nó chạy bằng nhiều thứ nối vào nhau: bán cho ai, bán theo các bước nào, ai bán, nhân viên kinh doanh được trả thế nào, dùng công cụ gì, đo bằng con số nào và ai điều hành. Một chỗ lỏng thì cả phòng chậm theo.</p>
     <p>Mua phần mềm khi chưa có quy trình thì phần mềm chỉ ghi lại sự lộn xộn nhanh hơn. Tuyển thêm người khi chưa có cách kèm thì người mới học lại đúng những thói quen cũ của người cũ. Tăng hoa hồng khi chưa rõ khách mục tiêu thì nhân viên kinh doanh chạy theo mọi khách, kể cả khách không nên nhận.</p>
-    <p>Mô hình Phòng kinh doanh tiêu chuẩn 7M xếp những thứ đó thành 7 trụ cột, chia vào 3 nhóm: Bán đúng cách (trụ cột 1 và 2), Nguồn lực đúng (trụ cột 3, 4 và 5), Quản lý đúng (trụ cột 6 và 7). Tên tiếng Anh của cả 7 trụ cột đều bắt đầu bằng chữ M, nên mô hình gọi tắt là 7M. Người chủ nhìn cả phòng kinh doanh trên một trang, biết chỗ nào đang lỏng, và sửa đúng những chỗ đó trước.</p>
-    <p>7M lấy cảm hứng từ khung 6M (Man, Machine, Method, Material, Measurement, Mother Nature), vốn là khung tìm nguyên nhân lỗi trong sản xuất của Ishikawa. Mô hình giữ 4 chữ hợp với phòng kinh doanh, bỏ 2 chữ không hợp và thêm 3 chữ mà phòng kinh doanh cần: Thị trường, Ngân sách và Điều hành.</p>
+    <p>Mô hình Phòng kinh doanh tiêu chuẩn 7 trụ cột xếp những thứ đó thành 7 trụ cột, chia vào 3 nhóm: Bán đúng cách (trụ cột 1 và 2), Nguồn lực đúng (trụ cột 3, 4 và 5), Quản lý đúng (trụ cột 6 và 7). Người chủ nhìn cả phòng kinh doanh trên một trang, biết chỗ nào đang lỏng, và sửa đúng những chỗ đó trước.</p>
+    <p>Mô hình lấy cảm hứng từ khung tìm nguyên nhân lỗi trong sản xuất của Ishikawa. Duy giữ 4 phần hợp với phòng kinh doanh, bỏ 2 phần không hợp và thêm 3 phần mà phòng kinh doanh cần: Thị trường, Ngân sách và Điều hành.</p>
     <p><b>Phạm vi áp dụng.</b> Mô hình dùng được cho bán tư vấn, bán cho doanh nghiệp và bán qua đại lý. Bán đi tuyến hàng tiêu dùng, mở bán bất động sản theo đợt và bán trên sàn với số đơn lớn chỉ dùng được một phần: doanh nghiệp giữ những mục hợp với cách bán của mình và bỏ mục không hợp.</p>
   </div>
 </section>
@@ -223,7 +224,7 @@ def trang(dau_trang, banh_xe, nhom_html):
     </ol>
     <h3>Đội ngũ Coach Duy Nguyễn làm gì, doanh nghiệp làm gì</h3>
     <p>Đội ngũ Coach Duy Nguyễn thiết kế tiêu chuẩn, tiêu chí và cùng doanh nghiệp điền bản thiết kế cho từng trụ cột. Ví dụ với trụ cột Nhân sự, đội ngũ không tuyển người thay doanh nghiệp, mà cùng doanh nghiệp đặt tiêu chuẩn tuyển, chương trình cho người mới và lộ trình thăng tiến.</p>
-    <p>Việc tuyển, đào tạo, bán và quản lý hằng ngày vẫn do phòng kinh doanh của doanh nghiệp làm. Đích của 7M là phòng kinh doanh tự chạy được, không phải việc gì cũng chờ người chủ.</p>
+    <p>Việc tuyển, đào tạo, bán và quản lý hằng ngày vẫn do phòng kinh doanh của doanh nghiệp làm. Đích của mô hình là phòng kinh doanh tự chạy được, không phải việc gì cũng chờ người chủ.</p>
     <div class="moi-nut doc7-nut">{CHAM}{PDF}</div>
   </div>
 </section>'''
