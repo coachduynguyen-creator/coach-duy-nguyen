@@ -10,9 +10,24 @@
  menu.addEventListener('close', () => { toggle.setAttribute('aria-expanded','false'); toggle.focus(); });
  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.close()));
  menu.addEventListener('click', e => { if(e.target === menu){ const r=menu.getBoundingClientRect(); if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)menu.close(); } });
- addEventListener('resize', () => { if(innerWidth>850 && menu.open)menu.close(); }, {passive:true});
+ addEventListener('resize', () => { if(innerWidth>1050 && menu.open)menu.close(); }, {passive:true});
  const scrollHeader = () => header.classList.toggle('scrolled',scrollY>40);
  addEventListener('scroll',scrollHeader,{passive:true});scrollHeader();
+ const services=document.querySelector('#services-toggle'),mega=document.querySelector('#services-menu');
+ if(services&&mega){
+  const close=()=>{mega.hidden=true;services.setAttribute('aria-expanded','false');};
+  services.addEventListener('click',()=>{const open=services.getAttribute('aria-expanded')==='true';mega.hidden=open;services.setAttribute('aria-expanded',String(!open));});
+  document.addEventListener('click',e=>{if(!e.target.closest('.service-nav'))close();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mega.hidden){close();services.focus();}});
+  toggle.addEventListener('click',close);
+ }
+ const form=document.querySelector('.inquiry-form'),review=document.querySelector('.review-dialog');
+ if(form&&review){
+  const output=review.querySelector('#review-content'),status=review.querySelector('.copy-status');
+  form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);output.textContent=`Nội dung: ${d.get('topic')}\nHọ và tên: ${d.get('name')}\nDoanh nghiệp: ${d.get('company')||'Chưa ghi'}\nEmail: ${d.get('email')}\n\nVấn đề muốn trao đổi:\n${d.get('message')}`;status.textContent='';review.showModal();});
+  review.querySelector('.review-close').addEventListener('click',()=>review.close());
+  review.querySelector('.copy-inquiry').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(output.textContent);status.textContent='Đã sao chép nội dung.';}catch{status.textContent='Anh, chị có thể chọn và chép phần nội dung phía trên.';}});
+ }
 
  if(!reduce.matches && 'IntersectionObserver' in window){
   const items=[...document.querySelectorAll('.reveal,.moment')];

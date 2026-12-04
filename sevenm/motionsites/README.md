@@ -1,24 +1,23 @@
-# SevenM, bản thử MotionSites
+# SevenM theo MotionSites
 
-Bản so sánh thiết kế riêng theo yêu cầu Coach Duy ngày 04/12/2026. Chưa thay trang chủ hoặc các trang con đã duyệt.
+Coach Duy duyệt đưa hướng thiết kế này lên `/sevenm/` ngày 04/12/2026, kèm toàn bộ nội dung của trang đang live. Trang chủ chính của Coach Duy nằm ngoài phạm vi này.
 
-Tham chiếu: [Agent Wave của MotionSites](https://motionsites.ai/?prompt=agent-wave). Giữ bố cục mở đầu tập trung, chuyển động dạng sóng và bề mặt kính. Điều chỉnh thành xanh than, đỏ SevenM; dùng logo hiện hành và phông Space Grotesk. Giữ chữ đậm, cỡ chữ dễ đọc theo yêu cầu của Coach Duy, không dùng mặc định chữ mảnh của mẫu.
-
-## Mở bản thử
-
-Đang phục vụ tại `http://127.0.0.1:8798/sevenm/motionsites/` trên máy dựng. Địa chỉ này chỉ mở được trên máy đang chạy máy chủ, chưa phải liên kết công khai.
+Tham chiếu: [Agent Wave của MotionSites](https://motionsites.ai/?prompt=agent-wave). Giữ cảnh luồng sáng, bề mặt kính và nhịp bố cục mở. Màu xanh than, đỏ SevenM; phông Space Grotesk 500/700 và IBM Plex Mono cho nhãn ngắn. Giữ logo hiện hành.
 
 ## Nguồn và cách dựng lại
 
-- Chạy `python3 sevenm/motionsites/build-preview.py` tại gốc checkout.
-- Nguồn chữ chính: `sevenm/index.html`. Dải logo, phần vấn đề và chân trang lấy từ `sevenm/components/`.
-- Dữ liệu tương tác dùng `sevenm/sevenm-standards.js`, cùng nguồn 51 chuẩn hiện hành.
-- Chỉ có `design.css` và `motion.js` tạo diện mạo mới; không sửa các thành phần được dùng lại.
-- Luồng sáng được dựng bằng Canvas 2D, có hình tĩnh khi chọn giảm chuyển động. Giới hạn độ phân giải và tốc độ vẽ, ngừng tính khi vùng này ra ngoài màn hình hoặc tab không hiển thị.
-- Hình ảnh, logo doanh nghiệp và chân dung dùng tài sản hiện hành. Không tạo lại logo hoặc ảnh Coach Duy bằng AI.
-- Tên SevenM trong bản thử phục vụ so sánh giao diện. Quyết định đổi tên khu đang chờ, không coi bản thử là chốt lại tên thương hiệu.
-- Không đưa giá, lịch hoặc nội dung chương trình chưa chốt vào bản thử.
+1. Chữ và cấu trúc các phần trang chủ lấy từ `sevenm/components/home-content.json`. Đây là bản nội dung đang công bố trước khi đổi thiết kế. Không lấy HTML đã sinh làm đầu vào.
+2. Menu, chân trang, logo doanh nghiệp và phần vấn đề lấy từ các tệp tương ứng trong `sevenm/components/`.
+3. Chạy `python3 sevenm/motionsites/build-preview.py` rồi `python3 sevenm/sync-ui.py` ở gốc kho. Lệnh đầu sinh bản riêng; lệnh sau sinh trang chủ chính và đồng bộ lớp giao diện của 28 trang con. Chạy lại không làm thay đổi kết quả.
+4. `design.css` và `motion.js` giữ giao diện cùng tương tác trang chủ. `shell.css` dùng cho menu/chân trang toàn khu. `pages.css` nạp sau CSS cũ trên trang con; giữ sơ đồ, bài viết, tài liệu, biểu mẫu và cách tiếp nhận đang có.
+5. Dữ liệu mô hình dùng `sevenm/sevenm-standards.js`, đủ 51 chuẩn theo nguồn trang phương pháp. Kiểm bằng `python3 sevenm/sync-standards.py --check`.
 
-## Kiểm tra
+Luồng sáng dùng Canvas 2D, giới hạn độ phân giải và số lần vẽ; không tính khi ra ngoài màn hình hoặc tab ẩn. Có hình tĩnh theo cài đặt giảm chuyển động. Không thêm nút xem lại/tạm dừng.
 
-Đã xem trực tiếp desktop và mobile đến chân trang; kiểm kích thước 320, 375, 768 và 1280 px, menu điện thoại, chọn 7 trụ cột, phần đổi số liệu và đường dẫn trong trang. Chưa thử iPhone vật lý, Safari hoặc toàn bộ WCAG.
+Ảnh có chữ phải nằm ở vùng ảnh riêng, không làm nền dưới chữ giao diện. Không tạo lại ảnh Coach hoặc logo doanh nghiệp bằng AI. Biểu mẫu liên hệ chỉ chuẩn bị nội dung để chép sang Zalo, không tự gửi hoặc lưu dữ liệu.
+
+Tên khu và chương trình giữ đúng bản live trong lần đổi thiết kế này. Việc đổi tên theo D129 và thay offer phải làm theo quyết định riêng; không coi lần xuất bản này là chốt lại các nội dung đang chờ.
+
+## Kiểm tra trước khi xuất bản
+
+Đối chiếu không mất chữ có nghĩa so với trang chủ live, không thay chữ trong 28 trang con. Đã kiểm 29 trang ở 320/375/768/1050/1280px: không tràn ngang, không có ảnh đã tải bị lỗi; liên kết nội bộ và ID hợp lệ. Đã xem trực tiếp các bố cục chính trên trình duyệt, thử menu dịch vụ, menu mobile, 7 trụ cột và biểu mẫu xem trước. Chưa thử iPhone vật lý, Safari hoặc toàn bộ WCAG.

@@ -153,3 +153,16 @@ Khối dùng `.content` trên trang chủ phải có cùng giới hạn 1152px v
 ### Cách đồng hành của SevenM
 
 Phần Cách làm trình bày 3 chặng từ cấu trúc dịch vụ D106, D108 và D116: chẩn đoán/chọn ưu tiên; cùng thiết kế 7 trụ cột và áp dụng thật 2 tới 3 việc; triển khai và tiếp tục đồng hành theo nhu cầu. Đây là cách giới thiệu dịch vụ, không phải một framework mới hay quy định mọi doanh nghiệp phải mua hết các gói. Chiến lược/kế hoạch nằm trong thiết kế; hướng dẫn, huấn luyện và đo lường gắn với việc áp dụng. Công nghệ và AI được chọn theo cách vận hành, không thay cả chặng thiết kế hệ thống bằng sơ đồ công cụ. Không tự gắn thời hạn/giá mới khi bản chương trình đang chờ thống nhất. Giữ demo Sales OS ở phần công cụ đã có.
+
+
+## Bản MotionSites được chọn, 04/12/2026
+
+Mục này thay chỉ dẫn nguồn Benadep của ngày 02/12 khi dựng lại trang chủ. Coach duyệt đưa thiết kế MotionSites lên khu SevenM, bổ sung đủ nội dung của bản live. Trang chủ chính Coach Duy, công cụ đánh giá và đường nhận thông tin nằm ngoài phạm vi đổi thiết kế.
+
+Nguồn chữ trang chủ là `components/home-content.json`; nguồn giao diện là `motionsites/build-preview.py`. Chạy lần lượt `build-preview.py` và `sync-ui.py`. Menu/chân trang vẫn lấy từ `components/header.html` và `footer.html`. Không lấy `sevenm/index.html` đã sinh làm nguồn để tránh lặp cấu trúc. Bản Benadep và bản thử Sites riêng được giữ lại.
+
+`motionsites/design.css` cùng `motion.js` giữ cảnh luồng sáng và giao diện trang chủ. `motionsites/shell.css` giữ menu kính và chân trang cho đủ 29 trang; trang con nạp thêm `motionsites/pages.css` sau lớp giao diện cũ. Trang chủ không nạp bộ điều khiển menu cũ để tránh mở dialog 2 lần.
+
+Giữ Space Grotesk 500/700, màu xanh than tối và đỏ. Không phủ chữ giao diện lên ảnh bìa đã có chữ. Ảnh huấn luyện và bìa tài liệu nằm trong vùng riêng; chú thích ảnh làm việc nằm dưới ảnh. Các đoạn văn và nội dung dịch vụ giữ nguyên bản live trong lần chuyển giao diện này. Không tự đổi tên khu hoặc chương trình đang chờ chốt.
+
+Đã kiểm 29 trang ở 5 chiều rộng 320/375/768/1050/1280px, đủ 51 chuẩn, liên kết nội bộ, ảnh, menu mobile và dịch vụ, 7 trụ tương tác, biểu mẫu xem trước. Chưa thử iPhone vật lý/Safari hoặc toàn bộ WCAG. Khi bảo trì cần xem bằng mắt vùng ảnh/chữ và khoảng lề, không chỉ kiểm tràn ngang.

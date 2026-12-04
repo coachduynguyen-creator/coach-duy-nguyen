@@ -1,16 +1,14 @@
 """Dựng bản so sánh riêng, dùng nguyên nội dung hiện hành của SevenM."""
 from pathlib import Path
 import re
+import json
 
 here = Path(__file__).parent
 root = here.parent
-source = (root / 'index.html').read_text()
+content = json.loads((root / 'components/home-content.json').read_text())
 
 def section(name):
-    match = re.search(r'<section\b[^>]*(?:id="' + name + r'"|class="' + name + r'")[^>]*>.*?</section>', source, re.S)
-    if not match:
-        raise ValueError(name)
-    return match.group()
+    return content[name]
 
 journey = section('hanh-trinh')
 learning = section('thu-vien')
@@ -21,6 +19,12 @@ clients = (root / 'components/client-strip.html').read_text().replace('src="asse
 footer = (root / 'components/footer.html').read_text()
 pain = (root / 'components/pain-section.html').read_text().replace('#sevenm-selector', '#mo-hinh')
 model = section('mo-hinh')
+contact = section('lien-he')
+closing = section('closing')
+closing = re.sub(r'<img\b[^>]*>', '<div class="closing-beam" aria-hidden="true"></div>', closing, count=1)
+closing = closing.replace('class="closing"', 'class="closing container"').replace('class="container reveal"', 'class="closing-content reveal"')
+review = content['review']
+header = (root / 'components/header.html').read_text().replace('class="nav-shell"', 'class="nav-shell glass"')
 
 html = '''<!doctype html>
 <html lang="vi"><head>
@@ -35,6 +39,7 @@ html = '''<!doctype html>
 <link rel="stylesheet" href="/sevenm/framework-wheel.css">
 <link rel="stylesheet" href="/sevenm/pain-section.css">
 <link rel="stylesheet" href="design.css">
+<link rel="stylesheet" href="shell.css">
 <script defer src="/sevenm/sevenm-standards.js"></script>
 <script defer src="/sevenm/framework-wheel.js"></script>
 <script defer src="/sevenm/sevenm-demo.js"></script>
@@ -57,7 +62,7 @@ html = '''<!doctype html>
   <p class="eyebrow entrance"><span class="signal"></span> TƯ VẤN · ĐÀO TẠO · ĐỒNG HÀNH TRIỂN KHAI</p>
   <h1 id="hero-title" class="entrance">Xây dựng phòng kinh doanh<br> <span class="hero-line">vận hành bài bản cùng <img class="ai-fold" src="/sevenm/assets/ai-fold.svg" alt="AI" width="98" height="64">.</span></h1>
   <p class="hero-description entrance">Từ chiến lược, con người và quy trình đến công cụ, huấn luyện và quản lý.<br> SevenM cùng doanh nghiệp thiết kế hệ thống và đưa vào vận hành.</p>
-  <div class="hero-ctas entrance"><a class="button primary" href="/sevenm/danh-gia/">Chấm điểm phòng kinh doanh <span aria-hidden="true">↗</span></a><a class="button outline" href="#mo-hinh">Khám phá 7 trụ cột <span aria-hidden="true">↓</span></a></div>
+  <div class="hero-ctas entrance"><a class="button primary" href="/sevenm/danh-gia/">Chấm điểm phòng kinh doanh <span aria-hidden="true">↗</span></a><a class="button outline" href="/sevenm/co-van-1-1/">Trao đổi cùng cố vấn <span aria-hidden="true">↗</span></a></div>
  </div>
  <div class="hero-foot container" aria-hidden="true"><span>CON NGƯỜI · QUY TRÌNH · CÔNG NGHỆ VÀ AI</span><span>7 TRỤ CỘT / 51 CHUẨN</span></div>
 </section>
@@ -66,9 +71,10 @@ html = '''<!doctype html>
  <div class="sales-caption"><div><span class="eyebrow">MỘT CÔNG CỤ TRONG HỆ THỐNG 7M</span><h2>Sales OS</h2></div><div><p>Sales OS hỗ trợ quản lý dữ liệu, quy trình và ứng dụng AI, được cấu hình theo nhu cầu và phạm vi triển khai của từng doanh nghiệp. SevenM tư vấn, đào tạo và đồng hành đưa hệ thống vào vận hành.</p><small>Khám phá 7M · Biểu đồ M6 dùng số liệu giả định</small></div></div>
 </section>
 ''' + clients + pain + '''
-<section class="facts container" aria-label="Cấu trúc mô hình"><div><strong>7</strong><span>Trụ cột cùng vận hành</span></div><div><strong>51</strong><span>Chuẩn cần xây dựng</span></div><div><strong>3</strong><span>Nhóm năng lực kết nối</span></div></section>
-''' + model + journey + learning + '''
-<section class="closing container" id="lien-he" aria-labelledby="closing-title"><div class="closing-beam" aria-hidden="true"></div><p class="eyebrow">CÙNG NHAU LÀM RÕ VẤN ĐỀ</p><h2 id="closing-title">Phòng kinh doanh<br>cần thay đổi ở đâu?</h2><p>Bắt đầu từ hiện trạng.<br>Cùng chọn việc cần ưu tiên và cách đồng hành phù hợp.</p><div class="hero-ctas"><a class="button primary" href="/sevenm/danh-gia/">Chấm điểm phòng kinh doanh <span aria-hidden="true">↗</span></a><a class="button outline" href="https://zalo.me/0348264003" target="_blank" rel="noopener">Trao đổi với SevenM <span aria-hidden="true">↗</span></a></div></section>
-</main>''' + footer + '''</body></html>'''
+<section class="facts container" aria-label="Cấu trúc mô hình"><div><strong>7</strong><span>Trụ cột cùng vận hành</span><small>Phương pháp 7M</small></div><div><strong>51</strong><span>Chuẩn cần xây dựng</span><small>Từ mô hình đến từng việc</small></div><div><strong>3</strong><span>Nhóm năng lực kết nối</span><small>Bán hàng · Nguồn lực · Quản lý</small></div></section>
+''' + model + journey + learning + closing + contact + '</main>' + footer + review + '</body></html>'
+# Dùng cùng menu đầy đủ trên trang chủ và trang con, giữ diện mạo kính đã duyệt.
+html = re.sub(r'<header\b.*?</header>\s*<dialog\b[^>]*id="mobile-menu".*?</dialog>', header, html, count=1, flags=re.S)
+html = html.replace('<section class="facts container" aria-label="Cấu trúc mô hình">', '<section class="facts container" aria-labelledby="facts-title"><h2 id="facts-title" class="eyebrow">MỘT HỆ THỐNG, TỪ PHƯƠNG PHÁP ĐẾN CÔNG VIỆC</h2>')
 (here / 'index.html').write_text(html)
 print('Đã dựng sevenm/motionsites/index.html, giữ nguyên trang hiện hành.')

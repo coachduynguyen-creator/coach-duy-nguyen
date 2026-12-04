@@ -5,7 +5,7 @@ from urllib.parse import urljoin
 import re
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '021226-unified-3'
+VERSION = '041226-motionsites-1'
 header = (ROOT / 'components/header.html').read_text().strip()
 footer = (ROOT / 'components/footer.html').read_text().strip()
 
@@ -16,31 +16,37 @@ def shell(s, subpage):
     s = re.sub(r'<footer\b.*?</footer>', footer, s, count=1, flags=re.S)
     s = re.sub(r'<button\b[^>]*class="back-top".*?</button>', '', s, flags=re.S)
     s = re.sub(r'<(?:link|script)\b[^>]*(?:href|src)="[^"\s]*ui-(?:shell|pages)\.(?:css|js)[^"]*"[^>]*(?:></script>|>)', '', s)
-    s = re.sub(r'((?:href|src)="[^"]*(?:app\.js|experience\.js|space\.js|partner-strip\.css))(?:\?[^"]*)?"', lambda m: m[1] + '?v=' + VERSION + '"', s)
-    additions = f'<link rel="stylesheet" href="/sevenm/ui-shell.css?v={VERSION}">'
+    s = re.sub(r'<link\b[^>]*href="[^"\s]*motionsites/(?:shell|pages)\.css[^"]*"[^>]*>', '', s)
+    s = re.sub(r'((?:href|src)="[^"]*(?:app\.js|experience\.js|space\.js|partner-strip\.css|motionsites/design\.css|motionsites/motion\.js))(?:\?[^"]*)?"', lambda m: m[1] + '?v=' + VERSION + '"', s)
+    motion_home = not subpage and '/sevenm/motionsites/motion.js' in s
+    additions = '' if motion_home else f'<link rel="stylesheet" href="/sevenm/ui-shell.css?v={VERSION}">'
     if subpage:
         additions += f'<link rel="stylesheet" href="/sevenm/ui-pages.css?v={VERSION}">'
-    additions += f'<script defer src="/sevenm/ui-shell.js?v={VERSION}"></script>'
+    if not motion_home:
+        additions += f'<script defer src="/sevenm/ui-shell.js?v={VERSION}"></script>'
+    if subpage:
+        additions += f'<link rel="stylesheet" href="/sevenm/motionsites/pages.css?v={VERSION}">'
+    additions += f'<link rel="stylesheet" href="/sevenm/motionsites/shell.css?v={VERSION}">'
     s = re.sub(r'\n{3,}', '\n\n', s)
     return s.replace('</head>', additions + '</head>')
 
-source = (ROOT / 'benadep/index.html').read_text()
+source = (ROOT / 'motionsites/index.html').read_text()
 def absolute(m):
     key, value = m.groups()
     if not value.startswith(('#', 'https:', 'http:', 'mailto:', 'tel:', 'data:')):
-        value = urljoin('/sevenm/benadep/', value)
+        value = urljoin('/sevenm/motionsites/', value)
     return f'{key}="{value}"'
 home = re.sub(r'(href|src)="([^"]+)"', absolute, source)
 home = home.replace('<body>', '<body class="u-home">')
-home = re.sub(r'<section class="partner-band".*?</section>', (ROOT / 'components/client-strip.html').read_text() + (ROOT / 'components/pain-section.html').read_text(), home, count=1, flags=re.S)
-home = home.replace('</head>', f'<link rel="canonical" href="https://coachduynguyen.vn/sevenm/"><link rel="stylesheet" href="/sevenm/pain-section.css?v={VERSION}"><script defer src="/sevenm/pain-section.js?v={VERSION}"></script></head>')
+home = home.replace('<title>SevenM | Bản thử MotionSites</title>', '<title>SevenM | Xây dựng phòng kinh doanh tiêu chuẩn</title>')
+home = home.replace('</head>', '<link rel="canonical" href="https://coachduynguyen.vn/sevenm/"></head>')
 home = home.replace('#sevenm-selector', '#mo-hinh')
 home = home.replace('Bản thử kết hợp SevenM và bố cục Benadep · Chưa thay website hiện hành', '')
 (ROOT / 'index.html').write_text(shell(home, False))
 
 count = 1
 for p in sorted(ROOT.rglob('*.html')):
-    if p == ROOT / 'index.html' or any(part in p.relative_to(ROOT).parts for part in ('assets', 'components', 'thu-nghiem')):
+    if p == ROOT / 'index.html' or any(part in p.relative_to(ROOT).parts for part in ('assets', 'components', 'thu-nghiem', 'motionsites', 'benadep')):
         continue
     s = p.read_text()
     subpage = bool(re.search(r'<body\b[^>]*class="[^"]*subpage', s))
