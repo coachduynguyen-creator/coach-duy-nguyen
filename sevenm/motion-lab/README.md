@@ -18,3 +18,9 @@ Lộ trình giữ nguyên 3 chặng đã công bố. Trên máy tính, khung ả
 Dùng chuyển tiếp CSS với đường cong `--ease` đang có; phản hồi 180 tới 220ms, chuyển cảnh 650ms. JS theo dõi cuộn chỉ trong vùng lộ trình, ánh sáng nghỉ khi mô hình ngoài màn hình. Có cách hiển thị theo cài đặt giảm chuyển động; chưa thử trên iPhone vật lý/Safari/VoiceOver hoặc kiểm toàn bộ WCAG.
 
 Tham khảo nền tảng: [Agent Wave](https://motionsites.ai/?prompt=agent-wave) và kỹ thuật cảnh kể theo cuộn của MotionSites. Màu, phông, logo và nội dung theo SevenM.
+
+## Nhịp sáng tối bổ sung ngày 04/12/2026
+
+`atmosphere.css` tạo các vùng xanh thép, xanh than và ánh đỏ khác nhau ở phần thân. `atmosphere.js` thêm dải sáng mảnh phía sau mô hình và cung sáng quay quanh 7 trụ cột; chữ đứng yên. Luồng sáng chỉ vẽ khi vùng mô hình gần màn hình, nghỉ khi tab ẩn và theo cài đặt giảm chuyển động. Hero giữ nguyên mã, hình và hiệu ứng.
+
+Đã xem mobile 375px từ mô hình tới chân trang; đo chiều rộng 320, 375, 768, 1024, 1280px không tràn. Không thay nội dung, ảnh, font hoặc trang chính.

@@ -49,6 +49,7 @@ source = re.sub(r'<section class="journey".*?</section>', story, source, count=1
 
 dock = '''<nav class="lab-dock" aria-label="So sánh bản thử"><span>BẢN THỬ</span><a href="#mo-hinh">Mô hình</a><a href="#hanh-trinh">Lộ trình</a><a href="/sevenm/" target="_blank" rel="noopener">Bản đang live <span aria-hidden="true">↗</span></a></nav>'''
 source = source.replace('<div class="model-heading reveal">', dock + '<div class="model-heading reveal">', 1)
-source = source.replace('</head>', '<link rel="stylesheet" href="/sevenm/motion-lab/lab.css?v=041226-1"><script defer src="/sevenm/motion-lab/lab.js?v=041226-1"></script></head>')
+source = source.replace('</head>', '<link rel="stylesheet" href="/sevenm/motion-lab/lab.css?v=041226-2"><script defer src="/sevenm/motion-lab/lab.js?v=041226-2"></script></head>')
+source = source.replace('</head>', '<link rel="stylesheet" href="/sevenm/motion-lab/atmosphere.css?v=041226-2"><script defer src="/sevenm/motion-lab/atmosphere.js?v=041226-2"></script></head>')
 (HERE / 'index.html').write_text(source)
 print('Đã dựng bản thử riêng sevenm/motion-lab/index.html.')
