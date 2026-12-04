@@ -24,4 +24,4 @@ Facet và AXON dùng Three.js 0.169.0 tự lưu trữ. Hiệu ứng dừng vẽ 
 
 ## Giới hạn bản thử
 
-Đã kiểm bằng Chrome ở desktop và các khổ mobile/tablet mô phỏng. Chưa thử iPhone/Safari vật lý, VoiceOver hoặc toàn bộ WCAG. Các ảnh xem trước là ảnh chụp bản chạy thật, không phải ảnh AI.
+Đã kiểm tra bằng Chrome ở desktop và các khổ mobile/tablet mô phỏng. Chưa thử iPhone/Safari vật lý, VoiceOver hoặc toàn bộ WCAG. Các ảnh xem trước là ảnh chụp bản chạy thật, không phải ảnh AI.
