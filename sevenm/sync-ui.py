@@ -31,6 +31,10 @@ def shell(s, subpage):
         s = re.sub(r'<(?:link|script)\b[^>]*(?:href|src)="[^"]*motionsites/inner-craft\.(?:css|js)[^"]*"[^>]*(?:></script>|>)', '', s)
         s = re.sub(r'((?:href|src)="[^"]*visual-sections\.js)(?:\?[^"]*)?"', r'\1?v=041226-inner-2"', s)
         additions += '<link rel="stylesheet" href="/sevenm/motionsites/inner-craft.css?v=041226-inner-2"><script defer src="/sevenm/motionsites/inner-craft.js?v=041226-inner-2"></script>'
+        if '/sevenm/method-diagrams.js' in s:
+            s = re.sub(r'<link\b[^>]*href="[^"]*method-diagrams\.css[^"]*"[^>]*>', '', s)
+            s = re.sub(r'(src="[^"]*method-diagrams\.js)(?:\?[^"]*)?"', r'\1?v=041226-read-1"', s)
+            additions += '<link rel="stylesheet" href="/sevenm/method-diagrams.css?v=041226-read-1">'
     s = re.sub(r'\n{3,}', '\n\n', s)
     return s.replace('</head>', additions + '</head>')
 

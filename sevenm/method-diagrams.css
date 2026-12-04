@@ -37,3 +37,75 @@
  .has-method-diagram .standard-ai>p { margin-top:10px!important; }
 }
 @media(prefers-reduced-motion:reduce) { .method-diagram .sm-wires path { animation:none; }.method-diagram .sm-standard { transition:none; } }
+
+/* Cách đọc chính: mã và tên chuẩn rõ ràng, không lồng khung và đường nối. */
+.subpage .standards.is-explorer .standard-chapter.has-method-diagram{border:1px solid #c8e0ec3b;background:linear-gradient(125deg,#213c53,#13293f 85%);box-shadow:inset 0 1px #ecf8ff24,0 25px 60px #020a1840;overflow:hidden}
+.subpage .standards.is-explorer .has-method-diagram>summary{padding:32px 36px 22px;gap:20px}
+.subpage .standards.is-explorer .has-method-diagram>summary .standard-number{display:grid;place-items:center;background:linear-gradient(135deg,#c22d3a,#8a2638);width:62px;height:62px;flex:none;border-radius:16px;color:#fff;font-size:22px;box-shadow:inset 0 1px #ffc4b550}
+.subpage .standards.is-explorer .has-method-diagram>summary strong{font-size:34px;line-height:1.25;letter-spacing:-.03em;color:#fff}
+.subpage .standards.is-explorer .has-method-diagram>summary small{font-size:14px;color:#d1deeb;line-height:1.6;margin-bottom:5px}
+.subpage .standards.is-explorer .has-method-diagram>summary .standard-count{font-size:14px;white-space:nowrap;padding:6px 12px;border:1px solid #c6deea33;background:#d1e6ef0a;border-radius:30px;color:#dce9f2}
+.subpage .standards.is-explorer .has-method-diagram .standard-body{padding:0 36px 35px;display:block}
+.subpage .standards.is-explorer .has-method-diagram .chapter-summary{font-size:20px;line-height:1.7;color:#dce7f2;margin:0 0 25px;max-width:72ch;text-shadow:none}
+.subpage .method-view{display:flex;gap:8px;border-bottom:1px solid #cce2ee2e;padding:0 0 20px;margin:0 0 6px}
+.subpage .method-view button{display:flex;align-items:center;justify-content:center;min-height:46px;padding:10px 19px;border-radius:30px;border:1px solid #c4ddea38;background:#0d20355e;color:#c9dbe9;font:700 16px/1.5 var(--sevenm-sans);cursor:pointer;transition:background 180ms,border-color 180ms}
+.subpage .method-view button[aria-pressed=true]{background:#e4eff9;color:#13283f;border-color:#edf7ff;box-shadow:0 4px 18px #07132526}
+.subpage .method-view button:focus-visible{outline:2px solid #ffc4b5;outline-offset:4px}
+.subpage .standards.is-explorer .standard-body ol.method-reading-list{display:grid;grid-template-columns:1fr 1fr;gap:0 40px;margin:0;padding:0;list-style:none;counter-reset:none}
+.subpage .standards.is-explorer .standard-body ol.method-reading-list[hidden]{display:none}
+.subpage .standards.is-explorer .standard-body .method-reading-list li{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;gap:16px;min-height:96px;padding:24px 0;margin:0;border:0;border-bottom:1px solid #b8d5e535;border-radius:0;background:none;box-shadow:none;text-shadow:none;position:relative}
+.subpage .standards.is-explorer .method-reading-list li:before,.subpage .standards.is-explorer .method-reading-list li:after{display:none}
+.subpage .standards.is-explorer .method-reading-list li>span{display:grid;place-items:center;width:44px;min-height:34px;padding:5px 3px;border:1px solid #f3ac9e4a;border-radius:8px;background:#9d3a4529;color:#ffbdab;font:500 14px/1.6 var(--sevenm-mono)}
+.subpage .standards.is-explorer .method-reading-list li>strong{font-size:22px;font-weight:700;line-height:1.45;color:#f7fbff;letter-spacing:-.015em;overflow-wrap:anywhere}
+.subpage .standards.is-explorer .has-method-diagram .standard-ai{display:grid;grid-template-columns:1fr 1fr;gap:12px 50px;margin-top:35px;padding:28px 0 0;border:0;border-top:1px solid #c5deed3b;background:none;border-radius:0}
+.subpage .standards.is-explorer .has-method-diagram .standard-ai>.code,.subpage .standards.is-explorer .has-method-diagram .standard-ai>h3{font:700 15px/1.6 var(--sevenm-sans);letter-spacing:0;color:#ffb7a7;margin:0;text-transform:none}
+.subpage .standards.is-explorer .has-method-diagram .standard-ai>p{font-size:18px;line-height:1.75;color:#d9e6f1;margin:0;text-shadow:none}
+.subpage .method-diagram{margin-top:22px}
+.subpage .method-diagram[hidden]{display:none}
+.subpage .method-diagram .sm-visual{background:#0b2034;border:0;border-radius:18px;padding:22px}
+.subpage .method-diagram .sm-diagram>div{background:none;box-shadow:none;border:0}
+.subpage .method-diagram .sm-standard{background:linear-gradient(130deg,#34566e,#243f56);border:1px solid #c0deee55;padding:18px 20px;box-shadow:inset 0 1px #effaff1c;border-radius:12px}
+.subpage .method-diagram .sm-standard:before{display:none}
+.subpage .method-diagram .sm-standard>span{font-size:14px;color:#d2e5f5}
+.subpage .method-diagram .sm-standard strong{font-size:20px;line-height:1.5;font-weight:700;color:#fff}
+.subpage .method-diagram .sm-standard[aria-pressed=true]{background:linear-gradient(125deg,#9c3747,#5c2f45);border-color:#ffc3b2;box-shadow:inset 3px 0 #ffc2ac,0 8px 25px #050d1a33}
+.subpage .method-diagram .sm-wires path{stroke:#98b8d3;stroke-opacity:.5;stroke-dasharray:none;animation:none}
+.subpage .method-diagram .sm-wires path.is-connected{stroke:#ffc3a9;stroke-opacity:1}
+.subpage .method-selection{border:0;border-top:1px solid #c0dced2e;background:none;margin-top:12px;padding:20px 0 0;min-height:0}
+.subpage .method-selection>span{color:#ffb7a5}
+.subpage .method-selection>strong{font-size:22px}
+.subpage .standards-nav button{background:#193148;border-color:#b9d5e23d;box-shadow:inset 0 1px #e6f4ff14;min-height:83px;padding:17px 14px}
+.subpage .standards-nav button>span{font-size:13px;color:#c6dbea;margin-bottom:7px}
+.subpage .standards-nav button strong{font-size:18px;font-weight:700;color:#f4f9ff}
+.subpage .standards-nav button[aria-pressed=true]{background:linear-gradient(115deg,#a82f40,#6f2b3e);border-color:#f5b6a388;box-shadow:inset 0 1px #ffe7dc30,0 8px 25px #050b1726}
+@media(max-width:760px){
+ .subpage .standards-nav{display:flex;gap:10px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x proximity;padding:3px 2px 14px;scrollbar-width:thin;scrollbar-color:#7494ad55 transparent;margin-bottom:16px;max-width:100%}
+ .subpage .standards-nav button{flex:0 0 auto;min-width:143px;min-height:75px;scroll-snap-align:start;padding:13px 18px}
+ .subpage .standards-nav button strong{font-size:18px}
+ .subpage .standards.is-explorer .has-method-diagram>summary{padding:25px 23px 18px;gap:14px;align-items:center;flex-wrap:wrap}
+ .subpage .standards.is-explorer .has-method-diagram>summary .standard-number{width:49px;height:49px;font-size:18px;border-radius:13px}
+ .subpage .standards.is-explorer .has-method-diagram>summary strong{font-size:29px}
+ .subpage .standards.is-explorer .has-method-diagram>summary small{font-size:13px}
+ .subpage .standards.is-explorer .has-method-diagram>summary .standard-count{padding:5px 9px;font-size:12px;margin-left:auto}
+ .subpage .standards.is-explorer .has-method-diagram .standard-body{padding:0 23px 28px}
+ .subpage .standards.is-explorer .has-method-diagram .chapter-summary{font-size:18px;line-height:1.75;margin-bottom:22px}
+ .subpage .method-view{gap:8px;padding-bottom:20px;margin-bottom:0}
+ .subpage .method-view button{padding:10px 13px;font-size:14px;min-height:45px;flex:1;white-space:nowrap}
+ .subpage .standards.is-explorer .standard-body ol.method-reading-list{grid-template-columns:1fr;gap:0}
+ .subpage .standards.is-explorer .standard-body .method-reading-list li{grid-template-columns:40px minmax(0,1fr);gap:14px;padding:23px 0;min-height:90px}
+ .subpage .standards.is-explorer .method-reading-list li>span{width:40px;font-size:13px;min-height:32px}
+ .subpage .standards.is-explorer .method-reading-list li>strong{font-size:20px;line-height:1.5}
+ .subpage .standards.is-explorer .has-method-diagram .standard-ai{display:block;padding-top:24px;margin-top:26px}
+ .subpage .standards.is-explorer .has-method-diagram .standard-ai>p{margin:10px 0 0;font-size:18px}
+ .subpage .standards.is-explorer .has-method-diagram .standard-ai>h3{margin-top:27px}
+ .subpage .method-diagram .sm-visual{padding:12px}
+ .subpage .method-diagram .sm-standard{padding:18px 16px}
+ .subpage .method-diagram .sm-standard strong{font-size:18px}
+}
+@media(max-width:360px){
+ .subpage .standards.is-explorer .has-method-diagram>summary{padding-inline:18px}
+ .subpage .standards.is-explorer .has-method-diagram .standard-body{padding-inline:18px}
+ .subpage .method-view button{font-size:13px;padding-inline:10px}
+ .subpage .standards.is-explorer .has-method-diagram>summary .standard-count{margin-left:63px}
+}
+@media(prefers-reduced-motion:reduce){.subpage .method-view button{transition:none}}

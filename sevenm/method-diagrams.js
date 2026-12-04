@@ -3,10 +3,32 @@
   const data = window.SevenMStandards;
   const diagrams = window.SevenMDiagrams;
   if (!data || !diagrams) return;
+  const readers=[];
+  let readingMode='list';
+  const changeMode=mode=>{
+    readingMode=mode;
+    readers.forEach(({list,figure,buttons})=>{
+      list.hidden=mode!=='list';figure.hidden=mode!=='diagram';
+      buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+    });
+  };
   document.querySelectorAll('.standard-chapter').forEach((chapter, index) => {
     const source = chapter.querySelector('.standard-body > div');
     const list = source?.querySelector('ol');
     if (!list) return;
+    const toolbar=document.createElement('nav');toolbar.className='method-view';
+    toolbar.setAttribute('aria-label','Cách xem các chuẩn '+data[index].title);
+    const buttons=[['list','Danh sách chuẩn'],['diagram','Sơ đồ liên kết']].map(([mode,label])=>{
+      const b=document.createElement('button');b.type='button';b.dataset.mode=mode;b.textContent=label;
+      b.setAttribute('aria-pressed',String(mode===readingMode));b.addEventListener('click',()=>changeMode(mode));toolbar.append(b);return b;
+    });
+    list.classList.add('method-reading-list');
+    list.querySelectorAll('li').forEach(li=>{
+      const name=document.createElement('strong');
+      [...li.childNodes].filter(n=>n.nodeType===Node.TEXT_NODE).forEach(n=>name.append(n));
+      li.append(name);
+    });
+    source.insertBefore(toolbar,list);
     const figure = document.createElement('figure');
     figure.className = 'method-diagram';
     figure.setAttribute('aria-label', diagrams.titles[index]);
@@ -38,7 +60,8 @@
       }
     }
     source.append(figure);
-    list.hidden = true;
+    readers.push({list,figure,buttons});
+    list.hidden=readingMode!=='list';figure.hidden=readingMode!=='diagram';
     chapter.classList.add('has-method-diagram');
     if (graph) {
       const resize = new ResizeObserver(() => diagrams.draw(graph, data[index], index));
@@ -46,5 +69,12 @@
       document.fonts?.ready.then(() => diagrams.draw(graph, data[index], index));
     }
     select(nodes[0]);
+  });
+  addEventListener('sevenm:chapter',event=>{
+    const nav=document.querySelector('.standards-nav');
+    const button=nav?.querySelectorAll('button')[event.detail.index];
+    if(button&&nav.scrollWidth>nav.clientWidth){
+      nav.scrollTo({left:button.offsetLeft-(nav.clientWidth-button.offsetWidth)/2,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+    }
   });
 })();
