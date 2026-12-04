@@ -276,7 +276,7 @@ INDEX = """
         <div class="vach" aria-hidden="true"><i></i><b></b><i></i></div>
       </div>
       <h1 class="hero-hoi">Nhân viên kinh doanh của bạn đã tự bán được chưa?</h1>
-      <p class="hero-phu">Duy tư vấn và đồng hành cùng chủ doanh nghiệp xây dựng <b>phòng kinh doanh tiêu chuẩn</b> phù hợp với giai đoạn kinh doanh hiện tại, để nhân viên kinh doanh tự bán được mà không phải việc gì cũng chờ người chủ. Duy làm theo Mô hình Phòng kinh doanh tiêu chuẩn 7M, chia phòng kinh doanh thành 7 phần để biết phần nào đang yếu và bắt đầu sửa từ phần đó.</p>
+      <p class="hero-phu">Duy tư vấn và đồng hành cùng chủ doanh nghiệp xây dựng <b>phòng kinh doanh tiêu chuẩn</b> phù hợp với giai đoạn kinh doanh hiện tại, để nhân viên kinh doanh tự bán được mà không phải việc gì cũng chờ người chủ. Duy làm theo Mô hình Phòng kinh doanh tiêu chuẩn 7 trụ cột, chia phòng kinh doanh thành 7 phần để biết phần nào đang yếu và bắt đầu sửa từ phần đó.</p>
       <div class="hero-nut">
         <a class="nut nut-v" href="danh-gia-phong-kinh-doanh/">Tự chấm điểm phòng kinh doanh của bạn <span class="mt" aria-hidden="true">&rarr;</span></a>
       </div>
@@ -295,11 +295,11 @@ INDEX = """
   <div class="m7 hien">
     <div class="m7-hinh">{BANH_XE}</div>
     <div>
-      <p class="mono">Mô hình 7M</p>
+      <p class="mono">Mô hình 7 trụ cột</p>
       <h2>7 trụ cột của một phòng kinh doanh tiêu chuẩn</h2>
       <p class="m7-dan">Có quy trình, có chỉ số và có người quản lý, để nhân viên kinh doanh bán được hàng mà không phải việc gì cũng chờ người chủ.</p>
       <div class="m7-nhom"><article class="n0"><h3><i aria-hidden="true"></i>Bán đúng cách</h3><p>Bán gì, cho ai, bán thế nào</p><ul><li><b>1. Thị trường</b> 7 chuẩn</li><li><b>2. Quy trình</b> 10 chuẩn</li></ul></article><article class="n1"><h3><i aria-hidden="true"></i>Nguồn lực đúng</h3><p>Ai bán, được chi bao nhiêu, dùng công cụ gì</p><ul><li><b>3. Nhân sự</b> 7 chuẩn</li><li><b>4. Ngân sách</b> 5 chuẩn</li><li><b>5. Công cụ</b> 7 chuẩn</li></ul></article><article class="n2"><h3><i aria-hidden="true"></i>Quản lý đúng</h3><p>Đo bằng số nào, điều hành cả phòng ra sao</p><ul><li><b>6. Đo lường</b> 7 chuẩn</li><li><b>7. Điều hành</b> 8 chuẩn</li></ul></article></div>
-      <p class="m7-nut"><a class="nut nut-vien" href="phuong-phap.html">Xem 51 chuẩn của Mô hình 7M <span class="mt" aria-hidden="true">&rarr;</span></a></p>
+      <p class="m7-nut"><a class="nut nut-vien" href="phuong-phap.html">Xem 51 chuẩn của Mô hình 7 trụ cột <span class="mt" aria-hidden="true">&rarr;</span></a></p>
     </div>
   </div>
 </section>
@@ -418,7 +418,7 @@ INDEX = """
     <p class="mono">Câu hỏi thường gặp</p>
     <h2>Những câu chủ doanh nghiệp hay hỏi trước khi bắt đầu</h2>
   </div>
-  <div class="hd-ds hien"><details class="hd-cau"><summary>Phòng kinh doanh tiêu chuẩn là gì?</summary><p>Là phòng kinh doanh mà nhân viên kinh doanh tự bán được, không phải việc gì cũng chờ người chủ. Duy làm theo Mô hình 7M, chia phòng kinh doanh thành 7 phần để biết phần nào đang yếu và bắt đầu sửa từ phần đó.</p></details><details class="hd-cau"><summary>Nên bắt đầu từ đâu?</summary><p>Từ phiếu tự chấm. Bạn trả lời 28 câu về việc phòng kinh doanh đang làm thật trong tháng này. Miễn phí, xong bạn có báo cáo cho biết phần nào của phòng kinh doanh đang yếu.</p></details><details class="hd-cau"><summary>30 ngày thiết kế phòng kinh doanh gồm những gì?</summary><p>Người chủ và 1 quản lý kinh doanh cùng tham gia 8 buổi làm việc trong 30 ngày. Mỗi doanh nghiệp ra về với bản thiết kế 7 phần của phòng kinh doanh mình, từ khách mục tiêu, quy trình bán tới lương thưởng và cách quản lý, và áp dụng thật 2 tới 3 việc trong đó.</p></details><details class="hd-cau"><summary>Tư vấn setup 3 tháng khác Master Club ở đâu?</summary><p>Tư vấn setup 3 tháng: đội ngũ của Duy dựng phòng kinh doanh theo bản thiết kế, Duy làm việc trực tiếp với người chủ và quản lý. Master Club: mỗi tuần một buổi coaching nhóm trong 12 tháng. Mỗi tuần bạn mang một việc đang vướng thật tới, cùng Duy tìm ra cách làm, rồi về làm ngay trong tuần đó.</p></details><details class="hd-cau"><summary>AI giúp được gì trong phòng kinh doanh?</summary><p>AI làm nhanh hơn phần nghiên cứu, chuẩn bị và tóm tắt. Phán đoán, quan hệ và quyết định có trách nhiệm vẫn là phần của con người.</p></details><details class="hd-cau"><summary>Duy có cam kết doanh thu không?</summary><p>Không. Duy không làm thay phần việc của bạn, và không cam kết một con số doanh thu. Nếu Duy thấy mình chưa giúp được bạn lúc này, Duy sẽ nói thẳng và ngồi lại chỉ bạn chỗ hợp hơn.</p></details></div>
+  <div class="hd-ds hien"><details class="hd-cau"><summary>Phòng kinh doanh tiêu chuẩn là gì?</summary><p>Là phòng kinh doanh mà nhân viên kinh doanh tự bán được, không phải việc gì cũng chờ người chủ. Duy làm theo Mô hình 7 trụ cột, chia phòng kinh doanh thành 7 phần để biết phần nào đang yếu và bắt đầu sửa từ phần đó.</p></details><details class="hd-cau"><summary>Nên bắt đầu từ đâu?</summary><p>Từ phiếu tự chấm. Bạn trả lời 28 câu về việc phòng kinh doanh đang làm thật trong tháng này. Miễn phí, xong bạn có báo cáo cho biết phần nào của phòng kinh doanh đang yếu.</p></details><details class="hd-cau"><summary>30 ngày thiết kế phòng kinh doanh gồm những gì?</summary><p>Người chủ và 1 quản lý kinh doanh cùng tham gia 8 buổi làm việc trong 30 ngày. Mỗi doanh nghiệp ra về với bản thiết kế 7 phần của phòng kinh doanh mình, từ khách mục tiêu, quy trình bán tới lương thưởng và cách quản lý, và áp dụng thật 2 tới 3 việc trong đó.</p></details><details class="hd-cau"><summary>Tư vấn setup 3 tháng khác Master Club ở đâu?</summary><p>Tư vấn setup 3 tháng: đội ngũ của Duy dựng phòng kinh doanh theo bản thiết kế, Duy làm việc trực tiếp với người chủ và quản lý. Master Club: mỗi tuần một buổi coaching nhóm trong 12 tháng. Mỗi tuần bạn mang một việc đang vướng thật tới, cùng Duy tìm ra cách làm, rồi về làm ngay trong tuần đó.</p></details><details class="hd-cau"><summary>AI giúp được gì trong phòng kinh doanh?</summary><p>AI làm nhanh hơn phần nghiên cứu, chuẩn bị và tóm tắt. Phán đoán, quan hệ và quyết định có trách nhiệm vẫn là phần của con người.</p></details><details class="hd-cau"><summary>Duy có cam kết doanh thu không?</summary><p>Không. Duy không làm thay phần việc của bạn, và không cam kết một con số doanh thu. Nếu Duy thấy mình chưa giúp được bạn lúc này, Duy sẽ nói thẳng và ngồi lại chỉ bạn chỗ hợp hơn.</p></details></div>
 </section>
 """
 # Logo doanh nghiệp đã mời Coach Duy đào tạo hoặc tư vấn.
@@ -515,7 +515,7 @@ LD_CHU = json.dumps({"@context": "https://schema.org", "@graph": [
      "description": "Coach Duy Nguyễn tư vấn và đồng hành cùng các chủ doanh nghiệp xây dựng một phòng "
                     "kinh doanh tiêu chuẩn, có quy trình, có chỉ số và có người quản lý.",
      "url": BASE + "/", "image": BASE + "/img/cd-chan-dung.webp",
-     "knowsAbout": ["Tư vấn phòng kinh doanh", "Mô hình Phòng kinh doanh tiêu chuẩn 7M", "Huấn luyện đội ngũ kinh doanh",
+     "knowsAbout": ["Tư vấn phòng kinh doanh", "Mô hình Phòng kinh doanh tiêu chuẩn 7 trụ cột", "Huấn luyện đội ngũ kinh doanh",
                     "Thương hiệu người chủ", "Next Gen Founder"],
      "sameAs": [YOUTUBE, TIKTOK, FACEBOOK]},
     {"@type": "WebSite", "@id": BASE + "/#trang",
@@ -524,7 +524,7 @@ LD_CHU = json.dumps({"@context": "https://schema.org", "@graph": [
 ]}, ensure_ascii=False)
 
 trang("index.html", "Coach Duy Nguyễn · Tư vấn phòng kinh doanh tiêu chuẩn cho chủ doanh nghiệp",
-      "Coach Duy Nguyễn tư vấn, setup và coaching phòng kinh doanh theo Mô hình 7M, để nhân viên kinh doanh bán được hàng mà không phải việc gì cũng chờ người chủ.",
+      "Coach Duy Nguyễn tư vấn, setup và coaching phòng kinh doanh theo Mô hình 7 trụ cột, để nhân viên kinh doanh bán được hàng mà không phải việc gì cũng chờ người chủ.",
       INDEX, "index.html", jsonld=LD_CHU)
 print("  index.html")
 
@@ -554,7 +554,7 @@ MOC = [
  ("Tháng 8 năm 2026", "Lập Cộng đồng Next Gen Founder", "img/mc/mc-banlam.webp",
   "Đích tới năm 2031: 10.000 Next Gen Founder",
   "Duy chuyển từ huấn luyện người bán sang làm việc cùng người chủ doanh nghiệp, và lập Cộng đồng Next Gen Founder."),
- ("Tháng 11 năm 2026", "Tư vấn phòng kinh doanh theo Mô hình 7M", "", "Mô hình Phòng kinh doanh tiêu chuẩn 7M",
+ ("Tháng 11 năm 2026", "Tư vấn phòng kinh doanh theo Mô hình 7 trụ cột", "", "Mô hình Phòng kinh doanh tiêu chuẩn 7 trụ cột",
   "Duy chuyển sang tư vấn, setup và coaching phòng kinh doanh cho doanh nghiệp. Cộng đồng Next Gen Founder thành nơi các chủ doanh nghiệp gặp gỡ và chia sẻ kinh nghiệm thật."),
 ]
 def the_moc(m, i):
@@ -601,7 +601,7 @@ VE_TOI = dau_trang("Về Duy", "Người đi trước bạn vài chặng, đủ 
       <h2>Phòng kinh doanh bán được mà không phải việc gì cũng chờ bạn</h2>
       <p>Duy làm việc với chủ doanh nghiệp mà khách mua vì tin chính người chủ. Uy tín của người chủ đưa khách tới. Nhưng khi cuộc tư vấn quan trọng nào cũng chờ người chủ ra mặt, doanh nghiệp chỉ lớn tới mức sức một người chịu được.</p>
       <p>Duy bắt đầu nghề bằng việc huấn luyện người bán hàng. Suốt 5 năm, Duy làm việc với hàng nghìn người bán và nhận ra một điều lặp đi lặp lại: <span class="nhan">người chủ có thể bán rất giỏi mà doanh nghiệp vẫn kẹt</span>, nếu phòng kinh doanh không có quy trình, không có chỉ số và không có người quản lý.</p>
-      <p>Vì vậy bây giờ Duy tư vấn và đồng hành cùng người chủ xây dựng phòng kinh doanh tiêu chuẩn theo Mô hình Phòng kinh doanh tiêu chuẩn 7M. Mô hình chia phòng kinh doanh thành 7 phần, để biết phần nào đang yếu và bắt đầu sửa từ phần đó.</p>
+      <p>Vì vậy bây giờ Duy tư vấn và đồng hành cùng người chủ xây dựng phòng kinh doanh tiêu chuẩn theo mô hình 7 trụ cột. Mô hình chia phòng kinh doanh thành 7 phần, để biết phần nào đang yếu và bắt đầu sửa từ phần đó.</p>
       <a class="lk-v" href="danh-gia-phong-kinh-doanh/">Tự chấm điểm phòng kinh doanh của bạn <span class="mt" aria-hidden="true">&rarr;</span></a>
     </div>
     <div class="vt-anh hien">
@@ -731,14 +731,14 @@ trang("ve-toi.html", "Về Coach Duy Nguyễn · Tư vấn phòng kinh doanh cho
 print("  ve-toi.html")
 
 # ---------------------------------------------------------------- PHƯƠNG PHÁP
-# Bản chốt rà soát D116 mục G3 (22/11/2026): thêm Mô hình 7M lên đầu trang, giữ phần cũ phía sau.
+# Bản chốt rà soát D116 mục G3 (22/11/2026): thêm Mô hình 7 trụ cột lên đầu trang, giữ phần cũ phía sau.
 # Tên 7 trụ cột lấy từ tai-lieu/gioi-thieu-mo-hinh-7m.pdf.
 import pp7m
 M7_NHOM = '<div class="m7-nhom"><article class="n0"><h3><i aria-hidden="true"></i>Bán đúng cách</h3><p>Bán gì, cho ai, bán thế nào</p><ul><li><b>1. Thị trường</b> 7 chuẩn</li><li><b>2. Quy trình</b> 10 chuẩn</li></ul></article><article class="n1"><h3><i aria-hidden="true"></i>Nguồn lực đúng</h3><p>Ai bán, được chi bao nhiêu, dùng công cụ gì</p><ul><li><b>3. Nhân sự</b> 7 chuẩn</li><li><b>4. Ngân sách</b> 5 chuẩn</li><li><b>5. Công cụ</b> 7 chuẩn</li></ul></article><article class="n2"><h3><i aria-hidden="true"></i>Quản lý đúng</h3><p>Đo bằng số nào, điều hành cả phòng ra sao</p><ul><li><b>6. Đo lường</b> 7 chuẩn</li><li><b>7. Điều hành</b> 8 chuẩn</li></ul></article></div>'
 PHUONG_PHAP = pp7m.trang(dau_trang, open("assets/banh-xe-7m.svg").read(), M7_NHOM)
 
-trang("phuong-phap.html", "Mô hình Phòng kinh doanh tiêu chuẩn 7M · Coach Duy Nguyễn",
-      "7 trụ cột và 51 chuẩn của một phòng kinh doanh tiêu chuẩn: thị trường, quy trình, nhân sự, tài chính, công cụ, chỉ số và quản lý. Kèm 7 câu tự kiểm tra và bản PDF đầy đủ.",
+trang("phuong-phap.html", "Mô hình Phòng kinh doanh tiêu chuẩn 7 trụ cột · Coach Duy Nguyễn",
+      "7 trụ cột và 51 chuẩn của một phòng kinh doanh tiêu chuẩn: thị trường, quy trình, nhân sự, ngân sách, công cụ, đo lường và điều hành. Kèm 7 câu tự kiểm tra và bản PDF đầy đủ.",
       PHUONG_PHAP, "phuong-phap.html")
 print("  phuong-phap.html")
 
@@ -756,17 +756,17 @@ CAP = [
     ("Cấp 3 · Theo lời mời", "Grand Master Club", "Nhóm nhỏ chủ doanh nghiệp đã có kết quả, đi cùng nhau trong cả năm.",
      "Người đã có ít nhất một thay đổi thật trong doanh nghiệp và một vấn đề cụ thể cần giải trong mười hai tháng."),
 ]
-# Bản chốt rà soát D116 mục D1 (22/11/2026): 3 thẻ, Mô hình 7M, Cộng đồng ba mức, khóa
+# Bản chốt rà soát D116 mục D1 (22/11/2026): 3 thẻ, Mô hình 7 trụ cột, Cộng đồng ba mức, khóa
 # e-learning tự học. Người Dẫn Đường giữ theo mục D2, gọi là chương trình chứng nhận.
 # Chữ thẻ 7M lấy từ chặng 02 và 03 trên trang chủ (D118).
 CHUONG_TRINH = dau_trang("Chương trình",
   "Một giải pháp, một cộng đồng",
-  "Mô hình Phòng kinh doanh tiêu chuẩn 7M là giải pháp Duy dùng khi làm việc với doanh nghiệp. Cộng đồng Next Gen Founder là nơi các chủ doanh nghiệp gặp nhau và chia sẻ kinh nghiệm thật.", anh="img/dau-trang/chuong-trinh.webp", vi_tri="right 40%") + """
+  "Mô hình Phòng kinh doanh tiêu chuẩn 7 trụ cột là giải pháp Duy dùng khi làm việc với doanh nghiệp. Cộng đồng Next Gen Founder là nơi các chủ doanh nghiệp gặp nhau và chia sẻ kinh nghiệm thật.", anh="img/dau-trang/chuong-trinh.webp", vi_tri="right 40%") + """
 
 <section class="phan bd" style="padding-top:0">
   <div class="phan-dau hien">
     <p class="mono">01 · Giải pháp cho doanh nghiệp</p>
-    <h2>Mô hình Phòng kinh doanh tiêu chuẩn 7M</h2>
+    <h2>Mô hình Phòng kinh doanh tiêu chuẩn 7 trụ cột</h2>
     <p>Mô hình chia phòng kinh doanh thành 7 phần, để biết phần nào đang yếu và bắt đầu sửa từ phần đó. Bạn bắt đầu bằng phiếu tự chấm 28 câu, khoảng 10 phút, miễn phí.</p>
   </div>
   <div class="luoi c2 tre hien">
@@ -812,7 +812,7 @@ CHUONG_TRINH = dau_trang("Chương trình",
     % (c + ('<p style="margin-top:16px;text-align:left"><a class="nut nut-v" href="master-club/">Xem chi tiết Master Club <span class="mt" aria-hidden="true">&rarr;</span></a></p>' if c[1] == "Master Club" else "",)) for c in CAP))
 
 trang("chuong-trinh.html", "Chương trình · Coach Duy Nguyễn",
-      "Mô hình Phòng kinh doanh tiêu chuẩn 7M: 30 ngày thiết kế phòng kinh doanh và tư vấn setup 3 tháng. Kèm Cộng đồng Next Gen Founder 3 mức và khóa e-learning tự học.",
+      "Mô hình Phòng kinh doanh tiêu chuẩn 7 trụ cột: 30 ngày thiết kế phòng kinh doanh và tư vấn setup 3 tháng. Kèm Cộng đồng Next Gen Founder 3 mức và khóa e-learning tự học.",
       CHUONG_TRINH, "chuong-trinh.html")
 print("  chuong-trinh.html")
 
@@ -1104,7 +1104,7 @@ CHU_DE_MUC = {"Điểm nghẽn của người sáng lập": 1, "Bán hàng và p
               "Thương hiệu của người sáng lập": 3, "Hệ thống tăng trưởng": 4,
               "Kiến tạo cộng đồng": 5, "AI cho người chủ": 6}
 
-# Cuối mỗi bài: một đoạn nối về phòng kinh doanh theo chuyên mục, nút chính phiếu tự chấm 7M,
+# Cuối mỗi bài: một đoạn nối về phòng kinh doanh theo chuyên mục, nút chính phiếu tự chấm phòng kinh doanh,
 # nút phụ Cộng đồng Next Gen Founder (bản chốt rà soát D116, mục A3 và A4, ngày 22/11/2026).
 CHU_DE_NOI = {
  "Điểm nghẽn của người sáng lập": "Phần lớn điểm nghẽn của người chủ quay về một chỗ: việc bán hàng vẫn phải đi qua tay người chủ. Muốn biết phòng kinh doanh của bạn đang kẹt ở phần nào, bạn làm phiếu tự chấm 28 câu, khoảng 10 phút.",
@@ -1116,7 +1116,7 @@ CHU_DE_NOI = {
 }
 
 def khoi_chuong_trinh(b, p=""):
-    """Khối nối cuối bài về phòng kinh doanh và phiếu tự chấm 7M."""
+    """Khối nối cuối bài về phòng kinh doanh và phiếu tự chấm phòng kinh doanh."""
     noi = CHU_DE_NOI.get(b["chu_de"], CHU_DE_NOI["Điểm nghẽn của người sáng lập"])
     return ('<div class="di-ct di-pkd hien"><p>%s</p><div class="moi-nut">'
             '<a class="nut nut-v" href="%s">Làm phiếu tự chấm <span class="mt" aria-hidden="true">&rarr;</span></a>'
@@ -2089,7 +2089,7 @@ BON04 = dau_trang("Không tìm thấy", "Không tìm thấy trang này",
       <p style="margin-top:14px"><a class="lk-v" href="index.html">Về trang chủ <span class="mt" aria-hidden="true">&rarr;</span></a></p></article>
     <article class="the"><h3>Blog</h3><p>{SO_BAI} bài viết cho chủ doanh nghiệp về bán hàng, đội ngũ và vận hành.</p>
       <p style="margin-top:14px"><a class="lk-v" href="blog.html">Đọc blog <span class="mt" aria-hidden="true">&rarr;</span></a></p></article>
-    <article class="the"><h3>Chương trình</h3><p>Mô hình Phòng kinh doanh tiêu chuẩn 7M và Cộng đồng Next Gen Founder.</p>
+    <article class="the"><h3>Chương trình</h3><p>Mô hình Phòng kinh doanh tiêu chuẩn 7 trụ cột và Cộng đồng Next Gen Founder.</p>
       <p style="margin-top:14px"><a class="lk-v" href="chuong-trinh.html">Xem chương trình <span class="mt" aria-hidden="true">&rarr;</span></a></p></article>
   </div>
 </section>""".replace("{SO_BAI}", str(len(BAI_HIEN)))
@@ -2136,10 +2136,10 @@ llms = """# Coach Duy Nguyễn
 
 > Coach Duy Nguyễn tư vấn và đồng hành cùng các chủ doanh nghiệp xây dựng một phòng kinh doanh tiêu chuẩn, có quy trình, có chỉ số và có người quản lý, để nhân viên kinh doanh bán được hàng mà không phải việc gì cũng chờ người chủ.
 
-## Giải pháp: Mô hình Phòng kinh doanh tiêu chuẩn 7M
-- [Phiếu tự chấm phòng kinh doanh](%(ph)s): 28 câu, khoảng 10 phút, miễn phí. Người chủ tự chấm phòng kinh doanh theo 7 phần của Mô hình 7M để biết phần nào đang yếu.
-- [Giới thiệu Mô hình 7M, bản PDF](%(b)s/tai-lieu/gioi-thieu-mo-hinh-7m.pdf): 7 phần của một phòng kinh doanh tiêu chuẩn
-- [Phương pháp](%(b)s/phuong-phap.html): Mô hình Phòng kinh doanh tiêu chuẩn 7M: 7 trụ cột, 51 chuẩn
+## Giải pháp: Mô hình Phòng kinh doanh tiêu chuẩn 7 trụ cột
+- [Phiếu tự chấm phòng kinh doanh](%(ph)s): 28 câu, khoảng 10 phút, miễn phí. Người chủ tự chấm phòng kinh doanh theo 7 phần của Mô hình 7 trụ cột để biết phần nào đang yếu.
+- [Giới thiệu Mô hình 7 trụ cột, bản PDF](%(b)s/tai-lieu/gioi-thieu-mo-hinh-7m.pdf): 7 phần của một phòng kinh doanh tiêu chuẩn
+- [Phương pháp](%(b)s/phuong-phap.html): Mô hình Phòng kinh doanh tiêu chuẩn 7 trụ cột: 7 trụ cột, 51 chuẩn
 - [Chương trình](%(b)s/chuong-trinh.html): 30 ngày thiết kế phòng kinh doanh, tư vấn setup 3 tháng, Cộng đồng Next Gen Founder và khóa e-learning tự học. Trang không công khai giá, mức đầu tư nói sau buổi trao đổi.
 - [Liên hệ](%(b)s/lien-he.html)
 

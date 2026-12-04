@@ -7,7 +7,7 @@ BASE = "https://coachduynguyen.vn"
 # Trang Cộng đồng nay là trang con của chính tên miền này, không còn kho riêng.
 CONG_DONG = BASE + "/cong-dong/"
 CO_MAY = "https://coachduynguyen-creator.github.io/co-may-noi-dung/"
-# Phiếu tự chấm phòng kinh doanh theo Mô hình 7M (D116, bản chốt rà soát A1 ngày 22/11/2026).
+# Phiếu tự chấm phòng kinh doanh theo Mô hình 7 trụ cột (D116, bản chốt rà soát A1 ngày 22/11/2026).
 PHIEU = BASE + "/danh-gia-phong-kinh-doanh/"
 EMAIL = "nextstepacademyvietnam@gmail.com"
 # Trang bán Trusted Founder Brand Challenge, nguồn ở ~/Codex_Projects/trusted-founder-brand.
@@ -152,7 +152,7 @@ def khoi_cuoi(p=""):
       <article class="loi vang">
         <span class="so">Lối 01 · Bắt đầu từ phòng kinh doanh</span>
         <h3>Tự chấm điểm phòng kinh doanh của bạn</h3>
-        <p>Trả lời 28 câu theo Mô hình 7M trong khoảng 10 phút, để biết phần nào của phòng kinh doanh đang yếu nhất.</p>
+        <p>Trả lời 28 câu theo Mô hình 7 trụ cột trong khoảng 10 phút, để biết phần nào của phòng kinh doanh đang yếu nhất.</p>
         <a class="nut nut-toi" href="%s">Làm phiếu tự chấm <span class="mt" aria-hidden="true">&rarr;</span></a>
       </article>
       <article class="loi">
@@ -221,7 +221,7 @@ JSONLD_NGUOI = json.dumps({
     "jobTitle": "Người cố vấn cho chủ doanh nghiệp",
     "description": "Coach Duy Nguyễn tư vấn và đồng hành cùng các chủ doanh nghiệp xây dựng một phòng kinh doanh tiêu chuẩn, có quy trình, có chỉ số và có người quản lý.",
     "url": BASE + "/",
-    "knowsAbout": ["Tư vấn phòng kinh doanh", "Mô hình Phòng kinh doanh tiêu chuẩn 7M", "Huấn luyện đội ngũ kinh doanh",
+    "knowsAbout": ["Tư vấn phòng kinh doanh", "Mô hình Phòng kinh doanh tiêu chuẩn 7 trụ cột", "Huấn luyện đội ngũ kinh doanh",
                    "Thương hiệu người chủ", "Next Gen Founder"],
 }, ensure_ascii=False)
 
