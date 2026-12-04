@@ -166,3 +166,9 @@ Nguồn chữ trang chủ là `components/home-content.json`; nguồn giao diệ
 Giữ Space Grotesk 500/700, màu xanh than tối và đỏ. Không phủ chữ giao diện lên ảnh bìa đã có chữ. Ảnh huấn luyện và bìa tài liệu nằm trong vùng riêng; chú thích ảnh làm việc nằm dưới ảnh. Các đoạn văn và nội dung dịch vụ giữ nguyên bản live trong lần chuyển giao diện này. Không tự đổi tên khu hoặc chương trình đang chờ chốt.
 
 Đã kiểm 29 trang ở 5 chiều rộng 320/375/768/1050/1280px, đủ 51 chuẩn, liên kết nội bộ, ảnh, menu mobile và dịch vụ, 7 trụ tương tác, biểu mẫu xem trước. Chưa thử iPhone vật lý/Safari hoặc toàn bộ WCAG. Khi bảo trì cần xem bằng mắt vùng ảnh/chữ và khoảng lề, không chỉ kiểm tràn ngang.
+
+## Trang con cùng phong cách MotionSites, 04/12/2026
+
+Theo phản hồi trang con chưa tương xứng trang chủ, thêm lớp `motionsites/inner-craft.css/js` qua `sync-ui.py`. Giữ nguyên chữ và nội dung nguồn. Trang Thiết kế, Triển khai, Huấn luyện, Cố vấn và Liên hệ dùng bộ chọn theo nội dung, không nối những nhu cầu độc lập quanh logo. Ảnh và chữ ở 2 vùng riêng. Nhãn dài đặt trên tiêu đề, mã số ngắn mới đặt bên cạnh. Trên mobile không cuộn tự động sau khi chọn; bàn phím dùng mũi tên lên/xuống, Home/End.
+
+Nền theo nhịp xanh thép/xanh than/đỏ trầm của trang chủ. Lời mời cuối trang đọc được ngay, không chờ chuyển động xuất hiện. Bản thiết kế 7 phần dùng bố cục tài liệu có liên kết; mục lục bài viết dùng danh sách, không đường nối trang trí. Không đưa hiệu ứng hero trang chủ vào vùng chữ dài. Các thông số cụ thể do Codex triển khai, chưa phải bản Coach duyệt từng giá trị.

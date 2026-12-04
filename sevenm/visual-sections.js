@@ -57,6 +57,8 @@
   }
   function info(source, target) {
     target.replaceChildren();
+    const symbol=source.querySelector('.feature-symbol');
+    if(symbol)target.append(symbol.cloneNode(true));
     const code = source.querySelector('.code');
     if (code) { const c = code.cloneNode(true); c.className = 'eyebrow'; target.append(c); }
     const heading = source.querySelector('h3');
@@ -68,7 +70,7 @@
     if (!group) return;
     const sources = [...group.children].filter(n => n.classList.contains('feature'));
     if (!sources.length) return;
-    const stage = el('div', `vx-explorer vx-${mode}`);
+    const stage = el('div', `vx-explorer vx-${mode} vx-editor-explorer`);
     stage.dataset.count = sources.length;
     const map = el('div', 'vx-map');
     const hub = brand();
@@ -84,7 +86,7 @@
       const amount = Number(sources[sources.length-1].textContent.match(/(\d+) câu/)?.[1]);
       if (amount > 0 && amount < 100) {
         questions=el('div','vx-question-art'); questions.hidden=true; questions.setAttribute('aria-hidden','true');
-        for(let i=0;i<amount;i++) questions.append(el('span'));
+        for(let i=0;i<amount;i++) questions.append(el('span','',String(i+1).padStart(2,'0')));
         detail.append(questions);
       }
     }
@@ -97,9 +99,11 @@
       if (icon) b.append(icon.cloneNode(true));
       const label = el('span', 'vx-node-label');
       const code = source.querySelector('.code');
+      if(code && code.textContent.trim().length>3)label.classList.add('vx-label-long');
       if (code) label.append(el('small', '', code.textContent));
       label.append(el('strong', '', source.querySelector('h3').textContent));
-      b.append(label); nav.append(b);
+      const arrow=el('span','vx-select-arrow','↗');arrow.setAttribute('aria-hidden','true');
+      b.append(label,arrow); nav.append(b);
       b.addEventListener('click', event => select(i, event.detail > 0)); return b;
     });
     group.after(stage); hideSource(group);
@@ -110,9 +114,15 @@
       if (photo) { photo.src = images[index % images.length]; photo.hidden=!!questions && index===sources.length-1; }
       if (questions) questions.hidden=index!==sources.length-1;
       redraw?.();
-      if (reveal && matchMedia('(max-width:1000px)').matches) detail.scrollIntoView({block:'nearest',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+      copy.classList.remove('vx-copy-enter');
+      requestAnimationFrame(()=>copy.classList.add('vx-copy-enter'));
     }
-    if (mode !== 'practice') redraw = connect(map, buttons.map(b => [hub, b]));
+    nav.addEventListener('keydown',e=>{
+      if(!['ArrowDown','ArrowUp','Home','End'].includes(e.key))return;
+      const current=buttons.indexOf(document.activeElement);if(current<0)return;e.preventDefault();
+      const next=e.key==='Home'?0:e.key==='End'?buttons.length-1:(current+(e.key==='ArrowDown'?1:-1)+buttons.length)%buttons.length;
+      buttons[next].focus();select(next);
+    });
     select(0);
     return stage;
   }

@@ -27,6 +27,10 @@ def shell(s, subpage):
     if subpage:
         additions += f'<link rel="stylesheet" href="/sevenm/motionsites/pages.css?v={VERSION}">'
     additions += f'<link rel="stylesheet" href="/sevenm/motionsites/shell.css?v={VERSION}">'
+    if subpage:
+        s = re.sub(r'<(?:link|script)\b[^>]*(?:href|src)="[^"]*motionsites/inner-craft\.(?:css|js)[^"]*"[^>]*(?:></script>|>)', '', s)
+        s = re.sub(r'((?:href|src)="[^"]*visual-sections\.js)(?:\?[^"]*)?"', r'\1?v=041226-inner-2"', s)
+        additions += '<link rel="stylesheet" href="/sevenm/motionsites/inner-craft.css?v=041226-inner-2"><script defer src="/sevenm/motionsites/inner-craft.js?v=041226-inner-2"></script>'
     s = re.sub(r'\n{3,}', '\n\n', s)
     return s.replace('</head>', additions + '</head>')
 

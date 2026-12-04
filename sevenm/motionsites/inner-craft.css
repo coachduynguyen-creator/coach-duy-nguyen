@@ -1,0 +1,106 @@
+/* Trang con: cùng chất liệu với trang chủ, bố cục theo nội dung. */
+html:has(body.subpage),body.subpage{background:#080f1b}
+.subpage{--u-copy:#d0dcea;--u-muted:#bccdde;--inner-ease:cubic-bezier(.16,1,.3,1)}
+.subpage main{background:linear-gradient(165deg,#0b1422,#0c1929 45%,#0a1320)}
+.subpage .content{position:relative;isolation:isolate}
+.subpage .page-atmosphere{background:radial-gradient(ellipse 1000px 700px at 100% 250px,#9b2b3c38,transparent 75%),radial-gradient(ellipse 1000px 1000px at -20% 1700px,#7d2c414d,transparent 72%),radial-gradient(ellipse 1100px 1000px at 100% 3600px,#375a7740,transparent 75%)}
+.subpage .page-hero{position:relative;isolation:isolate}
+.subpage .page-hero:before{animation:inner-drift 16s ease-in-out infinite alternate;animation-play-state:paused}
+.subpage .page-hero.is-onstage:before{animation-play-state:running}
+.subpage .page-section{position:relative;isolation:isolate;scroll-margin-top:110px}
+.subpage .page-section:before{content:'';position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);pointer-events:none;z-index:-1;background:radial-gradient(ellipse 70% 85% at 105% 45%,#597d9530,transparent 80%),linear-gradient(0deg,transparent,#24415838 40%,#29455b38 65%,transparent)}
+.subpage .page-section:nth-of-type(even):before{background:radial-gradient(ellipse 75% 85% at -10% 50%,#93334c38,transparent 75%),linear-gradient(0deg,transparent,#1d30433d 45%,transparent)}
+.subpage .section-intro{max-width:860px}
+.subpage .section-intro h2{max-width:820px;text-wrap:balance}
+.subpage :is(.feature,.resource,.document-card,.library-story,.contact-ledger,.assessment-preview,.os-information,.offer){background:linear-gradient(125deg,#314b6299,#182c42cc);border-color:#bfd7e533;box-shadow:inset 0 1px #eaf6ff1c,0 20px 50px #030a1833}
+.subpage .time-art,.subpage .implementation-art,.subpage .assessment-art{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 100% 0,#bf475544,transparent 65%),linear-gradient(135deg,#304a60,#172c43);border-color:#c6dce640;box-shadow:inset 0 1px #edf7ff24,0 25px 60px #0004}
+.subpage .time-art:after,.subpage .implementation-art:after{content:'';position:absolute;z-index:-1;width:320px;height:320px;right:-140px;top:-140px;border:1px solid #ddaaa755;border-radius:50%;box-shadow:0 0 0 22px #c6dceb08,0 0 0 44px #c6dceb06,0 0 0 80px #c6dceb03;pointer-events:none}
+.subpage .time-art>strong{color:#f7faff;text-shadow:0 4px 40px #e79c8a20}
+.subpage .time-art>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:30px;border-top:1px solid #c7e0ee30;padding-top:24px}
+.subpage .time-art p{display:block;font-size:15px;line-height:1.6;margin:0;color:#d8e4ef}
+.subpage .time-art b{display:block;font-size:27px;line-height:1.3;margin-bottom:8px;color:#ffb3a6}
+/* Bộ chọn nhu cầu, không biến các câu mô tả thành mô hình quan hệ. */
+.subpage .vx-editor-explorer{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:24px;border:0;border-radius:0;background:none;box-shadow:none;overflow:visible;align-items:start}
+.subpage .vx-editor-explorer>.vx-map{display:block;padding:0;min-height:0!important;border:0;border-radius:0;background:none;backdrop-filter:none;box-shadow:none}
+.subpage .vx-editor-explorer .vx-map:after,.subpage .vx-editor-explorer .vx-hub,.subpage .vx-editor-explorer .vx-wires{display:none}
+.subpage .vx-editor-explorer .vx-nodes{display:grid;grid-template-columns:1fr;gap:14px;align-content:start;padding:0}
+.subpage .vx-editor-explorer .vx-node,.subpage .vx-editor-explorer[data-count="3"] .vx-node:first-child{width:100%;grid-column:auto;display:flex;align-items:center;gap:15px;padding:26px 25px;min-height:114px;border-radius:18px;background:linear-gradient(120deg,#354b5f55,#152b4099);border:1px solid #c6dce52b;box-shadow:inset 0 1px #e1f1fb12;transition:background 220ms,border-color 220ms,box-shadow 220ms}
+.subpage .vx-editor-explorer .vx-node-label{display:grid;grid-template-columns:25px 1fr;gap:14px;align-items:start;flex:1}
+.subpage .vx-editor-explorer .vx-node small{font-size:12px;line-height:1.7;margin:3px 0 0;color:#bfcfdf}
+.subpage .vx-editor-explorer .vx-node-label.vx-label-long{display:block}
+.subpage .vx-editor-explorer .vx-label-long small{margin:0 0 8px;color:#d7b3ac}
+.subpage .vx-editor-explorer .vx-node strong{font-size:22px;line-height:1.4;font-weight:700}
+.subpage .vx-editor-explorer .vx-node .feature-symbol{display:none!important}
+.subpage .vx-select-arrow{flex:none;display:grid;place-items:center;border:1px solid #c4dce32e;background:#d0e7f109;width:35px;height:35px;border-radius:50%;font-size:20px;color:#b9cfde}
+.subpage .vx-editor-explorer[data-count] .vx-node[aria-pressed="true"]{background:linear-gradient(115deg,#81334377,#30475ad9);border-color:#f2b0a080;box-shadow:inset 3px 0 #ff9c8c,inset 0 1px #ffddcf1f,0 12px 35px #080d1b33}
+.subpage .vx-editor-explorer[data-count] .vx-node[aria-pressed="true"] .vx-select-arrow{background:#c73e482b;border-color:#ffb4a070;color:#fff}
+.subpage .vx-editor-explorer>.vx-detail{display:flex;flex-direction:column;align-items:stretch;padding:0;border:1px solid #c3dce63b;border-radius:22px;background:linear-gradient(130deg,#344e64,#1b3249);box-shadow:inset 0 1px #eaf7ff25,0 25px 60px #02091740;min-height:0;overflow:hidden}
+.subpage .vx-editor-explorer .vx-context-photo{display:block;position:static;width:100%;height:245px;object-fit:cover;object-position:50% 40%;opacity:1;mask-image:none}
+.subpage .vx-editor-explorer>.vx-detail:after{display:none}
+.subpage .vx-editor-explorer .vx-detail-copy{padding:30px}
+.subpage .vx-editor-explorer>.vx-detail:not(:has(.vx-context-photo)){position:sticky;top:125px;min-height:350px;justify-content:center}
+.subpage .vx-editor-explorer .vx-detail-copy>.feature-symbol{display:block!important;position:static!important;width:42px!important;height:42px!important;margin:0 0 25px!important;padding:0!important;background:none!important;border:0!important;filter:invert(1);opacity:.85}
+.subpage .vx-editor-explorer .vx-detail:has(.vx-context-photo) .feature-symbol{display:none!important}
+.subpage .vx-editor-explorer .vx-detail h3{font-size:28px!important;margin-bottom:16px!important}
+.subpage .vx-editor-explorer .vx-detail p:not(.eyebrow){line-height:1.75!important;color:#e3edf6!important}
+.subpage .vx-editor-explorer .vx-question-art{position:static;padding:30px;min-height:245px;background:linear-gradient(125deg,#304c66,#182d43)}
+.subpage .vx-editor-explorer .vx-question-art>span{display:grid;place-items:center;color:#dce9f4;font:500 12px/1.4 var(--sevenm-mono)}
+.subpage .vx-copy-enter{animation:inner-copy 300ms var(--inner-ease) both}
+/* Bản vẽ 7 phần là một tài liệu làm việc, không xếp 7 nút quanh logo. */
+.subpage .vx-blueprint-panel{background:linear-gradient(130deg,#2c465d,#172b41);border-color:#c5dce638;padding:34px;gap:35px}
+.subpage .vx-blueprint{padding:85px 20px 20px;background:linear-gradient(135deg,#14283f,#213d54);border-color:#d0e6f03b;border-radius:18px;box-shadow:inset 0 1px #e4f5ff24,8px 8px #bfd8e70a}
+.subpage .vx-blueprint .vx-wires{display:none}
+.subpage .vx-blueprint-hub{left:22px;top:24px;transform:none;border:0;box-shadow:none;background:none;justify-content:start;width:auto;height:32px}
+.subpage .vx-blueprint-hub img{width:125px}
+.subpage .vx-blueprint-part{background:linear-gradient(120deg,#65839922,#29465f99);border-color:#c6dce533;min-height:76px;border-radius:10px}
+.subpage .vx-blueprint-part strong{font-size:17px;font-weight:700}
+.subpage .vx-blueprint-part small{font-size:12px}
+.subpage .page-cta{position:relative;isolation:isolate;background:radial-gradient(ellipse at 0 20%,#99334988,transparent 78%),linear-gradient(120deg,#382739,#172d43);border-color:#dfb1a945;box-shadow:inset 0 1px #ffe1d829,0 25px 55px #0003}
+.subpage .page-cta.u-reveal{opacity:1;transform:none}
+.subpage .offer{transition:border-color 250ms,box-shadow 250ms}
+.subpage .offer:hover{border-color:#edaa9970;box-shadow:inset 0 1px #ffe9e52b,0 22px 55px #0004}
+.subpage .reading-article{padding:0;background:none;box-shadow:none;border:0}
+.subpage .vx-reading-map{backdrop-filter:none;-webkit-backdrop-filter:none;background:linear-gradient(130deg,#263e54,#142b41);border-color:#bbd4e337;box-shadow:inset 0 1px #e1f3ff1c}
+.subpage .vx-reading-branches{display:block;background:none}
+.subpage .vx-reading-node{background:none;border:0;border-top:1px solid #bed9e32e;border-radius:0;min-height:56px;font-size:16px;padding:12px 4px}
+.subpage .vx-reading-map>.vx-wires{display:none}
+.subpage .vx-reading-root{background:none;border:0;box-shadow:none;padding:5px}
+.subpage .vx-statement-path{padding:0;gap:0}
+.subpage .vx-statement-path>.vx-wires{display:none}
+.subpage .vx-statement-node{margin-left:0!important;padding:24px 0;border:0;border-bottom:1px solid #c0d9e333;border-radius:0;background:none;box-shadow:none;gap:22px;min-height:0}
+.subpage .vx-statement-node strong{font-weight:700}
+.subpage .assessment-controls{gap:10px;padding:18px;border:0}
+.subpage .assessment-controls button{padding:18px 15px;border-color:#c6dce533;box-shadow:inset 0 1px #edf9ff12}
+.subpage .assessment-controls button[aria-pressed="true"]:before{display:none}
+.subpage .model-preview{background:linear-gradient(125deg,#2d475e99,#182b42dd);border-color:#c7dde73b}
+.subpage .model-preview .fw-group{background:linear-gradient(120deg,#7895aa14,#18304777);border:1px solid #c5dce633;border-radius:16px;padding:22px}
+.subpage .model-preview .fw-group.is-active{background:linear-gradient(115deg,#893d4b5e,#30485caa);border-color:#e6a79b80}
+@keyframes inner-copy{from{opacity:.4;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes inner-drift{from{transform:translateY(-12px)}to{transform:translateY(12px)}}
+@media(max-width:1000px){.subpage .vx-editor-explorer{gap:22px}.subpage .vx-editor-explorer .vx-node{padding:22px 20px}.subpage .vx-editor-explorer .vx-node strong{font-size:20px}.subpage .vx-editor-explorer .vx-node-label{gap:10px}.subpage .vx-editor-explorer .vx-detail-copy{padding:25px}}
+@media(max-width:767px){
+ .subpage .page-section{padding-block:45px 52px}
+ .subpage .section-intro h2{text-wrap:pretty}
+ .subpage .vx-editor-explorer{grid-template-columns:1fr;gap:20px}
+ .subpage .vx-editor-explorer .vx-nodes{gap:10px}
+ .subpage .vx-editor-explorer .vx-node,.subpage .vx-editor-explorer[data-count="3"] .vx-node:first-child{min-height:83px;padding:19px 18px;border-radius:15px}
+ .subpage .vx-editor-explorer .vx-node strong{font-size:19px;line-height:1.45}
+ .subpage .vx-editor-explorer .vx-node-label{grid-template-columns:23px 1fr;gap:10px}
+ .subpage .vx-select-arrow{width:29px;height:29px;font-size:18px}
+ .subpage .vx-editor-explorer .vx-context-photo{height:215px}
+ .subpage .vx-editor-explorer .vx-detail h3{font-size:25px!important}
+ .subpage .vx-editor-explorer .vx-detail-copy{padding:25px 23px}
+ .subpage .vx-editor-explorer>.vx-detail:not(:has(.vx-context-photo)){position:relative;top:auto;min-height:0}
+ .subpage .vx-blueprint-panel{padding:24px;gap:28px}
+ .subpage .vx-blueprint{padding:78px 14px 15px;gap:11px}
+ .subpage .vx-blueprint-part{padding:14px 11px;gap:9px;min-height:72px}
+ .subpage .vx-blueprint-part strong{font-size:16px}
+ .subpage .time-art>div{gap:12px}
+ .subpage .time-art p{font-size:14px}
+ .subpage .time-art b{font-size:25px}
+ .subpage .assessment-controls{padding:14px;gap:9px}
+ .subpage .assessment-controls button{padding:15px 12px}
+ .subpage .page-cta{padding:30px 25px}
+}
+@media(max-width:360px){.subpage .vx-blueprint-panel{padding:20px 16px}.subpage .vx-editor-explorer .vx-node strong{font-size:18px}.subpage .time-art p{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.subpage .page-hero:before,.subpage .vx-copy-enter{animation:none!important}.subpage .vx-editor-explorer .vx-node,.subpage .offer{transition:none}}
