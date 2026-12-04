@@ -14,6 +14,9 @@ def section(name):
 
 journey = section('hanh-trinh')
 learning = section('thu-vien')
+# Bìa có chữ chỉ xuất hiện trong vùng ảnh riêng, không dùng làm nền cho chữ khác.
+learning = learning.replace('<img src="/sevenm/assets/library/dao-tao-nhan-vien-lam-duoc-viec-nhu-nguoi-chu.jpg" alt="Tài liệu đào tạo nhân viên làm được việc" width="1280" height="720" loading="lazy">', '<figure class="learn-media"><img src="/sevenm/assets/huan-luyen.webp" alt="Coach Duy huấn luyện trực tiếp" width="1400" height="932" loading="lazy"></figure>')
+learning = learning.replace('<img src="/sevenm/assets/library/gioi-thieu-mo-hinh-7m.jpg" alt="Tài liệu giới thiệu mô hình 7M" width="1280" height="720" loading="lazy">', '<figure class="learn-media learn-cover"><img src="/sevenm/assets/library/gioi-thieu-mo-hinh-7m.jpg" alt="Bìa tài liệu giới thiệu mô hình 7M" width="1280" height="720" loading="lazy"></figure>')
 clients = (root / 'components/client-strip.html').read_text().replace('src="assets/', 'src="/sevenm/assets/')
 footer = (root / 'components/footer.html').read_text()
 pain = (root / 'components/pain-section.html').read_text().replace('#sevenm-selector', '#mo-hinh')
