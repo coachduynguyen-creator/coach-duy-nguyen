@@ -11,4 +11,4 @@ Bản thử theo yêu cầu Coach Duy: giữ thiết kế đang live, đổi to�
 - Menu, biểu mẫu, hộp xem lại nội dung và chân trang cùng hệ màu. Biểu mẫu vẫn chỉ để xem trước, không gửi hoặc lưu thông tin.
 - Đây là bản thử trang chủ. Các liên kết sang trang con tiếp tục dẫn tới website hiện hành.
 
-Khi đổi màu cần kiểm cả nhãn phụ, dấu cộng/trừ, chữ trên ảnh, đường nối, biểu đồ và các trạng thái tương tác. Không đổi vài biến màu rồi coi như đã hoàn tất.
+Khi đổi màu cần rà soát cả nhãn phụ, dấu cộng/trừ, chữ trên ảnh, đường nối, biểu đồ và các trạng thái tương tác. Không đổi vài biến màu rồi coi như đã hoàn tất.
