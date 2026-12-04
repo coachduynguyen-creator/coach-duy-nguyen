@@ -179,7 +179,7 @@ ol.buoc{margin:2pt 0 8pt;padding-left:16pt} ol.buoc li{margin:0 0 6pt}
 .bia{break-after:page}
 .nut-pdf{position:fixed;right:16px;bottom:16px;z-index:9;background:#0C1628;color:#F4F1EA;border:0;border-radius:999px;padding:12px 20px;font:600 15px 'Be Vietnam Pro',sans-serif;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 @media screen{body{background:#E9E5DC}.giay{background:#fff;margin:16px auto}.bia{max-width:100%;height:auto;min-height:297mm}}
-@media print{.nut-pdf{display:none}}
+@media print{.nut-pdf,#mo-ngoai{display:none!important}}
 .gp{margin:0 0 7pt;padding-left:18pt}.gp li{margin:0 0 3pt}.rieng{background:var(--nga);border-left:3px solid var(--vg);padding:6pt 10pt;border-radius:0 2mm 2mm 0;break-inside:avoid}
 /* Bản 23/11/2026: một họ chữ, 4 cỡ chữ, đọc như văn bản báo cáo */
 :root{--c1:11pt;--c2:9.5pt}
@@ -215,7 +215,12 @@ h4{font-family:var(--tit);font-weight:700;font-size:12.5pt;color:var(--nv);margi
 
 @media screen and (max-width:600px){body{font-size:17px}.nho,.muted.nho,.lq,.tot,.lamro,.can,table.bang,table.bang td,table.bang th,.chuoi div,.nhan,.muc,.sodo .t .en,.can .ma,table.bang .ma{font-size:15.5px}.dau .kic,.bia .kic,.bia .ba span,.bia .lap span{font-size:14px}.dau h1{font-size:26px}h4{font-size:19px}table.bang{display:block;overflow-x:auto}.giay{padding:8px}.bia{padding:10mm 5mm;min-height:auto}.bia h1{font-size:30px}.cdn{white-space:nowrap}}
 </style><meta name="robots" content="noindex,nofollow"></head>
-<body><button class="nut-pdf" onclick="print()">Tải bản PDF</button>
+<body><button class="nut-pdf" onclick="taiPdf()">Tải bản PDF</button>
+<div id="mo-ngoai" style="display:none;position:fixed;inset:auto 12px 76px 12px;z-index:10;background:#fff;color:#0C1628;border-radius:12px;padding:16px;box-shadow:0 6px 24px rgba(0,0,0,.3);font:15px/1.5 'Be Vietnam Pro',sans-serif;max-width:420px;margin-left:auto">
+<p style="margin:0 0 10px">Trình duyệt bên trong Zalo, Facebook hay Messenger không lưu được PDF. Anh chị chép đường dẫn, mở bằng Chrome hoặc Safari, rồi bấm Tải bản PDF lần nữa.</p>
+<button onclick="navigator.clipboard.writeText(location.href).then(()=>this.textContent='Đã chép đường dẫn',()=>prompt('Chép đường dẫn này:',location.href))" style="background:#0C1628;color:#F4F1EA;border:0;border-radius:999px;padding:10px 16px;font:600 14px 'Be Vietnam Pro',sans-serif">Chép đường dẫn</button>
+<button onclick="this.parentNode.style.display='none'" style="background:none;border:0;padding:10px;font:14px 'Be Vietnam Pro',sans-serif;color:#555">Đóng</button></div>
+<script>function taiPdf(){/Zalo|FBAN|FBAV|FB_IAB|Instagram|Line\/|TikTok|musical_ly|; wv\)/i.test(navigator.userAgent)?document.getElementById("mo-ngoai").style.display="block":print()}</script>
 <div class="giay" id="bc"></div>
 <script>
 const TRU = [
