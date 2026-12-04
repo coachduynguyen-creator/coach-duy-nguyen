@@ -14,3 +14,6 @@ html,body{background:#efeee7;color:#15201a}
 @keyframes title-arrive{from{clip-path:inset(0 0 100% 0);transform:translateY(18px)}to{clip-path:inset(0);transform:translateY(0)}}@keyframes photo-arrive{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}@keyframes bar-grow{from{transform:scaleY(.08)}to{transform:scaleY(1)}}@keyframes seven-drift{from{transform:rotate(-9deg) translateY(0)}to{transform:rotate(-6deg) translateY(15px)}}
 @media(max-width:600px){.panel-back{display:flex;align-items:center;justify-content:space-between;gap:18px;border:0;background:transparent;color:#dce5d4;width:100%;min-height:44px;padding:0 0 15px;font-size:12px;text-align:left;margin-bottom:15px;border-bottom:1px solid #526347}.pillar-navigation{scroll-margin-top:95px}.pillar-panels{scroll-margin-top:95px}.os-demo.reveal{transform:rotate(-1deg)}.js-ready .os-demo.reveal.waiting{transform:translateY(24px) rotate(-1deg)}}
 @media(prefers-reduced-motion:reduce){.hero h1 strong,.hero-portrait,.portrait-seven,.os-demo .chart-bars i{animation:none!important}}
+
+/* Tên tiêu chuẩn là nội dung chính, cần đủ đậm để đọc trên điện thoại. */
+.standard-list li{font-size:17px;font-weight:500}

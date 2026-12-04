@@ -15,7 +15,7 @@ Nguồn tham khảo: https://motionsites.ai/?prompt=orvante-agency
 - Điểm nhấn: `#d0f56b`.
 - Nền mô hình: `#e0e5d9`.
 - Tiêu đề: Archivo, biến thiên trọng lượng và độ rộng.
-- Nội dung: Inter Tight. Nội dung chính mobile 17–18px; tên tiêu chuẩn 16px; tiêu đề phần 34–49px. Các nhãn chỉ dẫn nhỏ dùng 9–12px, không dùng làm nội dung chính.
+- Nội dung: Inter Tight. Nội dung chính mobile 17–18px; tên tiêu chuẩn 17px/500; tiêu đề phần 34–49px. Các nhãn chỉ dẫn nhỏ dùng 9–12px, không dùng làm nội dung chính.
 - Phông tự lưu tại `assets/fonts/`, gồm tập ký tự tiếng Việt, Latin và Latin mở rộng. Giấy phép OFL kèm theo.
 
 ## Nội dung và tương tác
