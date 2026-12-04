@@ -48,7 +48,7 @@
    update();
   }
   function showPillar(i){const p=data[i];wheel.setActive(i);fill(p.id,p.title,p.standards.length,p.summary,p.ai,'/sevenm/phuong-phap/#m'+(i+1));}
-  function showGroup(i){const g=wheel.groups[i];fill(g.members.map(j=>data[j].id).join(' · '),g.title,g.members.reduce((a,j)=>a+data[j].standards.length,0),g.text,g.members.map(j=>data[j].ai).join(' '),'/sevenm/phuong-phap/#m'+(g.members[0]+1));}
+  function showGroup(i){const g=wheel.groups[i];fill(g.members.map(j=>data[j].id).join(' · '),g.title,g.members.reduce((a,j)=>a+data[j].standards.length,0),g.text,g.members.map(j=>data[j].id+' · '+data[j].title+'\n'+data[j].ai).join('\n\n'),'/sevenm/phuong-phap/#m'+(g.members[0]+1));}
   wheel.buttons.forEach((b,i)=>{
    b.addEventListener('click',()=>showPillar(i));
    b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&matchMedia('(hover:hover)').matches)showPillar(i);});
