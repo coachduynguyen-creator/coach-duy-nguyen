@@ -17,3 +17,6 @@ html,body{background:#efeee7;color:#15201a}
 
 /* Tên tiêu chuẩn là nội dung chính, cần đủ đậm để đọc trên điện thoại. */
 .standard-list li{font-size:17px;font-weight:500}
+
+/* Khoảng chừa cho menu đã đặt ở html, không cộng thêm lần nữa. */
+.pillar-panels,.pillar-navigation{scroll-margin-top:0}
