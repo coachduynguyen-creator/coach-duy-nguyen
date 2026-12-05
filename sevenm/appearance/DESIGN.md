@@ -28,3 +28,7 @@ Tất cả trang chính trong `/sevenm/`, gồm trang chủ, 13 trang giới thi
 Nền tối chính là `#080f1b`, thẻ `#14283d`, chữ chính `#f5f8fc`. Nền sáng chính là `#f3f6f8`, thẻ trắng, chữ chính `#14283f`. Đỏ `#bf2639` dành cho nút chính, phần đang chọn và mốc cần chú ý. Vùng giải thích AI dùng xanh ngả ngọc nhẹ để phân biệt với kết quả bàn giao.
 
 Thẻ nội dung có nền và viền rõ; mô hình, phần giải thích và kết quả có vùng riêng. Các đoạn văn dài không đặt thêm nhiều lớp kính. Logo đổi theo nền, ảnh người thật giữ màu gốc. Nội dung và các đường dẫn giữ nguyên khi đổi chế độ.
+
+## Danh sách tiêu chuẩn M6 trong Sales OS
+
+7 mục ngắn dùng chung 1 vùng danh sách, mã và tên nằm cạnh nhau. Bỏ dấu chấm, khung và khoảng cách giữa từng thẻ; thay bằng đường phân cách mảnh. Giữ chữ tên 16 px và mã 13 px. Danh sách có 1 cột khi hẹp, 2 cột khi vùng nội dung đạt 520 px, dựa trên chiều rộng vùng chứa. Hiện đủ 7 mục và giữ thứ tự đọc, không thu gọn nội dung sau nút mở.
