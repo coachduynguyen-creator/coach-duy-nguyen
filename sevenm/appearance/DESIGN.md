@@ -1,13 +1,13 @@
 # Chế độ hiển thị SevenM
 
-Website dùng chung nội dung và bố cục cho 2 chế độ Sáng và Tối. Bộ chọn trên thanh điều hướng có 3 lựa chọn: Tự động, Sáng, Tối.
+Website dùng chung nội dung và bố cục cho 2 chế độ Sáng và Tối. Nút biểu tượng trên thanh điều hướng chuyển lần lượt Tự động → Tối → Sáng. Biểu tượng màn hình, mặt trăng và mặt trời thể hiện chế độ hiện tại.
 
 ## Hành vi
 
 - Lần đầu dùng cài đặt màu của thiết bị. Khi chọn Sáng hoặc Tối, trình duyệt lưu lựa chọn với khóa `sevenm-appearance`.
 - Chọn Tự động để bỏ lựa chọn đã lưu và tiếp tục theo thiết bị.
 - Lựa chọn dùng chung giữa các trang SevenM và đồng bộ giữa các tab cùng tên miền. Nếu trình duyệt chặn lưu trữ, bộ chọn vẫn đổi màu trong trang đang mở.
-- Bộ chọn là phần tử select gốc của trình duyệt, có nhãn Giao diện và vùng bấm cao ít nhất 44 px.
+- Nút biểu tượng có vùng bấm 44 × 44 px. Nhãn cho trình đọc màn hình và chú thích khi rê chuột nói rõ chế độ hiện tại và chế độ của lần bấm tiếp theo. Enter và phím cách đều chuyển chế độ. Chuyển biểu tượng trong 200 ms, tắt chuyển động khi thiết bị yêu cầu giảm chuyển động.
 - Đổi chế độ giữ nguyên mục đang chọn trong mô hình và Sales OS.
 
 ## Các tệp
