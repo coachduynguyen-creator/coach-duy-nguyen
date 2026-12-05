@@ -152,7 +152,7 @@
 [data-sevenm-theme] .sm-demo .sm-measure-standards{display:grid;grid-template-columns:minmax(0,1fr);gap:0 24px;margin-top:16px;padding:4px 16px;background:var(--ap-soft);border:1px solid color-mix(in srgb,var(--ap-border) 55%,transparent);border-radius:10px;overflow:hidden}
 [data-sevenm-theme] .sm-demo .sm-measure-standards>.sm-standard{grid-column:auto;display:grid;grid-template-columns:32px minmax(0,1fr);align-items:center;justify-content:initial;gap:10px;min-height:40px;padding:8px 0;background:transparent;border:0;border-bottom:1px solid color-mix(in srgb,var(--ap-border) 45%,transparent);border-radius:0;box-shadow:none}
 [data-sevenm-theme] .sm-demo .sm-measure-standards>.sm-standard:before{display:none}
-[data-sevenm-theme] .sm-demo .sm-measure-standards>.sm-standard>span{margin:0;font-size:13px;line-height:1.5;color:var(--ap-muted)}
+[data-sevenm-theme] .sm-demo .sm-measure-standards>.sm-standard>span{margin:0;font-size:13px!important;line-height:1.5;color:var(--ap-muted)}
 [data-sevenm-theme] .sm-demo .sm-measure-standards>.sm-standard>strong{font-size:16px;line-height:1.5;color:var(--ap-title)}
 [data-sevenm-theme] .sm-demo .sm-measure-standards>.sm-standard:last-child{border-bottom:0}
 @container sm-measure (min-width:520px){
