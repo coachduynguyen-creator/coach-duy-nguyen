@@ -21,12 +21,34 @@
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mega.hidden){close();services.focus();}});
   toggle.addEventListener('click',close);
  }
- const form=document.querySelector('.inquiry-form'),review=document.querySelector('.review-dialog');
- if(form&&review){
-  const output=review.querySelector('#review-content'),status=review.querySelector('.copy-status');
-  form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);output.textContent=`Nội dung: ${d.get('topic')}\nHọ và tên: ${d.get('name')}\nDoanh nghiệp: ${d.get('company')||'Chưa ghi'}\nEmail: ${d.get('email')}\n\nVấn đề muốn trao đổi:\n${d.get('message')}`;status.textContent='';review.showModal();});
-  review.querySelector('.review-close').addEventListener('click',()=>review.close());
-  review.querySelector('.copy-inquiry').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(output.textContent);status.textContent='Đã sao chép nội dung.';}catch{status.textContent='Anh, chị có thể chọn và chép phần nội dung phía trên.';}});
+ // Biểu mẫu trao đổi: gửi vào Pancake qua trạm /api/dang-ky (tram-pancake/worker.js). Trạm bỏ ghi chú dài quá 2.000 ký tự nên ô vấn đề giới hạn 1.400.
+ const form=document.querySelector('.inquiry-form');
+ if(form){
+  const status=form.querySelector('.form-status'),button=form.querySelector('button[type=submit]'),phone=form.elements.phone;
+  phone.addEventListener('input',()=>phone.setCustomValidity(''));
+  form.addEventListener('submit',async e=>{
+   e.preventDefault();
+   const v=k=>String(form.elements[k].value).trim(),so=v('phone').replace(/[^\d+]/g,'');
+   if(!/^(0\d{9}|\+?84\d{9})$/.test(so)){phone.setCustomValidity('Số Zalo chưa đúng. Anh, chị kiểm tra lại giúp SevenM.');phone.reportValidity();return;}
+   if(button.disabled)return;
+   button.disabled=true;status.textContent='Đang gửi...';
+   const q=new URLSearchParams(location.search);
+   const data={Name:v('name'),Phone:so,url_page:location.href.slice(0,500),Note:['Biểu mẫu trang SevenM','Cần trao đổi: '+v('topic'),'Doanh nghiệp: '+(v('company')||'không ghi'),'Email: '+v('email'),'Vấn đề: '+v('message')].join('\n')};
+   for(const k of ['utm_source','utm_medium','utm_campaign','utm_content'])if(q.get(k))data[k]=q.get(k).slice(0,200);
+   try{
+    if(!v('website')){
+     const r=await fetch('/api/dang-ky',{method:'POST',headers:{'Content-Type':'application/json'},keepalive:true,body:JSON.stringify({data})});
+     const j=await r.json();
+     if(!j.success)throw new Error('Pancake '+r.status);
+    }
+    form.reset();
+    button.hidden=true;
+    status.textContent='SevenM đã nhận thông tin. Đội ngũ sẽ liên hệ với anh, chị qua số Zalo '+so+'.';
+   }catch{
+    button.disabled=false;
+    status.textContent='Chưa gửi được. Anh, chị bấm gửi lại, hoặc nhắn Zalo 0348 264 003.';
+   }
+  });
  }
 
  if(!reduce.matches && 'IntersectionObserver' in window){
