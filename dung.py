@@ -2103,7 +2103,7 @@ URLS = ["", "cong-dong/", "master-club/", "thanh-vien/", "ve-toi.html", "chuong-
         "cong-cu/tu-kiem-ba-diem-cham.html", "doi-ngu-chuyen-gia.html"] \
      + ["cong-cu/%s.html" % c["ma"] for c in cong_cu_ai.DS] \
      + ["nguoi-dan-duong/"] \
-     + ["bai-viet/" + b["tep"] for b in BAI_HIEN] + ["danh-gia-phong-kinh-doanh/"]
+     + ["bai-viet/" + b["tep"] for b in BAI_HIEN] + ["danh-gia-phong-kinh-doanh/", "sevenm/"]
 # Trang tạm chuong-trinh/trusted-founder-brand.html đã thành trang chuyển hướng
 # noindex, nên bỏ khỏi sơ đồ trang và khai founder-brand/ thay vào. Khai một địa
 # chỉ chuyển hướng trong sơ đồ trang là tự tay gửi máy tìm kiếm tới ngõ cụt.
