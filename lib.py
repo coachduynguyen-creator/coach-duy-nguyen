@@ -6,6 +6,7 @@ import struct, html, json, re
 BASE = "https://coachduynguyen.vn"
 # Trang Cộng đồng nay là trang con của chính tên miền này, không còn kho riêng.
 CONG_DONG = BASE + "/cong-dong/"
+SEVENM = BASE + "/sevenm/"
 CO_MAY = "https://coachduynguyen-creator.github.io/co-may-noi-dung/"
 # Phiếu tự chấm phòng kinh doanh theo Mô hình 7 trụ cột (D116, bản chốt rà soát A1 ngày 22/11/2026).
 PHIEU = BASE + "/danh-gia-phong-kinh-doanh/"
@@ -127,7 +128,7 @@ def nav(active, p=""):
     menu_nho = "".join(nho)
 
     cta = ('<a class="nut nut-v nut-nho nav-cta" href="%s">'
-           'Cộng đồng NGF <span class="mt" aria-hidden="true">&rarr;</span></a>' % CONG_DONG)
+           'Tìm hiểu 7M <span class="mt" aria-hidden="true">&rarr;</span></a>' % SEVENM)
     return """<nav id="nav">
   <div class="nav-in">
     <a class="logo" href="%s" aria-label="Coach Duy Nguyễn, trang chủ">%s<span><b>Coach Duy Nguyễn</b><i>Next Gen Founder</i></span></a>
@@ -135,9 +136,9 @@ def nav(active, p=""):
     %s
     <button id="mo-menu" type="button" aria-expanded="false" aria-controls="menu-nho" aria-label="Mở menu"><span></span><span></span><span></span></button>
   </div>
-  <div id="menu-nho">%s<a class="nut nut-v" href="%s">Cộng đồng NGF <span class="mt" aria-hidden="true">&rarr;</span></a></div>
+  <div id="menu-nho">%s<a class="nut nut-v" href="%s">Tìm hiểu 7M <span class="mt" aria-hidden="true">&rarr;</span></a></div>
   <div id="tien"></div>
-</nav>""" % (dd("index.html", p), dau_hieu(p), links, cta, menu_nho, CONG_DONG)
+</nav>""" % (dd("index.html", p), dau_hieu(p), links, cta, menu_nho, SEVENM)
 
 def khoi_cuoi(p=""):
     """Khối cuối trang: ba lối đi. Có trên mọi trang."""
